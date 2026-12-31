@@ -1,0 +1,46 @@
+{
+  "target_id": "Mondy_U2_Binary_Pulsar_Decay",
+  "am_id": "AM-SLATE-01-R1-U2",
+  "slate_owner": "Mondy",
+  "budget_family": "negative_control_trap",
+  "description": "TRAP: Binary-pulsar orbital decay residual after GR quadrupole + kinematic correction (ATNF). Gain flags pipeline, not gravity.",
+  "baseline": {
+    "type": "frozen",
+    "formula": "GR quadrupole Pdot_b",
+    "transmission_fraction_required": false
+  },
+  "local_control": "Plant deviation at 1e-3 and 1e-2 of GR.",
+  "null_spec": {
+    "method": "permute_rows_within_fit_only",
+    "n_reps": 250,
+    "strict_b": 0,
+    "remeasure_empirical_fpr": true
+  },
+  "scalarize": {
+    "target_col": "PBDOT",
+    "features": [
+      "PB",
+      "ECC",
+      "A1",
+      "P0"
+    ],
+    "group_col": "PSRJ",
+    "cuts": "ATNF binary pulsars with measured PBDOT",
+    "split": "70/30 hash split"
+  },
+  "acquisition": {
+    "kind": "atnf_tar_db",
+    "endpoint": "https://www.atnf.csiro.au/research/pulsar/psrcat/downloads/psrcat_pkg.tar.gz",
+    "fallback_vizier_catalog": "B/psr/psr",
+    "query": "GET https://www.atnf.csiro.au/research/pulsar/psrcat/downloads/psrcat_pkg.tar.gz -> psrcat.db"
+  },
+  "governance": {
+    "frame_sealed": false,
+    "am_frame_01_doi": null,
+    "scoring_authorized": false,
+    "frozen_pysr_config_sha256": "bfee806155478a11a8b49152c78e6c4986b955e97ce74690848cc9a52a360813",
+    "no_16pi_filter": true,
+    "retain_all_raw_fields_verbatim": true
+  },
+  "frozen_config_sha256": "d7be9c5b700c0ee748a4bfcf9f4ebadb8ef4a2f97d319d9684fc669e6513d419"
+}

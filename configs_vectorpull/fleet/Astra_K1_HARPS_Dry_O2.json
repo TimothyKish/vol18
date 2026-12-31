@@ -1,0 +1,43 @@
+{
+  "target_id": "Astra_K1_HARPS_Dry_O2",
+  "am_id": "AM-SLATE-01-R2-K1",
+  "slate_owner": "Astra",
+  "budget_family": "known_validation",
+  "description": "Dry O2 absorption vs log air mass X (expect slope +1) on ESO HARPS S1D spectra.",
+  "baseline": {
+    "type": "frozen",
+    "formula": "constant vertical O2 absorption",
+    "transmission_fraction_required": false
+  },
+  "local_control": "Zero case, 0.30 SD MUE, named confound alone; native preparation.",
+  "null_spec": {
+    "method": "disjoint_matched_pairs_swap_within_strata",
+    "n_reps": 100,
+    "strict_b": 0
+  },
+  "scalarize": {
+    "target_col": "ln_tau_O2",
+    "features": [
+      "ln_airmass",
+      "nuis_1",
+      "nuis_2"
+    ],
+    "group_col": "target_name",
+    "cuts": "HARPS S1D, SNR>=50, reserved calibration exposures",
+    "split": "disjoint stars/nights"
+  },
+  "acquisition": {
+    "kind": "eso_tap_fits",
+    "endpoint": "https://archive.eso.org/tap_obs/sync",
+    "query": "SELECT TOP 200 dp_id, target_name, s_ra, s_dec, t_min, t_exptime, snr, access_url FROM ivoa.ObsCore WHERE obs_collection = 'HARPS' AND dataproduct_type = 'spectrum' AND snr >= 50"
+  },
+  "governance": {
+    "frame_sealed": false,
+    "am_frame_01_doi": null,
+    "scoring_authorized": false,
+    "frozen_pysr_config_sha256": "bfee806155478a11a8b49152c78e6c4986b955e97ce74690848cc9a52a360813",
+    "no_16pi_filter": true,
+    "retain_all_raw_fields_verbatim": true
+  },
+  "frozen_config_sha256": "7f6310b413540b71f01467ff7967979487da671f92dd9d7ee795a4a6b4726597"
+}

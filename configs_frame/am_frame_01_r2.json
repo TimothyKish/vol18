@@ -1,0 +1,47 @@
+{
+  "protocol_id": "AM-FRAME-01-R2",
+  "version": "2.0-correlated-rmt-asymmetric",
+  "target_blind": true,
+  "real_data_read": false,
+  "confirmatory_number_produced": false,
+  "channel_b_mechanism": "deterministic_closed_form_statistic (mean_r + P(r)_KS; K-seed start-independence proof N/A for Channel B, reserved for non-convex PySR symbolic channels with K=20, tol=1e-4)",
+  "channel_b_statistic": "r_n = min(s_n, s_{n-1}) / max(s_n, s_{n-1})",
+  "distance_metrics": [
+    "abs_delta_mean_r",
+    "two_sample_ks_D"
+  ],
+  "alpha_nominal": 0.009900990099009901,
+  "alpha_reps250": 0.00398406374501992,
+  "z_99_twosided": 2.5758293035489004,
+  "canonical_attractors": {
+    "Poisson": 0.38629,
+    "GOE": 0.5307,
+    "GUE": 0.5996
+  },
+  "attractor_gaps": {
+    "GOE_to_GUE": 0.0689,
+    "Poisson_to_GOE": 0.1444,
+    "Poisson_to_GUE": 0.2133
+  },
+  "null_models": {
+    "Poisson": "i.i.d. Exponential(1) spacings",
+    "GOE": "Dumitriu-Edelman tridiagonal beta=1 (bulk middle 67% eigenvalues, M=max(ceil(1.5*(N+2)), N+42), LAPACK sterf)",
+    "GUE": "Dumitriu-Edelman tridiagonal beta=2 (bulk middle 67% eigenvalues, M=max(ceil(1.5*(N+2)), N+42), LAPACK sterf)",
+    "random_exponent": "Weibull(k) spacings with k ~ Uniform(0.5, 4.0) per draw"
+  },
+  "asymmetric_grid": {
+    "N_nuc_fixed": 167,
+    "N_plan_sweep": [
+      10,
+      30,
+      100,
+      200,
+      350
+    ],
+    "operational_N_plan": 350
+  },
+  "n_pairs_per_cell": 2000,
+  "rng_seed_int": 2026123102,
+  "rng_seed_source": "numpy.random.PCG64(2026123102)",
+  "frozen_config_sha256": "51816fd2acdc29d776c6ff94207f5fbd7fab1bc618e8c19f2829fe34e6ace711"
+}

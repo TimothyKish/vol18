@@ -1,0 +1,44 @@
+{
+  "target_id": "RB_Rotation_Curve_External",
+  "am_id": "AM-V18-RB",
+  "slate_owner": "KishLattice",
+  "budget_family": "discovery_unknown",
+  "description": "External galaxy rotation-curve RAR/MOND residual (PROBES Zenodo DOI 10.5281/zenodo.10456320; SPARC test-47 firewalled).",
+  "baseline": {
+    "type": "frozen",
+    "formula": "RAR/MOND interpolating baseline",
+    "transmission_fraction_required": false
+  },
+  "local_control": "C4-style planted 0.12*gas_fraction moderator.",
+  "null_spec": {
+    "method": "permute_rows_within_fit_only",
+    "n_reps": 250,
+    "strict_b": 0,
+    "remeasure_empirical_fpr": true
+  },
+  "scalarize": {
+    "target_col": "log_gobs_resid",
+    "features": [
+      "log_gbar",
+      "gas_fraction",
+      "sb_eff"
+    ],
+    "group_col": "Galaxy",
+    "cuts": "fresh external PROBES catalog (SPARC test-47 excluded)",
+    "split": "70/30 grouped by galaxy"
+  },
+  "acquisition": {
+    "kind": "http_raw",
+    "endpoint": "https://zenodo.org/records/10456320/files/main_table.csv?download=1",
+    "query": "GET https://zenodo.org/records/10456320/files/main_table.csv?download=1 (PROBES I, Stone+2022)"
+  },
+  "governance": {
+    "frame_sealed": false,
+    "am_frame_01_doi": null,
+    "scoring_authorized": false,
+    "frozen_pysr_config_sha256": "bfee806155478a11a8b49152c78e6c4986b955e97ce74690848cc9a52a360813",
+    "no_16pi_filter": true,
+    "retain_all_raw_fields_verbatim": true
+  },
+  "frozen_config_sha256": "7bb4295816ac244e9485e135291631c751c0f04ba3177ac6c393e93d8a5077c6"
+}

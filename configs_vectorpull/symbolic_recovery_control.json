@@ -1,0 +1,176 @@
+{
+  "_doc": "Pre-registered configuration for the Vector Pull symbolic-regression positive controls (C1 Cepheid Leavitt, C2 SPARC BTFR Train-Only, C3 Exoplanet Kepler Transformation Fixture, C4 SPARC Planted-Law). Scored runs are hard-blocked until doi_sealed is true and doi_record is populated.",
+  "doi_record": "10.5281/zenodo.25644392",
+  "run_gate": {
+    "pysr_toolchain_pinned": true,
+    "lakes_sealed_with_nuisance": true,
+    "operating_characteristics_verified": true,
+    "negative_fixtures_verified": true,
+    "b3_closure_unittest_verified": true,
+    "doi_sealed": true
+  },
+  "pinned_toolchain": {
+    "pysr_version": "2.7.3",
+    "juliacall_version": "0.9.36",
+    "julia_version": "1.11.9",
+    "symbolic_regression_jl_version": "2.7.2"
+  },
+  "pysr_knobs": {
+    "_parsimony_provenance": "Set explicitly during Vol 17 PySR stand-up as a declared design constant (PySR classic parsimony value; PySR 2.7.3 __init__ default is 0.0). Not inherited from Vol 16 pull_sparc.json and not tuned on any control lake (zero live control runs executed). Locked identically across C1-C4 and SPARC Part II.",
+    "_operator_complexity_provenance": "Unary nonlinear operators (safe_log, safe_sqrt \u2014 the internal SymbolicRegression.jl 2.7.2 names for unary_operators ['log', 'sqrt']; plain 'log'/'sqrt' keys are silently ignored by PySR 2.7.3) assigned complexity 2 (binary/variable/constant remain 1) so c*sqrt(x) and a*x+b tie at complexity 5 and MSE decides between them. Calibrated strictly on isolated synthetic fixtures before seal; locked identically across C1-C4 and SPARC Part II.",
+    "_budget_provenance": "Smallest tested budget clearing the pre-frozen synthetic fixture gate: promoted from (niterations=40, populations=15) to (niterations=80, populations=25) on isolated synthetic development fixtures (20/20 clean recovery/abstention, 0/20 nuisance hallucinations, 0.0 noise false-accept). STOPPING RULE: both the 80x25 budget AND complexity_of_operators are final and bind C1-C4, all 100-rep nulls, and SPARC Part II identically; any under-recovery on a live control is reported as a capacity boundary, never a cue to retune.",
+    "binary_operators": [
+      "+",
+      "-",
+      "*",
+      "/"
+    ],
+    "unary_operators": [
+      "log",
+      "sqrt"
+    ],
+    "niterations": 80,
+    "populations": 25,
+    "population_size": 33,
+    "ncycles_per_iteration": 550,
+    "maxsize": 12,
+    "maxdepth": null,
+    "parsimony": 0.0032,
+    "complexity_of_operators": {
+      "safe_log": 2,
+      "safe_sqrt": 2
+    },
+    "elementwise_loss": "L2DistLoss()",
+    "model_selection": "best",
+    "select_k_features": null,
+    "deterministic": true,
+    "parallelism": "serial"
+  },
+  "seed_schedule": {
+    "optimizer_seed": 1000,
+    "permutation_seed_base": 50000,
+    "_note": "Rank symmetry: all 101 fits (1 real + 100 null) share the exact same fixed optimizer_seed; only the permutation RNG seed (permutation_seed_base + rep) varies across the 100 null replicates."
+  },
+  "scramble_null": {
+    "reps": 100,
+    "estimand": "group-average predictive weighted-R^2 on fixed transfer holdout with w_i = 1 / n_g(i) used identically in weighted mean and both sums",
+    "require_b_eq_zero": true,
+    "p_value_formula": "(1 + b) / (reps + 1), where b = count(S_j >= S_0)",
+    "strict_win_p_value": 0.009901,
+    "failure_handling": {
+      "model_domain_failure": "never discarded; ranks last (S_j = -inf)",
+      "invalid_execution": "voids the entire run (UNSCORED)"
+    },
+    "null_acceptance_definition": "Fraction of the 100 null fits passing criteria 1-3 only (clean form, no nuisance term, coefficient within tolerance, transfer floor cleared) WITHOUT using the rank gate; null_abstention_rate = 1 - null_acceptance_rate."
+  },
+  "controls": {
+    "C1_Cepheid_Leavitt_Control": {
+      "probe_dir": "lakes_vectorpull/C1_Cepheid_Leavitt_Control",
+      "csv_file": "C1_cepheid_control_lake.csv",
+      "features_X": [
+        "log10_P",
+        "nuis_1",
+        "nuis_2"
+      ],
+      "expected_active_features": [
+        "log10_P"
+      ],
+      "nuisance_features": [
+        "nuis_1",
+        "nuis_2"
+      ],
+      "target_y": "abs_W_G",
+      "role_col": "ctrl_role",
+      "group_col": "source_id",
+      "null_algorithm": "permute_rows_within_fit_only",
+      "reference_slopes": {
+        "log10_P": -3.3533
+      },
+      "slope_abs_tolerance": 0.2,
+      "r2_transfer_min": 0.5
+    },
+    "C2_SPARC_BTFR_TrainOnly": {
+      "probe_dir": "lakes_vectorpull/C2_SPARC_BTFR_TrainOnly",
+      "csv_file": "C2_btfr_train_lake.csv",
+      "features_X": [
+        "log10_Vflat",
+        "nuis_1",
+        "nuis_2"
+      ],
+      "expected_active_features": [
+        "log10_Vflat"
+      ],
+      "nuisance_features": [
+        "nuis_1",
+        "nuis_2"
+      ],
+      "target_y": "log10_Mbar_1e9",
+      "role_col": "ctrl_role",
+      "group_col": "galaxy",
+      "null_algorithm": "permute_rows_within_fit_only",
+      "reference_slopes": {
+        "log10_Vflat": 3.85
+      },
+      "reference_citation": "Lelli, McGaugh, Schombert, Desmond & Katz (2019), MNRAS 484, 3267, Table 1 (V_flat, Upsilon_*=0.5)",
+      "slope_abs_tolerance": 0.35,
+      "r2_transfer_min": 0.6
+    },
+    "C3_Kepler_Exoplanets": {
+      "probe_dir": "lakes_vectorpull/C3_Kepler_Exoplanets",
+      "csv_file": "C3_kepler_lake.csv",
+      "epistemic_scope": "transformation_recovery_fixture",
+      "features_X": [
+        "log10_a",
+        "log10_M_star",
+        "nuis_1",
+        "nuis_2"
+      ],
+      "expected_active_features": [
+        "log10_a",
+        "log10_M_star"
+      ],
+      "nuisance_features": [
+        "nuis_1",
+        "nuis_2"
+      ],
+      "target_y": "log10_T",
+      "role_col": "ctrl_role",
+      "group_col": "hostname",
+      "null_algorithm": "permute_whole_host_vectors_within_multiplicity_strata_fit_only",
+      "reference_slopes": {
+        "log10_a": 1.5,
+        "log10_M_star": -0.5
+      },
+      "slope_abs_tolerance": 0.15,
+      "r2_transfer_min": 0.8
+    },
+    "C4_SPARC_Planted_Law": {
+      "probe_dir": "lakes_vectorpull/C4_SPARC_Planted_Law",
+      "csv_file": "C4_sparc_planted_lake.csv",
+      "features_X": [
+        "log10_g_bar",
+        "radius_norm",
+        "log10_surface_brightness",
+        "gas_fraction",
+        "nuis_1",
+        "nuis_2"
+      ],
+      "expected_active_features": [
+        "gas_fraction"
+      ],
+      "nuisance_features": [
+        "nuis_1",
+        "nuis_2"
+      ],
+      "target_y": "y_planted_dex",
+      "role_col": "ctrl_role",
+      "group_col": "galaxy",
+      "null_algorithm": "permute_rows_within_fit_only",
+      "reference_slopes": {
+        "gas_fraction": 0.12
+      },
+      "slope_abs_tolerance": 0.05,
+      "r2_transfer_min": 0.15
+    }
+  }
+}

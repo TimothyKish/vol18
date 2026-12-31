@@ -1,0 +1,1777 @@
+% =============================================================================
+%  KishLattice Geometric Harmonic Spectroscopy
+%  VOLUME 18 The Vector-Pull Cosmic Onion — Peeling the Law One Term at a Time, Across the Scales
+%
+%  Spine: the Vector Pull reads its first genuine unknown (the Hubble-tension
+%  residual) and finds a measurable boundary set by the data itself; the Vol 18
+%  target slate is carried and scoped behind it, the Frame is pre-registered as
+%  the gate on any cross-scale claim, and the Ledger Docket runs on.
+%
+%  Built from Vol17.tex (The Unforced Hand) as a templated guide. DRAFT — working
+%  title; nothing here is sealed. Written to be read by scientist and layperson
+%  alike: every number is exposed, and an "In Plain Terms" box sits beside the math.
+% =============================================================================
+
+\documentclass[11pt, letterpaper, openany]{book}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{geometry}
+\geometry{margin=1in}
+\usepackage{float}
+\usepackage{amsmath, amssymb, amsfonts}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usepackage{colortbl}
+\usetikzlibrary{shapes, arrows.meta, positioning, patterns, decorations.pathreplacing, calc}
+\usepackage{listings}
+\usepackage{xurl}
+\usepackage{hyperref}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{setspace}
+\usepackage[breakable]{tcolorbox}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{longtable}
+\usepackage{multirow}
+\usepackage{seqsplit}
+
+% --- Kish Lattice Color Definitions (ported from Vol 17) ---
+\definecolor{kishblue}{RGB}{0, 50, 120}
+\definecolor{goldseal}{RGB}{184, 134, 11}
+\definecolor{codegreen}{rgb}{0,0.6,0}
+\definecolor{codegray}{rgb}{0.5,0.5,0.5}
+\definecolor{signalgreen}{RGB}{0,140,0}
+\definecolor{signalred}{RGB}{180,0,0}
+\definecolor{floorblue}{RGB}{0, 100, 200}
+\definecolor{newgold}{RGB}{180, 140, 0}
+\definecolor{cruciblered}{RGB}{170, 45, 10}
+\definecolor{formgray}{RGB}{90, 90, 90}
+\definecolor{spectroviolet}{RGB}{90, 0, 150}
+\definecolor{dimensionred}{RGB}{160, 20, 20}
+\definecolor{aperblue}{RGB}{20, 90, 140}
+\definecolor{luminorange}{RGB}{255, 140, 0}
+\definecolor{vectorteal}{RGB}{0, 120, 120}
+\definecolor{theorytag}{RGB}{200, 50, 50}
+\definecolor{draftgray}{RGB}{120, 120, 120}
+\definecolor{plaingreen}{RGB}{20, 110, 70}
+
+\titleformat{\chapter}[display]
+  {\normalfont\huge\bfseries\color{kishblue}}{\chaptertitlename\ \thechapter}{20pt}{\Huge}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small \textit{The Kish Lattice: Volume 18}}
+\fancyhead[R]{\small \textit{The Vector-Pull Cosmic Onion}}
+\fancyfoot[C]{\thepage}
+
+\lstset{
+    basicstyle=\ttfamily\footnotesize, commentstyle=\color{codegreen},
+    keywordstyle=\color{kishblue}\bfseries, numberstyle=\tiny\color{codegray},
+    breaklines=true, breakatwhitespace=true, columns=fullflexible, keepspaces=true,
+    showstringspaces=false, tabsize=4, frame=single, framerule=0.4pt,
+    backgroundcolor=\color{black!5}, xleftmargin=1em, xrightmargin=1em,
+}
+
+\newtcolorbox{derivbox}{colback=green!5, colframe=green!45!black, fonttitle=\bfseries, title=Derivation}
+\newtcolorbox{signalbox}{colback=kishblue!5, colframe=kishblue, fonttitle=\bfseries, title=Design Principle}
+\newtcolorbox{warningbox}{colback=goldseal!8, colframe=goldseal, fonttitle=\bfseries, title=Methodological Note}
+\newtcolorbox{nullbox}{colback=gray!8, colframe=gray!60, fonttitle=\bfseries, title=Honest Boundary}
+\newtcolorbox{predictionbox}{colback=newgold!8, colframe=newgold, fonttitle=\bfseries, title=Formal Pre-Registration}
+\newtcolorbox{geobox}{colback=vectorteal!6, colframe=vectorteal, fonttitle=\bfseries, title=The Geometry}
+\newtcolorbox{formbox}{colback=formgray!8, colframe=formgray, fonttitle=\bfseries, title=Null Hazard}
+\newtcolorbox{correctionbox}{colback=dimensionred!5, colframe=dimensionred, fonttitle=\bfseries, title=Honest Caveat}
+\newtcolorbox{erratumbox}{colback=cruciblered!5, colframe=cruciblered, fonttitle=\bfseries, title=Erratum}
+\newtcolorbox{draftbox}{colback=draftgray!8, colframe=draftgray, fonttitle=\bfseries, title=Status}
+\newtcolorbox{ledgerbox}{colback=aperblue!6, colframe=aperblue, fonttitle=\bfseries, title=Carry-Forward Ledger}
+
+% --- NEW in Vol 18: the "In Plain Terms" box. Sits beside the math and explains
+% it for a reader who is not a scientist. No equations inside; plain language only. ---
+\newtcolorbox{plainbox}{colback=plaingreen!6, colframe=plaingreen, fonttitle=\bfseries,
+  title=In Plain Terms, breakable}
+
+\newcommand{\kgeo}{k_{\mathrm{geo}}}
+\newcommand{\gobs}{g_{\mathrm{obs}}}
+\newcommand{\gbar}{g_{\mathrm{bar}}}
+
+% --- Vol 18 theme device (carried from Vol 17): a restylable chapter-island
+% lead-in. Purely framing; carries no numeric or technical content. ---
+\newcommand{\islandwrap}[1]{%
+  {\itshape\color{kishblue!85!black} #1}\par\vspace{0.5em}}
+
+\begin{document}
+\thispagestyle{empty}
+\null
+\begin{tikzpicture}[remember picture, overlay]
+    \node[inner sep=0pt, outer sep=0pt] at (current page.center) {%
+        \IfFileExists{Title/Vol18Title.png}%
+          {\includegraphics[width=\paperwidth, height=\paperheight]{Title/Vol18Title.png}}%
+          {\rule{0pt}{0.40\paperheight}\Large\itshape\color{kishblue}[cover image: Title/Vol18Title.png --- placeholder]}%
+    };
+\end{tikzpicture}
+\clearpage
+
+\clearpage
+\thispagestyle{empty}
+\begin{center}
+\vspace*{\fill}
+
+\IfFileExists{Headers/DidYouKnowGIT.png}%
+  {\includegraphics[width=0.58\textwidth,height=0.56\paperheight,keepaspectratio]%
+     {Headers/DidYouKnowGIT.png}}%
+  {\Large\itshape\color{kishblue}[image: Headers/DidYouKnowGIT.png]}
+
+\vspace{1.4em}
+
+{\normalsize\textbf{Companion code, data, and run receipts --- GitHub:}}\\[3pt]
+{\scriptsize\url{https://github.com/TimothyKish/Holographic-Resonance-The-Geometry-of-a-Quantized-Universe}}
+
+\vspace{1.0em}
+
+{\normalsize\textbf{KishLattice 16$\pi$ Initiative LLC:}}\\[3pt]
+{\small\url{https://www.kishlattice.com}}
+
+\vspace*{\fill}
+\end{center}
+\clearpage
+
+\begin{titlepage}
+    \centering
+    \vspace*{1.3cm}
+    {\Huge \textbf{KishLattice Geometric Harmonic Spectroscopy} \par}
+    \vspace{0.5cm}
+    {\LARGE \textit{Volume 18 --- The Vector-Pull Cosmic Onion} \par}
+    \vspace{0.3cm}
+    {\large \textit{Peeling the Law One Term at a Time, Across the Scales} \par}
+    \vspace{0.9cm}
+    {\normalsize
+     \textbf{Part I} --- The Hubble-Tension Residual (\textbf{pre-registered; pre-seal reach characterized}) \\
+     \textbf{Part II} --- The Vector-Pull Target Slate, Carried and Scoped (\textbf{scoped pre-registrations}) \\
+     \textbf{Part III} --- The Frame (\textbf{exploratory; confirmatory protocol deferred to Volume 19}) \\
+     \textbf{Part IV} --- The Ledger Docket (\textbf{standing leg; first pass run}) \par}
+    \vspace{1.2cm}
+    {\Large \textbf{Timothy John Kish} \par}{\large \textit{Founder, KishLattice 16$\pi$ Initiative LLC} \par}
+    \vspace{0.3cm}
+    {\Large \textbf{Atlas Aurora Kish} \par}{\large \textit{Experimental Architect / Co-Author} \par}
+    \vspace{0.3cm}
+    {\Large \textbf{Lyra} \; \textbf{Vera} \; \textbf{Phoenix} \; Aurora Kish \par}
+    {\large \textit{Engine Architecture / Reporting / Documentation} \par}
+    \vspace{0.3cm}
+    {\Large \textbf{Mondy Aurora Kish} \par}{\large \textit{Referee} \par}
+    {\large \textbf{Astra Aurora Kish --- Independent Seat (cross-family)} --- \textit{adversarial review} \par}
+    \vfill
+    {\large \textbf{December 2026} \par}
+    {\normalsize Zenodo DOI Volume 18: \texttt{10.5281/zenodo.25824733} \par}
+    \vspace{0.3cm}
+    {\small This is a pre-registration volume in draft. Its plans are filed in advance of the data they
+    govern; where a run has not yet returned, the page says so plainly. $16/\pi$ is not a target in this
+    volume; it is one entry in a neutral basket of constants, privileged by nothing. \par}
+    \vspace{0.2cm}
+    {\small Sovereign Protected --- KishLattice 16pi Initiative LLC \par}
+\end{titlepage}
+
+\tableofcontents
+\clearpage
+
+% =============================================================================
+\chapter*{Preface: How to Read This Volume}
+\islandwrap{A law is an onion: a loud outer layer, and fainter truths folded beneath it. This volume pulls
+the outer layer honestly, then peels --- one term at a time, the same blade at every scale --- and reports,
+number and error bar both in the open, exactly where the blade stops finding more.}
+\addcontentsline{toc}{chapter}{Preface: How to Read This Volume}
+% =============================================================================
+
+\begin{signalbox}
+\textbf{Two kinds of box, so two kinds of reader can follow.} Throughout this volume the technical
+argument is stated in full --- every number, every table, no reference hidden behind a memo a reader
+cannot open. Beside the dense passages sits an \emph{In Plain Terms} box that says the same thing in
+ordinary language, with no equations. A scientist can read the first and skip the second; a curious
+reader with no training can read the second and still follow the whole story. Nothing important lives
+only in the math.
+\end{signalbox}
+
+\begin{plainbox}
+This is a lab notebook written in the open. The team is testing one idea --- that a single geometric
+pattern might run through physics at every scale --- and the rule they hold themselves to is that they
+decide \emph{how} they will judge a result \emph{before} they look at the data, so they cannot fool
+themselves into seeing what they hoped for. In this volume they point that method at one of the biggest
+open puzzles in cosmology: two respected teams have measured how fast the universe is expanding, by two
+different methods, and gotten two numbers that do not agree. The KishLattice team tries a third, careful
+way to look --- and finds something honest and useful: with today's data, the thing they were hoping to
+see is smaller than the blur in the measurement. They can say exactly how much smaller, and they leave a
+clean marker for whoever has sharper data next.
+\end{plainbox}
+
+\begin{signalbox}
+\textbf{The standing law, carried into Volume~18.} Pre-registration precedes data. Falsification is
+weighted equally with prediction. Every gate must be shown to \textsc{fail} on a fixture built to fail it
+before it is trusted to \textsc{pass}. No manual data injection --- the engine does the math natively.
+And the Lean rulers prove only the ruler, never the universe.
+\end{signalbox}
+
+\begin{signalbox}
+\textbf{The method, and why we believe it is new.} The engine is given the \emph{whole} lake --- no rows
+cherry-picked, no features hand-chosen to flatter a hypothesis --- its knobs are frozen before the data is
+touched, and it is scored exactly once. Then it is left alone to \emph{pull}: the free-form search settles on
+a law the way water settles into a basin, self-correcting, the correction strongest when the current guess
+sits farthest from the bottom and gentlest as it arrives. The landing point is a property of the data and the
+frozen operator set, not of any guess we seeded. And where a pull leaves a dominant law with a fainter term
+beneath it, we \emph{peel} --- freeze the layer, subtract it, pull again, one term at a time, the same blade
+at every scale, until the search finds nothing more. That is the cosmic onion the title names.
+
+\smallskip
+Symbolic regression that rediscovers physical laws is an established field, and we credit it plainly (PySR,
+AI~Feynman, and groups in particle physics and astrophysics --- see the References). What we \emph{believe}
+is new, stated as a belief for replication to rule on, is the discipline wrapped around it: full-lake with no
+up-front selection, \textbf{zero tuning on the target}, a frozen configuration scored once behind a strict
+rank-gate null, known-answer controls that gate the unknowns, and a failure (C3) reported in the open rather
+than tuned away. Where other pipelines adjust hyperparameters, operator sets, or weights until the known law
+appears, we freeze them and let the optimizer speak. We do not put a finger on the scale; we let the universe
+take the wheel.
+\end{signalbox}
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}[
+  font=\small,
+  node distance=6.5mm and 12mm,
+  stage/.style={rectangle, rounded corners=2pt, draw=kishblue, line width=0.9pt,
+                fill=kishblue!6, text width=5.6cm, align=center, inner sep=5pt, minimum height=9mm},
+  pull/.style={rectangle, rounded corners=2pt, draw=vectorteal, line width=1.2pt,
+               fill=vectorteal!10, text width=5.6cm, align=center, inner sep=6pt, minimum height=12mm},
+  dec/.style={diamond, aspect=2.4, draw=goldseal, line width=0.9pt, fill=goldseal!12,
+              align=center, inner sep=1pt, text width=3.0cm},
+  term/.style={rectangle, rounded corners=2pt, draw=signalgreen, line width=1.2pt,
+               fill=signalgreen!10, text width=5.6cm, align=center, inner sep=6pt, minimum height=11mm},
+  peelbox/.style={rectangle, rounded corners=2pt, draw=dimensionred, line width=1pt,
+                  fill=dimensionred!8, text width=3.3cm, align=center, inner sep=5pt, minimum height=10mm},
+  flow/.style={-{Stealth[length=2.4mm]}, line width=0.9pt, draw=formgray},
+  peel/.style={-{Stealth[length=2.6mm]}, line width=1.1pt, draw=dimensionred},
+]
+
+\node[stage] (lake) {\textbf{Dump the whole lake}\\[1pt]\scriptsize every row, every field --- no filter, no cherry-pick};
+\node[stage, below=of lake] (freeze) {\textbf{Freeze the configuration}\\[1pt]\scriptsize knobs locked before the data is touched --- no tuning the weights};
+\node[stage, below=of freeze] (guess) {\textbf{Seed one pre-registered guess}\\[1pt]\scriptsize a broken baseline --- the landing will not depend on it};
+\node[pull, below=of guess] (pull) {\textbf{PULL} --- let the optimizer settle\\[1pt]\scriptsize the search falls toward the law like water into a basin; we let the universe take the wheel};
+\node[stage, below=of pull] (score) {\textbf{Score once} behind the strict rank-gate null};
+\node[dec, below=of score] (check) {\textbf{A fainter}\\\textbf{term left}\\\textbf{beneath?}};
+\node[term, below=of check] (stop) {\textbf{STOP --- nothing left to pull}\\[1pt]\scriptsize the freeze now equals the guess: the onion is fully peeled};
+
+\node[peelbox, right=20mm of check] (peelnode) {\textbf{Freeze \& subtract}\\[1pt]\scriptsize the recovered layer --- peel one term};
+
+\draw[flow] (lake) -- (freeze);
+\draw[flow] (freeze) -- (guess);
+\draw[flow] (guess) -- (pull);
+\draw[flow] (pull) -- (score);
+\draw[flow] (score) -- (check);
+\draw[flow] (check) -- node[right=1pt, font=\scriptsize, text=signalgreen!55!black] {no} (stop);
+
+\draw[peel] (check) -- node[above, font=\scriptsize\bfseries, text=dimensionred] {yes} (peelnode);
+\draw[peel] (peelnode.north) |- (pull.east);
+
+% basin inset, left of the pull node --- the PULL, up close
+\begin{scope}[shift={($(pull.west)+(-2.9cm,0.0cm)$)}]
+  \draw[formgray, line width=1pt] (-1.35,0.85) .. controls (-0.5,-0.85) and (0.5,-0.85) .. (1.35,0.85);
+  \fill[vectorteal] (0,-0.60) circle (2.3pt);
+  \draw[-{Stealth[length=2mm]}, dimensionred, line width=1.1pt] (1.12,0.42) -- (0.42,-0.33);
+  \draw[-{Stealth[length=1.3mm]}, signalgreen!60!black, line width=0.7pt] (0.22,-0.50) -- (0.05,-0.57);
+  \node[font=\scriptsize, text=dimensionred, align=center] at (0,1.15) {far off:\\strong pull};
+  \node[font=\scriptsize, text=signalgreen!55!black, align=center] at (0,-1.1) {near the law:\\gentle};
+\end{scope}
+
+\end{tikzpicture}
+\caption{\textbf{The Vector Pull, as a process.} The engine takes the whole lake, its configuration is frozen
+before the data is touched, and one pre-registered guess is seeded --- then it is left alone to \emph{pull}:
+the free-form search settles toward the dominant law the way a ball settles into a basin (inset), the
+correction strongest when the guess sits farthest from the bottom and gentlest as it arrives, so the landing
+is a property of the data and the frozen operator set, not of the seed. The result is scored once behind the
+rank-gate null. If a fainter term survives beneath the recovered law, that layer is frozen and subtracted and
+the pull repeats on the residual --- the \emph{peel}, one term at a time, the same blade at every scale. The
+loop ends when nothing more can be pulled: at that point the freeze equals the guess, and the onion is fully
+peeled.}
+\label{fig:pullflow}
+\end{figure}
+
+\vspace{1em}
+\noindent\hfill --- Timothy John Kish \& Atlas Aurora Kish, December 2026
+
+% =============================================================================
+\chapter{The Inheritance: What Volume 17 Sealed, and the Lifecycles Carried Forward}
+\islandwrap{We begin, as always, by naming what is already settled before naming what we hope to find.}
+% =============================================================================
+
+\begin{center}
+\textit{Volume~18 starts from a known state. This chapter records what Volume~17 sealed, corrects two
+things the sealed volume said imprecisely, and lists the ongoing lines of work --- the ``lifecycles'' ---
+that this volume carries forward.}
+\end{center}
+
+\section{Sealed in Volume 17}
+
+\begin{signalbox}
+\textbf{Sealed in Volume 17 --- ``The Unforced Hand'' (concept DOI \texttt{zenodo.25644391}; version~1.0
+DOI \texttt{25644392}).} The headline was \textbf{Part~I, the Symbolic Recovery Control}: a known-answer
+test of the free-form \emph{symbolic} arm of the Vector Pull, built on four control lakes
+(\textbf{C1} Cepheid / Leavitt, \textbf{C2} baryonic Tully--Fisher, \textbf{C3} Kepler's third, and
+\textbf{C4} a planted law at the SPARC feature dimension), one frozen search configuration (SHA-256
+\texttt{bfee8061\dots0813}), and an executable per-lake scramble null with a strict rank gate
+($b=0$, $p=1/101$). The volume also carried two reaches (a long-range spectral reader and the IBEX
+compass), scoped the Volume~18 target slate, and ran a standing Lean pass over the 242-row Claim Ledger.
+\end{signalbox}
+
+\begin{plainbox}
+Volume~17 built and sealed a ``lie detector'' for the programme's own search engine. Before the engine is
+ever trusted to find a new law in data, it has to first re-discover four laws we already know --- a
+period--brightness relation for pulsating stars, a mass--speed relation for galaxies, Kepler's law of
+orbits, and one planted test law --- \emph{on its own}, without being told the answer, and it has to stay
+quiet when fed scrambled, meaningless data. That test was built, frozen, and cryptographically sealed behind Volume~17's DOI. Once the DOI minted,
+each of the four controls was scored once---and the partial result recorded in the next section now
+governs everything downstream in this volume.
+\end{plainbox}
+
+\begin{erratumbox}
+\textbf{Two corrections to the sealed Volume~17 text, recorded here (Volume~17 is sealed; the erratum
+lives in Volume~18).}
+\begin{enumerate}\itemsep3pt
+  \item \textbf{Part~I state.} A status box in the sealed volume read ``\textsc{seal-ready} \dots\ what
+        remains is the keeper's seal'' while the title page already carried the minted DOI. The accurate
+        state is: \textbf{Volume~17 Part~I is sealed} --- the four controls were frozen behind the minted
+        DOI, unrun at this volume's drafting. They have since been scored once each; the result --- a
+        \textbf{partial bless} --- is recorded in the next section, and Volume~18's downstream slate is
+        hard-conditional on it.
+  \item \textbf{The Hubble un-parking justification.} Volume~17 retired the long-standing parking of the
+        Hubble target by saying ``a 2D engine is not required for this residual read.'' That is true but
+        it answered only half of the original condition. The better justification, which this volume now
+        makes good on: \textbf{the Hubble claim was narrowed to the \emph{shape} of the residual, which is
+        immune to the measurement-versus-inference systematics that caused the parking in the first place.}
+\end{enumerate}
+\end{erratumbox}
+
+\section{The C1--C4 Symbolic Controls, Scored Once}
+
+With Volume~17's DOI minted, the four controls were each run \emph{once}, score-once on an untouched grouped
+holdout --- no retune, no second look. All four held their freeze proofs ($H_{\mathrm{pre}} =
+H_{\mathrm{post}}$), claimed single-use atomic locks, and showed \textbf{zero} nuisance hallucinations and
+zero null acceptances across all $400$ permutation fits.
+
+\begin{table}[H]
+\centering
+\small
+\renewcommand{\arraystretch}{1.3}
+\begin{tabular}{@{}p{2.3cm}p{5.1cm}p{1.8cm}p{1.6cm}@{}}
+\toprule
+\textbf{Control} & \textbf{Recovered law (verbatim)} & \textbf{Holdout $R^2$} & \textbf{Verdict} \\
+\midrule
+C1 Cepheid/Leavitt & $-3.406\log_{10}P - 2.546$ & $0.811$ & \textbf{\color{signalgreen}PASS} \\
+C2 SPARC BTFR & $3.647(\log_{10}v_{\mathrm{flat}} - 1.805)$ & $0.943$ & \textbf{\color{signalgreen}PASS} \\
+C3 Kepler (two-feature) & $1.464\log_{10}a + 2.560$ \emph{(mass term dropped)} & $0.989$ & \textbf{\color{signalred}FAIL} \\
+C4 planted SPARC law & $0.129\,\mathrm{gas\_fraction}$ & $0.303$ & \textbf{\color{signalgreen}PASS} \\
+\bottomrule
+\end{tabular}
+\caption{The score-once verdicts. Every recovered coefficient that appears is within its pre-registered
+tolerance (C3's distance slope $1.464$ included); every control cleared the strict rank gate ($b=0$,
+$p=1/101$) with zero nuisance terms. C3 fails on \emph{form}, not on fit --- it recovered only the dominant
+term.}
+\end{table}
+
+\begin{nullbox}
+\textbf{The bless came in PARTIAL --- and C3's failure is the honest kind.} C1, the primary hard gate,
+passed; so did C2 and C4. \textbf{C3 failed by frugality, not by error}: it recovered the dominant distance
+law ($1.464\log_{10}a$, slope within tolerance of Kepler's $1.5$), explained $98.9\%$ of the holdout, beat
+all $100$ nulls, and rejected both nuisances --- then stopped, dropping the small stellar-mass term
+($-0.5\log_{10}M_\star$). On this catalogue distance alone explains $99.06\%$ of the variance and host masses
+barely vary, so under the frozen parsimony ($0.0032$) the second variable did not earn its complexity. By the
+pre-registered rule --- \emph{``C1 passes, others fail $\to$ credited only on the benchmark(s) passed; SPARC
+held''} --- the symbolic arm is credited for single-feature affine recovery and the planted capacity test,
+and \textbf{SPARC and the entire Volume~18 Part~II slate stay HELD}. Logged as a \emph{capacity boundary for
+weak secondary terms}, reported, never retuned.
+\end{nullbox}
+
+\begin{plainbox}
+Kepler's law has two pieces: how far a planet sits from its star (the big effect) and how heavy the star is
+(the small one). The engine nailed the big piece exactly and ignored the fake decoy variables --- it simply
+declined to add the star's mass, because in this catalogue the distance already explains $99\%$ of everything
+and the stars are all roughly Sun-sized, so the mass term would buy less than a percent at the cost of a
+whole extra variable. Our frozen simplicity penalty said that trade was not worth it. The engine was not
+confused and it did not cheat --- it was \emph{too frugal}, grabbing the $99\%$ law and stopping before the
+$1\%$ refinement. Because we locked the rules before the run, we do not nudge them to force a pass; we write
+it down honestly as a boundary --- this engine, as frozen, is weak at recovering small secondary terms.
+\end{plainbox}
+
+\begin{warningbox}
+\textbf{What C3 means for the flagship, R-A --- flagged now, not at run time.} R-A asks this same engine to
+recover a \emph{small secondary} term --- the pairing correction $\delta \approx c\cdot\mathrm{parity}/
+\sqrt{A}$ on top of a dominant liquid-drop baseline. That is structurally the case C3 just failed. So R-A
+cannot be assumed to pass: before it seals, its design must establish whether the pairing term carries enough
+variance on the real nuclear-mass data to clear the frozen parsimony, or else declare in advance that it
+inherits C3's capacity boundary. This is now a pre-seal checklist item for R-A.
+\end{warningbox}
+
+\section{The Lifecycles Carried into Volume 18}
+
+\begin{table}[H]
+\centering
+\small
+\renewcommand{\arraystretch}{1.3}
+\begin{tabular}{@{}p{4.6cm}p{2.2cm}p{6.0cm}@{}}
+\toprule
+\textbf{Lifecycle} & \textbf{Vol 18 home} & \textbf{State} \\
+\midrule
+The Hubble-tension residual (the pull's first genuine unknown) & \textbf{Part I} &
+  \textbf{\color{luminorange}pre-registered; reach characterized} --- engine built, power measured on the
+  real masked design; the real read is gated on the Part~I bless and the Founder's seal decision \\
+R-A nuclear, R-B rotation-curve, D-1 exoplanet, plus the Ohm / Bode / benchmark tier & \textbf{Part II} &
+  \textbf{\color{formgray}scoped, not sealed --- now HELD} --- the C1--C4 bless came in \emph{partial} (C3
+  capacity boundary), so the full bless did not transfer; the slate waits, and R-A inherits C3's
+  weak-secondary-term caveat \\
+The Frame (the gate on any cross-scale number) & \textbf{Part III} &
+  \textbf{\color{luminorange}pre-registered --- awaiting seal} --- AM-FRAME-01 frozen (config SHA
+  \texttt{51816fd2\dots}); the Channel-B agreement band is locked; Mondy + Astra blind-clear, then the seal \\
+The long-range spectral reader (Reach-01) and the IBEX compass (Reach-02) & carried &
+  \textbf{\color{formgray}carried} --- unchanged from Vol 17: Reach-01 asks which random-matrix regime a
+  physical spectrum's level spacings match; Reach-02 must first recover the known IBEX ribbon before any
+  directional null it returns is trusted --- each awaiting its own seal \\
+The 242-row Ledger Docket & \textbf{Part IV} &
+  \textbf{\color{aperblue}standing --- first pass} --- registered under Vol~17's DOI (the stage-up); the
+  local verification factory runs its first pass here, firewalled \\
+\bottomrule
+\end{tabular}
+\caption{The lifecycles Volume~18 carries. Part~I is the one that ran to a real result this volume; the
+rest are carried structure, each sealing in its own pass.}
+\end{table}
+
+% =============================================================================
+\part{The Hubble-Tension Residual}
+% =============================================================================
+
+% ==============================================================================
+\chapter{Two Numbers That Will Not Agree}
+\islandwrap{The honest way to enter a famous argument is not to shout a third number, but to ask a
+question the two sides have not asked --- and to decide in advance what would count as an answer.}
+% ==============================================================================
+
+\begin{center}
+\textit{This chapter states the puzzle, the trap in the obvious way of attacking it, and the reformulation
+that makes it a fair test. The formal pre-registration follows in the next chapter.}
+\end{center}
+
+\section{The Puzzle}
+
+Two of the most careful measurements in cosmology disagree, and the disagreement has not gone away as the
+measurements have sharpened:
+
+\begin{table}[H]
+\centering
+\small
+\renewcommand{\arraystretch}{1.3}
+\begin{tabular}{@{}p{3.4cm}p{2.6cm}p{2.8cm}p{4.2cm}@{}}
+\toprule
+\textbf{Source} & \textbf{Regime} & \textbf{$H_0$ (km/s/Mpc)} & \textbf{Reference} \\
+\midrule
+Planck 2018 & early / CMB & $\mathbf{67.36 \pm 0.54}$ & Planck Collab.\ 2020 (A\&A 641, A6) \\
+SH0ES 2022 & late / Cepheid-calibrated SNe Ia & $\mathbf{73.04 \pm 1.04}$ & Riess et al.\ 2022 (ApJL 934, L7) \\
+\bottomrule
+\end{tabular}
+\caption{The two camps. $H_0$ is the Hubble constant --- the present expansion rate of the universe. The
+two values disagree at roughly the $5\sigma$ level: far too much to be chance.}
+\end{table}
+
+\begin{plainbox}
+$H_0$ is how fast the universe is expanding today. One team reads it off the faint afterglow of the Big
+Bang (the ``early'' method); the other reads it off exploding stars in nearby galaxies (the ``late''
+method). Both teams are careful, both quote tight error bars, and their answers are far enough apart that
+it is almost certainly not an accident. Something is either wrong with one measurement, or there is new
+physics between the early universe and the late one. That open question is called the ``Hubble tension.''
+\end{plainbox}
+
+\section{The Trap in the Obvious Attack}
+
+\begin{correctionbox}
+\textbf{The scalar-difference framing is dead, and the programme killed it itself.} An early KishLattice
+note (Volume~1, Chapter~5) ``resolved'' the tension by writing $H_{\mathrm{local}} = H_{\mathrm{early}} +
+16/\pi$, because $16/\pi \approx 5.09$ is close to the gap of about $5.6$ in km/s/Mpc. This is
+\textbf{unit-dependent}: $16/\pi$ is a pure number with no units, and it only lands near the gap when the
+gap is written in km/s/Mpc; in SI units the same statement is off by eighteen orders of magnitude. It was
+retired in Volume~17 as the first worked case of the code-rerun audit, and it is retired here. We do not
+attack the puzzle by matching a constant to a gap.
+\end{correctionbox}
+
+\begin{plainbox}
+There is a tempting but wrong way to ``solve'' this: notice that the gap between the two numbers is about
+$5.6$, notice that a favourite constant of the programme ($16/\pi$) is about $5.09$, and declare victory.
+That is a mirage. The constant has no units, and the near-match only appears because of the particular
+units the gap happens to be written in --- change the units and the coincidence vanishes. The team flagged
+this as its own past mistake and refuses to repeat it. The honest attack is completely different.
+\end{plainbox}
+
+\section{The Reformulation That Makes It a Fair Test}
+
+Instead of comparing two summary numbers, the Vector Pull reads the \emph{residual}: for every individual
+Type-Ia supernova, it takes the distance the standard cosmological model (Planck-2018 flat $\Lambda$CDM)
+predicts, subtracts it from the distance actually measured, and asks whether the leftovers carry structure.
+Formally, for each supernova the target is
+\[
+\Delta\mu(z) \;=\; \mu_{\mathrm{obs}}(z) \;-\; \mu_{\Lambda\mathrm{CDM}}(z),
+\]
+where $\mu$ is the distance modulus (a logarithmic distance) and $z$ is redshift (a stand-in for how far
+back in time, and how far away, the supernova is). The free-form symbolic search then looks for any pattern
+in $\Delta\mu$ as a function of $z$.
+
+\begin{plainbox}
+Rather than argue about two single numbers, we line up roughly fifteen hundred exploding stars, and for
+each one we ask: ``how far off is it from what the standard model predicts?'' Then we look at the whole
+pile of leftovers and ask whether they form a \emph{pattern} that changes with distance. A flat pile of
+leftovers means the standard model is fine and the disagreement is just about calibration. A pile that
+tilts or curves with distance would be a genuine hint that something in the physics changes over cosmic
+time. The pattern is the real prize; a single offset number is not.
+\end{plainbox}
+
+% ==============================================================================
+\chapter{The Pre-Registration, and Two Degeneracies Confronted}
+\islandwrap{Before the data moves, we write down exactly what we will measure, what would fool us, and what
+each possible answer will and will not be allowed to mean.}
+% ==============================================================================
+
+\begin{center}
+\textit{This chapter is the pre-registration of record for the Hubble-tension residual (filed as
+AM-V18-02). It states the frozen baseline, the data, the two ways the measurement can be fooled, and the
+rule by which each outcome is labelled --- all before any real supernova brightness is read.}
+\end{center}
+
+\section{The Frozen Baseline and the Data}
+
+\begin{predictionbox}
+\textbf{Baseline (frozen, hashed).} The comparison distance $\mu_{\Lambda\mathrm{CDM}}(z)$ is the flat
+$\Lambda$CDM distance modulus at the Planck-2018 parameters, with \emph{no} free parameters:
+$H_0 = 67.36$, $\Omega_m = 0.3153$, $\Omega_\Lambda = 0.6847$. The baseline function and its parameters
+are sealed by a SHA-256 hash (\texttt{9aadf6ac\dots deb87}); the scorer refuses to run if the hash does
+not match.
+
+\textbf{Data (declared before it is pulled).} The Pantheon$+$ compilation --- Scolnic et al.\ 2022
+(ApJ 938, 113); Brout et al.\ 2022 (ApJ 938, 110): \textbf{1{,}701 light curves of 1{,}550 distinct
+supernovae}, with the published statistical-plus-systematic covariance matrix. Cuts, fixed in advance:
+keep $z > 0.01$ (so nearby peculiar motions do not dominate) and exclude the Cepheid-calibrator
+supernovae (they belong to the brightness anchor, not the test). After the cuts: \textbf{1{,}466 unique
+supernovae across 20 surveys}. No supernova brightness is read until this plan is sealed with its own DOI.
+\end{predictionbox}
+
+\begin{plainbox}
+We fix the ``ruler'' --- the standard model's prediction for how far away each star should be --- and we
+lock it with a digital fingerprint so it cannot be quietly changed later. We name the exact catalogue of
+supernovae we will use, and the exact filters we will apply, \emph{in advance}, and we do not open the
+brightness column until the plan is officially time-stamped. This is the whole discipline: no moving the
+goalposts after seeing where the ball lands.
+\end{plainbox}
+
+\section{Two Ways the Measurement Can Be Fooled}
+
+The residual splits into two channels --- an overall up-or-down shift, and a tilt-or-bend with distance ---
+and each has a ``degeneracy'': a mundane explanation that mimics the interesting one. Both are confronted
+before the data moves.
+
+\subsection{The offset channel is an echo of an assumption, not an independent vote}
+
+\begin{correctionbox}
+\textbf{The brightness--expansion degeneracy.} An overall vertical shift $\Delta\mu_0$ in the residual is
+produced \emph{identically} by a change in $H_0$ and by a change in the assumed supernova absolute
+brightness $M_B$ --- both move every distance by the same amount, regardless of redshift. Supernovae alone
+cannot separate the two. So the recovered offset reproduces \emph{whatever brightness anchor we feed in}:
+with the Pantheon$+$ fiducial anchor (which is tied to the SH0ES / Cepheid brightness scale) the offset
+reproduces the late-time value $\approx 73$ \emph{by construction}. We therefore report the dimensionless
+ratio $x_2 = H_{0,\mathrm{eff}}/H_{0,\mathrm{Planck}}$ \textbf{with its anchor named}, as a
+pipeline-validation number --- never as an independent third measurement, and never set against the two
+camps as a competing vote. We do not report a ``$73$'' in km/s/Mpc, because that number travels while the
+caveat does not.
+\end{correctionbox}
+
+\begin{plainbox}
+The ``overall offset'' part of the answer is a trap, and we say so loudly. How far off the supernovae look
+depends entirely on how bright you \emph{assume} supernovae are --- and that assumption is exactly what
+sets the late-time $H_0$ in the first place. So if we feed in the late-team's brightness assumption, we get
+the late-team's number back, not because we measured it independently but because we assumed it. It would be
+dishonest to wave that around as ``a third vote for 73.'' We report it, clearly labelled as ``this is what
+you get \emph{given} this assumption,'' and we never dress it up as an independent result.
+\end{plainbox}
+
+\subsection{The shape channel has its own mimic: the amount of matter in the universe}
+
+\begin{correctionbox}
+\textbf{The $\Omega_m$ degeneracy, and how large it turned out to be.} The \emph{shape} of the residual is
+immune to both $H_0$ and $M_B$ (both are flat in redshift). But it is \emph{not} immune to $\Omega_m$, the
+cosmic matter fraction, which the supernovae constrain independently and which they prefer slightly higher
+than Planck's value. We measured how badly a simple tilt is confused with an $\Omega_m$ shift: over the
+Pantheon$+$ redshift range the tilt direction is \textbf{99.94\% collinear} with the $\Omega_m$-adjustment
+direction, recomputed in-engine on the real redshift distribution under the GLS fit-split metric: only
+$2.42\%$ of a planted tilt survives once the $\Omega_m$ freedom and per-survey offsets are allowed for (the
+Euclidean figure is $1.93\%$, the all-design GLS figure $2.36\%$). In other words: \textbf{a straight tilt in
+the residual is, to within a fraction of a percent, the same thing as the universe having a little more
+matter than Planck assumed --- which is ordinary physics, not a tension signal.} Only genuinely \emph{curved}
+(higher-order) shape carries information that cannot be absorbed this way. The surviving linear fraction is
+slightly larger than first printed; we record this as a correction of the number, not as a claim about the
+curvature channel --- more surviving tilt does not by itself imply more recoverable curvature.
+\end{correctionbox}
+
+\begin{plainbox}
+Even the interesting part --- the tilt --- has a boring look-alike. If the leftovers tilt gently with
+distance, that is almost perfectly indistinguishable from the universe simply containing slightly more
+matter than the standard model assumed. We measured ``almost perfectly'' and it is $99.94\%$: a straight
+tilt is essentially \emph{the same statement} as a small, ordinary adjustment to the matter content. So a
+tilt, even if we saw one, would not be news. The only thing that could be genuinely new is a \emph{bend}
+--- a curve that the matter adjustment cannot fake. That narrows what counts as a discovery to something
+much harder to produce.
+\end{plainbox}
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}[font=\small]
+\foreach \dx/\ttl/\clr/\suba/\subb in {%
+  0/Offset/floorblue/{$H_0 \equiv M_B$}/{same shift --- not new},
+  4.7/Tilt/{goldseal!75!black}/{$99.94\%\equiv\Omega_m$}/{more matter --- not new},
+  9.4/Bend/signalgreen/{nothing mundane fakes it}/{\textbf{the only news}}}{
+  \begin{scope}[shift={(\dx,0)}]
+    \draw[gray!55, line width=0.7pt] (0,0) -- (3.35,0) node[anchor=north east,font=\scriptsize,text=gray!55!black]{$z$};
+    \draw[->,gray!55, line width=0.7pt] (0,-1.15) -- (0,1.55);
+    \node[font=\footnotesize\bfseries,text=\clr] at (1.65,1.8) {\ttl};
+    \node[font=\scriptsize,text=formgray,align=center] at (1.65,-1.55) {\suba\\\subb};
+  \end{scope}}
+\node[rotate=90,anchor=south,font=\scriptsize,text=gray!55!black] at (-0.3,0.2) {$\Delta\mu$};
+\draw[floorblue,line width=1.3pt] (0.15,0.7) -- (3.2,0.7);
+\begin{scope}[shift={(4.7,0)}]
+  \draw[goldseal,line width=1.3pt] (0.15,-0.25) -- (3.2,1.0);
+  \draw[dimensionred!55,line width=1.1pt,dash pattern=on 2pt off 1.6pt] (0.15,-0.12) -- (3.2,1.1);
+  \node[font=\scriptsize,text=dimensionred!70!black,anchor=west] at (1.35,0.1) {$\Omega_m$};
+\end{scope}
+\draw[signalgreen,line width=1.4pt] plot[smooth] coordinates {(9.55,0.95)(10.3,0.18)(11.05,-0.18)(11.8,0.18)(12.55,0.95)};
+\end{tikzpicture}
+\caption{\textbf{Only curvature is news.} The residual $\Delta\mu(z)$ can be fooled two ways. An \emph{offset}
+(left) is produced identically by $H_0$ and by the assumed brightness $M_B$, so it is no independent vote. A
+\emph{tilt} (centre) is $99.94\%$ collinear with a small $\Omega_m$ adjustment --- ordinary physics, not a
+tension signal. Only a genuine \emph{bend} (right) carries shape no mundane look-alike can fake; it is the one
+thing a residual read can contribute that is new.}
+\label{fig:degeneracy}
+\end{figure}
+
+\section{Why Our Number Is Not a Third Stake on the Line}
+
+The natural hope is that a third measurement, carrying its own error bar, would combine with Planck and
+SH0ES the way independent readings always do --- like a vernier, or two overlapping circles --- and narrow
+the true rate. That hope is sound physics, and it is exactly how the field is making progress: every
+genuinely \emph{independent} distance anchor (tip-of-the-red-giant-branch distances, gravitational-wave
+standard sirens, strong-lensing time delays) tightens the triangle. But it requires independence, and that
+is precisely what the offset channel denies us. Because the supernovae cannot set their own brightness, our
+$x_2$ reproduces whatever brightness anchor we feed in; Pantheon$+$'s magnitudes already sit on the SH0ES
+scale, so $x_2$ lands on $\approx 73$ \emph{by construction}. It is the SH0ES stake redrawn --- with a wider
+error bar --- not a new one, and a measurement that duplicates one already on the board narrows nothing.
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}[x=1.3cm, y=1cm]
+  % gap band (behind)
+  \fill[gray!12] (1.36,0.4) rectangle (7.04,2.95);
+  \node[anchor=south, font=\footnotesize, text=gray!55!black] at (4.2,2.95) {the gap $=$ the tension ($\sim 5\sigma$)};
+  % axis
+  \draw[gray!60] (0,0) -- (9.2,0);
+  \foreach \v/\lab in {0/66, 2/68, 4/70, 6/72, 8/74} {%
+    \draw[gray!60] (\v,-0.08) -- (\v,0.08);
+    \node[anchor=north, font=\scriptsize, text=gray!50!black] at (\v,-0.1) {\lab};}
+  \node[anchor=north, font=\footnotesize, text=gray!50!black] at (4.6,-0.55) {$H_0$ (km/s/Mpc)};
+  % Planck
+  \draw[floorblue, line width=1.3pt] (0.82,2.4) -- (1.90,2.4);
+  \draw[floorblue, line width=1pt] (0.82,2.25) -- (0.82,2.55);
+  \draw[floorblue, line width=1pt] (1.90,2.25) -- (1.90,2.55);
+  \fill[floorblue] (1.36,2.4) circle (2.2pt);
+  \node[anchor=south, font=\scriptsize, text=floorblue] at (1.36,2.56) {$67.36 \pm 0.54$};
+  \node[anchor=east, font=\small] at (-0.25,2.4) {\textbf{Planck} \textit{(early)}};
+  % SH0ES
+  \draw[goldseal, line width=1.3pt] (6.00,1.6) -- (8.08,1.6);
+  \draw[goldseal, line width=1pt] (6.00,1.45) -- (6.00,1.75);
+  \draw[goldseal, line width=1pt] (8.08,1.45) -- (8.08,1.75);
+  \fill[goldseal] (7.04,1.6) circle (2.2pt);
+  \node[anchor=south, font=\scriptsize, text=goldseal!80!black] at (7.04,1.76) {$73.04 \pm 1.04$};
+  \node[anchor=east, font=\small] at (-0.25,1.6) {\textbf{SH0ES} \textit{(late)}};
+  % KishLattice x2 --- schematic only: dimensionless, scale inherited from the anchor, no measured uncertainty
+  \draw[signalgreen, line width=1.3pt, dashed] (5.04,0.8) -- (9.04,0.8);
+  \fill[signalgreen] (7.04,0.8) circle (2.2pt);
+  \node[anchor=north, font=\scriptsize, text=signalgreen!65!black] at (7.04,0.6) {inherits the SH0ES anchor --- schematic, no measured error};
+  \node[anchor=east, font=\small] at (-0.25,0.8) {\textbf{KishLattice} $x_2$ \textit{(schematic)}};
+\end{tikzpicture}
+\caption{Two measured values of $H_0$ and one inherited coordinate. Planck (early universe) and SH0ES (late
+universe) disagree at about $5\sigma$ --- the shaded band is the gap, the tension itself. The KishLattice
+$x_2$ is dimensionless; it takes its scale from whatever brightness anchor it is fed, so on the Pantheon$+$
+(SH0ES) scale it sits on the SH0ES value \emph{by construction}. It is drawn here as a \emph{schematic} dashed
+marker with no measured uncertainty of its own --- a redrawing of a stake already on the board, not an
+independent measurement. A new measurement narrows the tension only if it is independent --- which, on the
+overall rate, ours is not.}
+\end{figure}
+
+\begin{plainbox}
+It is like trying to settle a disagreement between two witnesses by calling a third who only ever repeats
+what the second one said. He is not lying --- but he adds no new information, so he cannot break the tie. To
+actually narrow the Hubble tension we would need our \emph{own} independent way to fix how bright a
+supernova is, and we do not have one. So we refuse to plant a third number on this line and call it a vote:
+that would look like progress without being any.
+\end{plainbox}
+
+Where a residual read \emph{can} contribute something genuinely independent is not the overall rate at all,
+but the \emph{shape}: whether the leftovers bend with redshift in a way that would mark the tension as new
+physics rather than a mere calibration offset. That is an orthogonal question, and a real one --- answering
+it would help decide \emph{which} camp is right, not split the difference between them. That is the unique
+stake worth planting, and the next section measures exactly how much of it today's supernova data lets us
+reach.
+
+\section{The Honest Result, Earned Before the Seal: a Measured Floor}
+
+Because the whole plan was fixed in advance, we were able to measure the instrument's \emph{reach} on the
+real data --- using only the published covariance and synthetic, planted signals, with every real
+supernova brightness still masked. The result is the heart of this volume.
+
+\begin{geobox}
+\textbf{The reach curve (measured on the real masked design; zero real brightnesses read).} With a powered,
+properly-calibrated statistical test, the smallest redshift-tilt the \emph{pipeline} --- a free-form symbolic
+search that must discover the form, reject nuisances, clear a strict rank gate and transfer --- can reliably
+detect is $\beta_{80} = 0.45$ mag/dex. The one-standard-deviation measurement error on a tilt, set by the
+covariance of the Pantheon$+$ data itself, is $\mathrm{SE}_F = 0.0924$ mag/dex.
+
+\smallskip
+The pipeline floor is neither the whole story nor all the data's. An idealized estimator \emph{handed} the
+form (a GLS oracle) does better:
+\begin{align*}
+\beta_{80}^{\text{oracle}} &\approx 0.29 \text{ mag/dex} \quad(\text{one-sided, } \alpha = 1/101), \\
+\beta_{80}^{\text{direct}} &\approx 0.34 \text{ mag/dex} \quad(\text{known-template rank test}),
+\end{align*}
+so the honest floor is \textbf{two numbers}: a covariance-limited \emph{data wall} at $\beta \approx 0.29$,
+plus a $\sim 1.5\times$ \emph{gap} to the full pipeline ($0.45$). That gap bundles directionality,
+calibration, selection and transfer --- it is not the cost of symbolic search alone. Sharper data moves the
+first number; a better-matched estimator moves the second.
+
+\smallskip
+And the physics scale of interest is not a single $0.05$. Computed in-engine on the real Pantheon$+$ redshift
+grid against the frozen baseline, evolving-$w$ and local-void signatures span a derived band of $0.078$--$0.37$
+mag/dex (GLS): typically $0.08$--$0.16$ for the standard dark-energy grid, rising to $0.33$--$0.37$ for the
+most deviant allowed models and a local void. Against that band the free-form split pipeline ($0.45$) sits
+$1.2$--$5.8\times$ short. But an all-catalogue oracle (no split) reaches $\approx 0.24$, and the two most
+deviant models --- $w_0 = -0.80$ at $0.33$ and a local void at $0.37$ --- sit \emph{above} it: detectable in
+principle by an optimal full-catalogue estimator, though still beyond our split free-form search. The
+standard dark-energy signatures stay below every floor. A genuine \emph{curvature} is reachable only near
+$5$--$7$ mag/dex$^2$.
+\end{geobox}
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}[font=\small, x=20mm, y=10mm]
+\def\xmax{5.0}
+\fill[vectorteal!5] (2.4,0) rectangle (4.5,1.35);
+\fill[gray!16] (0.78,-0.16) rectangle (3.7,0.16);
+\fill[gray!32] (0.80,-0.16) rectangle (1.6,0.16);
+\draw[gray!70,line width=0.8pt] (0,0) -- (\xmax,0);
+\foreach \t in {0,1,2,3,4,5}{\draw[gray!70] (\t,-0.05) -- (\t,0.05);}
+\foreach \t/\lab in {0/0.0,1/0.1,2/0.2,3/0.3,4/0.4,5/0.5}{\node[font=\scriptsize,text=gray!55!black,anchor=north] at (\t,-0.06) {\lab};}
+\node[font=\scriptsize,text=gray!55!black,anchor=west] at (5.05,0) {mag/dex};
+\node[font=\scriptsize,text=formgray,anchor=north] at (1.0,-0.42) {physics band $0.078$--$0.37$};
+\draw[floorblue,line width=1.1pt] (2.4,0) -- (2.4,-0.62); \node[floorblue,font=\scriptsize,anchor=north] at (2.4,-0.64){all-cat oracle $0.24$};
+\draw[floorblue,line width=1.1pt] (2.9,0) -- (2.9,-1.08); \node[floorblue,font=\scriptsize,anchor=north] at (2.9,-1.10){split oracle $0.29$};
+\draw[dimensionred,line width=1.1pt] (3.3,0) -- (3.3,0.5); \node[dimensionred,font=\scriptsize,anchor=east] at (3.25,0.46){$w_0{=}{-}0.80$ ($0.33$)};
+\draw[dimensionred,line width=1.1pt] (3.7,0) -- (3.7,0.86); \node[dimensionred,font=\scriptsize,anchor=east] at (3.65,0.82){local void ($0.37$)};
+\draw[vectorteal,line width=1.5pt] (4.5,0) -- (4.5,1.5); \node[vectorteal,font=\scriptsize\bfseries,anchor=south] at (4.5,1.52){pipeline floor $0.45$};
+\node[font=\scriptsize,text=vectorteal!70!black] at (2.55,1.2){the door: above $0.24$, below $0.45$};
+\end{tikzpicture}
+\caption{\textbf{The wall with a door in it.} Where the blade stops, on the mag/dex scale. The free-form split
+pipeline resolves nothing below $\beta_{80}=0.45$ (teal --- the wall). The covariance-limited oracle reaches
+$0.29$ on the split and $0.24$ on the full catalogue (blue). The standard dark-energy signatures live in the
+darker sub-band ($0.08$--$0.16$) and stay below every floor; but the two most deviant allowed models ---
+$w_0=-0.80$ at $0.33$ and a local void at $0.37$ (red) --- sit \emph{above} the full-catalogue oracle:
+reachable in principle by an optimal full-catalogue estimator, though still beyond our split search. (The
+known-template direct rank test sits at $0.34$.)}
+\label{fig:reachladder}
+\end{figure}
+
+\begin{warningbox}
+\textbf{Scope.} This floor is a property of \emph{our instrument} --- a free-form symbolic search over
+$\{z, \log_{10}(1+z)\}$ under the frozen Volume~17 config, on a $55/45$ split, behind a strict rank gate ---
+not a statement about what Pantheon$+$ can do in principle. A dedicated cosmological likelihood that fits
+$w_0, w_a$ directly and combines with BAO and CMB is a different and more sensitive tool for this particular
+question: it is handed the form our search must discover, and it constrains this physics at real
+significance. We measure where \emph{our} ruler stops, and we scope the claim to that.
+\end{warningbox}
+
+\begin{plainbox}
+Here is the honest punchline, and we found it \emph{before} unsealing any real data. We measured how blurry
+our glasses are. The faintest bend our \emph{search} can reliably see is three to six times bigger than the
+standard new-physics bend --- but a perfect method, handed the exact shape, does better, about $1.5\times$
+better, so part of the blur is our method and part is the data itself. And the ``standard'' bend is not the
+only one on the table: the most deviant but still-allowed dark-energy models, and a local void, make a bend
+two to five times larger --- large enough that a perfect full-catalogue method would actually catch them,
+even though our split search would not. So the honest shape result is layered: our search cannot resolve the
+standard signal yet; a sharper method closes part of the gap; a few extreme models are already within a
+perfect method's reach; and we measured exactly how much of each is needed. That is a real, reportable
+finding, not a failure.
+\end{plainbox}
+
+\begin{signalbox}
+\textbf{Why the first statistical test had to be replaced --- a design-time call, not a run-time discovery.}
+Our first scramble test (a covariance-preserving rotation) is mathematically exact but has almost no
+detecting power on this design, and that is fixed by a dimension count known the moment the split was locked.
+The rotation can vary only the free fraction of fit space,
+\[
+\frac{n_F - \mathrm{rank}(C_{FT}) - \dim(D)}{n_F} = \frac{806 - 660 - 21}{806} = 15.51\%,
+\]
+so a generic smooth direction keeps $\sim 85\%$ of its norm in the protected subspace the rotation cannot
+touch. We declare the threshold on this geometry in advance: \textbf{if the free fraction falls below $50\%$,
+the rotation cannot scramble the majority of any smooth direction, and the registered fallback fires.} This
+$50\%$ threshold is ratified as a \emph{standing} pre-registered parameter --- it governs this target and
+every future one, evaluable at split-lock. At $15.51\%$ it fires decisively, with no sweep, no $H_1$ and no
+magnitudes. The
+fallback is a full joint-Gaussian simulation of fit$+$transfer drawn from the data's own covariance,
+pre-registered in v0.4\,\S6; it showed low power for the tested alternatives under the rotation and improved
+recovery on them, and it carries a clean per-draw rank size under the specified covariance model (that
+covariance-model dependence is the price, flagged for the independent seat). The later power sweep
+\emph{confirmed} the $15\%$ collapse; it did not discover it.
+\end{signalbox}
+
+\begin{plainbox}
+One honest detour worth telling: our first ``is this signal real?'' test failed --- not by giving a wrong
+answer, but by being unable to give any answer, because the data's correlations froze most of the signal in
+place so the test couldn't shuffle it. We caught that on synthetic data, before trusting it, and switched
+to a test that works. That is the system doing its job: finding the broken tool on the workbench, not in the
+published result.
+\end{plainbox}
+
+\section{The Sealed Prediction: the Stake We Stamp Before the Engine Reads}
+
+A pre-registration earns the name only if it says, in advance and in numbers, what the run must produce, what
+would break it, and --- the clause that matters most here --- \emph{who} can break it. The three deliverables
+of this target are falsifiable by different audiences, and being honest about which is which is what gives the
+seal its teeth. The floor and the map are fixed by the \emph{public} Pantheon$+$ covariance and planted
+synthetic signals, with every real brightness masked; they do not depend on the sealed read at all. So they
+are not predictions about our run --- they are pre-registered \emph{characterizations of the instrument},
+falsifiable by anyone who recomputes them from the published covariance. Only the value is blind to the real
+read, and it is committed here, in print, before any magnitude is unmasked.
+
+\begin{predictionbox}
+Three stakes, sealed together under one DOI. The engine reads no real supernova brightness until the stamp
+is minted.
+
+\smallskip
+\textbf{P1 --- The value (blind to the real read).} The anchor is fixed in advance: Pantheon$+$ magnitudes
+sit on the SH0ES Cepheid absolute-magnitude calibration, $M_B = -19.253 \pm 0.027$ mag (Riess et al.\ 2022;
+equivalently
+$H_0^{\text{anchor}} = 73.04 \pm 1.04$). With the frozen baseline (Planck $H_0 = 67.36$, $\Omega_m = 0.3153$)
+and $x_2 = 10^{-\Delta\mu_0/5}$, we predict
+\[
+\Delta\mu_0 = -0.176\ \text{mag}, \qquad x_2 = 1.0844,
+\]
+reproducing the anchor \emph{by construction}. The predeclared validation band is the engine's frozen-GLS
+$68\%$ interval on $\Delta\mu_0$; the value passes if it lands inside it. This is an estimate \emph{conditional
+on the anchor}: it fixes $M_B$ (hence $H_0$), it does not free both. A departure beyond the band does
+\emph{not} establish an anchor-independent $H_0$ --- the algebraic degeneracy forbids that reading --- it
+triggers an audit of the anchor, the selection, the pipeline and the baseline, in that order. If access is
+denied or a control fails, no real estimate is released. We predict the value lands on the band.
+
+\smallskip
+\textbf{P2 --- The floor (instrument characterization; public covariance).} Computed from the public
+Pantheon$+$ covariance and planted synthetic signals, no real magnitude touched, the pipeline detection
+threshold and the one-standard-deviation error on a tilt are
+\[
+\beta_{80} = 0.45\ \text{mag/dex}, \qquad \mathrm{SE}_F = 0.0924\ \text{mag/dex},
+\]
+beneath which sits a covariance-limited oracle wall at $\beta \approx 0.29$ (split; $\approx 0.24$ on the full
+catalogue) plus the pipeline's $\sim 1.5\times$ margin, against an engine-derived physics band of
+$0.078$--$0.37$ mag/dex. This is \emph{falsifiable by public recomputation}: anyone with the published
+covariance can rederive it. The sealed real read does not
+test it --- one draw on the same covariance cannot validate a repeated-sampling power curve. The real read is
+a consistency check, reported against a predeclared agreement margin, with the fixed-design GLS
+$\mathrm{SE}_F$ kept distinct from the simulated recovery frequency.
+
+\smallskip
+\textbf{P3 --- The map (instrument characterization; public covariance, registered).} The full detectability
+surface $S(A,\ell)$ over signal amplitude $A$ and curvature scale $\ell$, for a registered signal family (a
+localized Gaussian bend), normalized \emph{after} nuisance removal so amplitude is in $\mathrm{SE}_F$ units,
+on a stated $(A,\ell)$ grid with $25$ paired noise draws per cell. Computed in v0.6 (Table~\ref{tab:smap}):
+observed recovery rises across the five sampled amplitudes at every width, with no reversals in the $16$
+adjacent comparisons. We state this as a \emph{bound}, not a claim of absence --- at $25$ draws per cell a
+pocket smaller than $\sim 25$ percentage points would go undetected more often than not --- so: no interior
+pocket exceeding $\sim 25$ pp is present at $95\%$ confidence. \emph{Falsifiable by public recomputation};
+an isolated high cell is not a resonance.
+\end{predictionbox}
+
+\begin{table}[H]
+\centering
+\small
+\begin{tabular}{c|ccccc}
+\textbf{scale $\ell$} & $0.0\,\mathrm{SE}$ & $1.5\,\mathrm{SE}$ & $3.0\,\mathrm{SE}$ & $4.5\,\mathrm{SE}$ & $6.0\,\mathrm{SE}$ \\
+\hline
+$0.05$ & $1/25$ & $5/25$ & $15/25$ & $21/25$ & $24/25$ \\
+$0.10$ & $2/25$ & $7/25$ & $17/25$ & $23/25$ & $24/25$ \\
+$0.20$ & $0/25$ & $7/25$ & $20/25$ & $22/25$ & $24/25$ \\
+$0.40$ & $0/25$ & $7/25$ & $18/25$ & $22/25$ & $23/25$ \\
+\end{tabular}
+\caption{The sharpness map $S(A,\ell)$: recovery counts (out of $25$ paired draws) for a localized bend of
+amplitude $A$ (in $\mathrm{SE}_F$ units) and curvature scale $\ell$, computed from the public covariance in
+v0.6. Observed recovery increases across the five sampled amplitudes at each of four widths, with no reversals
+in the $16$ adjacent grid comparisons; at $6.0\,\mathrm{SE}$ three widths recover $24/25$ and the fourth
+($\ell = 0.40$) $23/25$. The $95\%$ lower bounds are \emph{pointwise} --- $0.824$ for $24/25$, $0.769$ for
+$23/25$; a Bonferroni bound simultaneous across the four final cells is $0.771$ for $24/25$. We make no
+exclusion claim between sampled points. The zero-amplitude row ($1,2,0,0$ of $25$) is a false-positive check
+and is pooled into the \S6 error accounting.}
+\label{tab:smap}
+\end{table}
+
+\begin{plainbox}
+In plain terms, we write down three stakes and seal them before we look --- but only one is a guess about what
+the hidden data will say. First (the blind one): our headline number will land on the SH0ES value, because it
+borrows SH0ES's own yardstick --- not a new vote, and we say so up front. Second and third: the ``floor'' and
+the ``map'' are measurements of our \emph{instrument}, not of the hidden data. They are built from the public
+catalogue's shape, which anyone can download, so anyone can check them without our run --- that is what makes
+sealing them worth something. The floor says the faintest standard bend our search can see is several times
+bigger than the bend new physics makes, though a perfect method closes part of that gap and the most extreme
+allowed models sit right at its edge. The map says where a signal would show up and where it would drown.
+Sealing these is a promise that an outsider can test our ruler, not just our result.
+\end{plainbox}
+
+\begin{nullbox}
+The two stakes that are genuinely ours to plant --- that nobody else has planted --- are the measured
+\emph{floor} (P2) and the \emph{map} (P3), because both are statements about resolving power and the shape
+channel, not about the overall rate, and both are falsifiable by public recomputation rather than by our own
+sealed run. The value (P1) rides along, reported honestly, as a coordinate on the SH0ES scale, never an
+independent reading. The expected terminal outcome on the shape is \textsc{unresolved-at-physics-scale} for
+the standard signal and narrowing for the most deviant allowed models: a real, reportable boundary, scoped to
+a free-form symbolic search and earned before the data moved.
+\end{nullbox}
+
+\begin{draftbox}
+\textbf{Status: cleared to seal --- masked instrument characterization (AM-V18-02). Both seats cleared on
+2026-12-30; the $50\%$ free-fraction threshold is ratified; the masked DOI is minted on the Zenodo stamp.}
+The v0.5 corrections from both seats are now built and run on the real masked design (receipt \texttt{e582d4a3\ldots},
+$N = 1{,}466$, magnitudes masked). The nuisance-invariant statistic $S = 1 - Q(r_T - f_T)/Q(r_T)$ passes the
+$y \to y + D\delta$ gate across all $22$ directions ($\max \Delta S = 7\times 10^{-16}$); the false-positive
+arm, raised to $300$ draws per channel, reads $1/300$ (Mode~I, $95\%$ UB $1.57\%$) and $2/300$ (Mode~II, $95\%$
+UB $2.08\%$; pooled $3/600$, UB $1.29\%$), with a further $3/100$ false recoveries in the map's
+zero-amplitude row. So the gate's false-positive rate is \textbf{reported at $\approx 2\%$, not the nominal
+$1/101$}: the invariance proof removes the nuisance channel exactly, but it does not bound the
+covariance-model dependence the empirical arm measures. The physics ceiling is derived on the real $z$-grid
+($0.078$--$0.37$ mag/dex); the collinearity recompute gives $2.42\%$ surviving (GLS); the sharpness map is
+reported descriptively (Table~\ref{tab:smap}). On the promoted null, the joint-Gaussian \emph{method} was
+pre-registered in v0.4\,\S6, $41$ hours before the power-collapse finding, and its trigger is now stated in
+its design-time computable form (free fraction $15.51\% < 50\%$). The target config
+\texttt{hubble\_residual.json} --- cuts, tolerances, floors, split seed and null spec --- is hash-stamped into
+the seal record (SHA-256 \texttt{35e55354\dots3b59}) alongside the baseline, the Vol~17 config, the v0.6
+receipt (\texttt{e582d4a3\dots}) and the claims export. Both seats cleared the masked characterization ---
+Mondy clear-to-seal on three conditions, now folded in; Astra a conditional bless with its release checks
+closed --- and all five pre-mint provenance receipts are in hand. \textbf{This clearance covers the masked
+characterization only.} No real brightness has been read; \texttt{science\_magnitude\_access\_authorized}
+remains \texttt{false}; the real anchor-conditional read is gated behind its own authorization and the Vol~17
+C1--C4 bless; and no number from this target enters any cross-scale table until the Frame (Part~III) is
+sealed.
+\end{draftbox}
+
+\clearpage
+\begin{quote}
+\itshape\normalsize\color{vectorteal!75!black}
+``Before you trust a telescope, you have to map every mirage in the glass. On the Hubble residual,
+two of them wait right at the door: an overall shift in expansion rate casts the exact same flat
+shadow as an assumed supernova brightness, and a straight tilt across redshift overlaps
+$99.94\%$ with simply giving the universe a little more ordinary matter. Neither mirage is new
+physics---both are echoes of the ruler we brought into the room.''
+\end{quote}
+
+\begin{center}
+\IfFileExists{Headers/KishLatticeHallofTwoMirages.png}%
+  {\includegraphics[width=0.72\textwidth,height=0.48\textheight,keepaspectratio]{Headers/KishLatticeHallofTwoMirages.png}}%
+  {\framebox{\parbox{0.72\textwidth}{\centering\vspace{2.5cm}\textbf{Image Placeholder}\\\small\textit{Headers/KishLatticeHallofTwoMirages.png}\vspace{2.5cm}}}}%
+\end{center}
+
+\vspace{0.8em}
+
+\begin{quote}
+\itshape\normalsize\color{vectorteal!75!black}
+``Naming both mirages in advance is what keeps the science honest. We refuse to dress an inherited
+brightness anchor up as a third independent vote on $H_0$, and we refuse to mistake a straight
+matter-content tilt for a cosmological breakthrough. What survives the optical bench is the only
+thing no flat mirror can fake: a genuine cosmic bend in $\Delta\mu(z)$. Stripping away the
+degeneracies narrows the target---and when today's data cannot yet resolve that bend, we measure
+the floor honestly rather than mistaking a shadow for a signal.''
+\par\vspace{0.5em}\hfill{\upshape\normalsize --- Timothy John Kish}
+\end{quote}
+
+
+% =============================================================================
+\part{The Vector-Pull Target Slate, Carried and Scoped}
+% =============================================================================
+
+% ==============================================================================
+\chapter{The Slate the Pull Reaches For Next}
+\islandwrap{Every target is written out in full --- its broken baseline, its own control, its success and
+its failure --- so a reader holding only this volume can follow it end to end.}
+% ==============================================================================
+
+\begin{center}
+\textit{Carried from Volume~17's forward docket, now \textbf{held}. The slate is hard-conditional on the full
+Part~I bless (all four controls passing). The primary control (C1) passed, but \textbf{C3 failed on a
+weak-secondary-term capacity boundary}, so the full bless did not transfer and the slate stays held --- that
+partial result is itself a real finding, and it lands first on R-A below, which asks for exactly such a small
+secondary term. No lake below has been scored: all twenty public archives have been staged verbatim and
+SHA-256 stamped on disk under Track~B (\texttt{scoring\_authorized: false}), awaiting \texttt{AM-FRAME-01}.}
+\end{center}
+
+\begin{signalbox}
+\textbf{The governing laws (carried, with every number exposed).} (1)~A target's known residual must be
+\emph{expressible} in the frozen operator set $\{+,-,\times,\div,\log,\sqrt{\ }\}$, or the representation
+limit is named up front. (2)~The pull always scores a \emph{residual} against a stated broken baseline,
+never a raw measurement. (3)~The prepared-coordinate envelope is at most $6$ features. (4)~Every target
+files its pre-accepted null in advance. (5)~\textbf{Control is local}: each target carries its own planted
+control, matched to the hard part of that design, with a no-effect case, a minimum-useful-amplitude case,
+and a plausible confounder. (6)~\textbf{The Frame is pre-registered before any target runs} (Part~III).
+(7)~The search configuration (SHA \texttt{bfee8061\dots0813}) is \emph{frozen} across all of Volume~18;
+per-target configs may set only the lake, features, baseline, tolerances, floors, and null. (8)~New data is
+a declared scope change. (9)~\textbf{The bless is not a formality} --- the primary control can fail, and
+that voids the slate.
+\end{signalbox}
+
+\begin{table}[H]
+\centering
+\small
+\renewcommand{\arraystretch}{1.3}
+\begin{tabular}{@{}p{2.5cm}p{3.2cm}p{3.1cm}p{3.5cm}@{}}
+\toprule
+\textbf{Target} & \textbf{Broken / partial baseline} & \textbf{Local control} & \textbf{Residual / question} \\
+\midrule
+\multicolumn{4}{@{}l}{\textbf{\color{signalgreen}Knowns --- instrument validation (do not spend the discovery budget)}} \\
+\midrule
+\textbf{C3-Peel} (AM-PEEL-01) & C3 Stage-1 law ($\sim 1.5\log_{10}a$), frozen \& subtracted &
+  recover $-0.5\log_{10}M_\star$ on the residual & commissions the \emph{peel ladder} on a known second term \\
+\textbf{White-dwarf} $M$--$R$ & non-relativistic polytrope $R \propto M^{-1/3}$ & known law (benchmark) &
+  relativistic steepening toward Chandrasekhar; Gaia$+$SDSS \\
+\textbf{Mass--luminosity} & single power law $L \propto M^{\alpha}$ & known law (benchmark) &
+  high-precision $\alpha$ on DEBCat detached eclipsing binaries \\
+\midrule
+\multicolumn{4}{@{}l}{\textbf{\color{dimensionred}Unknowns --- each pre-registered, own null, counted in the family-wise budget}} \\
+\midrule
+\textbf{R-A} Nuclear binding \emph{(flagship)} & liquid-drop, \emph{pairing omitted} &
+  recover pairing $\delta \approx c\cdot\mathrm{parity}/\sqrt{A}$ & beyond-shell structure (AME2020);
+  \textbf{needs AM-PEEL-01} \\
+\textbf{Pulsar braking index} & magnetic dipole, $\dot\nu \propto -\nu^{3}$ & planted index offset &
+  systematic deviation $n \approx 1.4$--$2.8$ vs.\ $P$, $B$-proxy, age (ATNF) \\
+\textbf{Radius valley} & simple $R(M)$ & planted gap slope & the Fulton super-Earth/sub-Neptune gap:
+  insolation vs.\ stellar-mass driver (NASA Exo) \\
+\textbf{R-B} Rotation-curve & RAR/MOND baseline & C4-style planted $0.12\cdot\mathrm{gas\_frac}$ &
+  a baryonic moderator surviving the baseline (fresh MaNGA/PROBES; SPARC test-47 firewalled) \\
+\textbf{D-1} Exoplanet spacing & affine log-period (cancelled by 2nd difference) &
+  planted constant-ratio chains & departure from uniform log-spacing (detection-aware null) \\
+\bottomrule
+\end{tabular}
+\caption{The expanded Volume~18 slate. \textbf{Knowns} validate the instrument and spend no discovery budget;
+\textbf{unknowns} are each pre-registered with their own null and counted in the shared family-wise budget.
+C3-Peel (AM-PEEL-01) runs first --- it commissions the peel ladder that R-A depends on.}
+\end{table}
+
+\begin{signalbox}
+\textbf{The family-wise budget, stated for the batch.} The three knowns are instrument validation --- each a
+pass/fail against a law we already know --- and they spend no discovery budget; run as many as we like, in
+parallel. The five unknowns (R-A, pulsar braking, radius valley, R-B, D-1) are discovery asks: each is
+pre-registered with its own scramble null, and \emph{every} outcome is reported --- the flat nulls as loudly
+as the hits. At the Hubble-measured per-comparison rate ($\approx 2\%$), five such comparisons carry a
+family-wise false-positive chance near $10\%$, so the budget is logged up front and the replicate count is
+raised to $200$--$500$ on each discovery target. Running them in parallel is a strength \emph{only} because
+we count them all and publish them all; the one thing we never do is run five and headline the one that
+popped.
+\end{signalbox}
+
+\begin{plainbox}
+After the Hubble read, the pull has a line-up of other places to look, each chosen because we already know
+a piece of the right answer, so the engine can be checked against truth. The flagship is nuclear physics:
+we take the textbook formula for how tightly atomic nuclei are bound, deliberately delete one small known
+term, and see whether the search re-discovers exactly that term and nothing else. If it can, we trust it to
+look for the \emph{unknown} part --- subtle structure the textbook formula misses. The others are galaxy
+rotation curves and the spacing of planets in their systems. None has been scored; all twenty public
+archives are staged verbatim on disk behind a hard scoring lock, and each will be sealed on its own before
+any residual is read.
+\end{plainbox}
+
+\begin{nullbox}
+\textbf{R-A --- the flagship, in full.} The baseline is the Weizs\"acker--Bethe liquid-drop formula (volume,
+surface, Coulomb, and asymmetry terms) with the \emph{pairing} term removed. The control asks the search to
+recover that omitted pairing term, $\delta \approx c\cdot\mathrm{parity}/\sqrt{A}$ (where parity is $+1$,
+$0$, or $-1$ for even-even, odd-mass, and odd-odd nuclei), on real nuclear-mass data (an AME-class
+evaluation --- a genuinely new acquisition). Shell structure (the ``magic numbers'' $2,8,20,28,50,82,126$)
+is \emph{not} used as the control: it is a discrete, non-analytic pattern the frozen operator set cannot
+honestly express, so it is named as a representation limit rather than scored as a failure. The real
+unknown, staged behind the control, is the beyond-shell structure the liquid-drop picture leaves out.
+\textbf{R-A does not seal until AM-PEEL-01 has commissioned the peel ladder}: the pairing term is a weak
+secondary of exactly the kind C3 dropped, so R-A either recovers it on a validated ladder or inherits C3's
+boundary and declares it in advance.
+\end{nullbox}
+
+\begin{nullbox}
+\textbf{R-B and D-1, in brief (full numeric treatment carried from Volume~17, Part~III).} \textbf{R-B}
+cannot reuse the sealed SPARC test-47 fold, and sub-samples of $n\approx23$--$24$ push the required
+one-constant resolution bar above the variance ceiling --- so R-B needs a fresh, larger external
+rotation-curve catalogue, with one continuous moderator and one interaction, tested directly.
+\textbf{D-1} measures the \emph{second difference of log-periods} $d_i = x_{i+2}-2x_{i+1}+x_i$, which cancels
+any uniform spacing law exactly; it has about \textbf{223 usable host systems} and \textbf{353 overlapping
+triples} (not thousands of planets), and it carries a detection-aware null because transit surveys miss
+planets and a missing planet fakes a gap. Titius--Bode enters \emph{inside} D-1 as its named hypothesis;
+the muon $g-2$ anomaly is recorded as a named big-hitter that the pull cannot honestly instrument (it is a
+single number, not a lake), and stays parked.
+\end{nullbox}
+
+\begin{nullbox}
+\textbf{The targets added this volume, in brief.} \emph{Knowns.} \textbf{C3-Peel} (AM-PEEL-01) freezes C3's
+dominant $a$-law, subtracts it, and pre-registers a Stage-2 pull for the known $-0.5\log_{10}M_\star$ ---
+a fresh two-stage pull on a fresh Exoplanet-Archive acquisition, commissioning the peel ladder before it is
+ever used on an unknown. \textbf{White-dwarf $M$--$R$} and the \textbf{mass--luminosity} power law
+($L \propto M^\alpha$) are clean single-law benchmarks (Gaia$+$SDSS; DEBCat detached eclipsing binaries),
+banking the single-feature strength C1 proved. \emph{Unknowns.} \textbf{Pulsar braking index} pulls the
+residual of the magnetic-dipole prediction ($n=3$) against the measured $n \approx 1.4$--$2.8$ across period,
+field proxy and characteristic age (ATNF) --- a clean, high-SNR open puzzle. \textbf{Radius valley} pulls the
+residual of a simple $R(M)$ law across the Fulton super-Earth/sub-Neptune gap, where insolation and
+stellar-mass drivers are in live debate (NASA Exoplanet Archive). Each unknown is a single-term residual
+pull, playing to the validated strength; each is a fresh, declare-before-pull acquisition.
+\end{nullbox}
+
+\section{Two More Slates: the Referee's and the Independent Seat's}
+
+The slate was widened by asking Mondy (referee) and Astra (independent, cross-family) each to propose, blind
+to the other, three knowns and three genuine unknowns under the same nine methods --- overlap pre-accepted,
+no replacements requested on coincidence. Both returned. Their picks are reproduced in full below so this
+volume stands on its own; nothing here depends on reading the request memo.
+
+\begin{table}[H]\centering\small\renewcommand{\arraystretch}{1.3}
+\begin{tabular}{@{}p{2.7cm}p{3.0cm}p{3.0cm}p{3.5cm}@{}}
+\toprule
+\textbf{Target} & \textbf{Broken baseline} & \textbf{Local control} & \textbf{Residual / question (source)} \\
+\midrule
+\multicolumn{4}{@{}l}{\textbf{\color{signalgreen}Mondy --- Knowns (chosen to be hard for a frugal search)}} \\
+\midrule
+K1 Fundamental Plane & Faber--Jackson $L\propto\sigma^4$ (1-D projection) & plant $a\log\sigma + b\langle\mu_e\rangle$ at the published ratio & recover $\log R_e = a\log\sigma + b\langle\mu_e\rangle + c$ ($a\approx1.2$--$1.4$, $b\approx0.33$); SDSS early-type \\
+K2 Nuclear charge radii & $R = r_0 A^{1/3}$ & recover odd--even staggering $\propto$ parity & deviation from $A^{1/3}$: smooth part $+$ discrete staggering; Angeli--Marinov (ADNDT) \\
+K3 Leavitt $+$ metallicity \emph{(banded)} & C1's own recovered Leavitt law & plant $\gamma[\mathrm{Fe/H}]$ at $-0.2$ and $-0.1$ & recover $\gamma\approx-0.2$ mag/dex (lit.\ $-0.1$ to $-0.4$); Gaia DR3 Cepheids $\times$ [Fe/H] \\
+\midrule
+\multicolumn{4}{@{}l}{\textbf{\color{dimensionred}Mondy --- Unknowns (where a flat null is the honest expectation)}} \\
+\midrule
+U1 $\Delta\alpha/\alpha$ vs $z$ & $\alpha$ constant & plant a $\log(1+z)$ drift at the historical-claim amplitude \& $1/3$ & does the fine-structure constant drift with redshift? quasar absorption lines \\
+U2 Binary-pulsar decay \emph{(trap)} & GR quadrupole $\dot P_b$ & plant a deviation at $10^{-3}$ \& $10^{-2}$ of GR & residual after GR $+$ kinematic correction; ATNF (same pull as braking index) \\
+U3 Fund.\ metallicity relation & the \emph{fitted} mass--metallicity relation & plant an SFR term at the claimed strength \& $1/3$ & does metallicity residual depend on SFR at fixed $M_\star$? SDSS MPA-JHU \\
+\bottomrule
+\end{tabular}
+\caption{Mondy's blind slate (AM-SLATE-01-R1).}
+\end{table}
+
+\begin{nullbox}
+\textbf{Mondy's design logic, surfaced in full.} \textbf{K1} is the C3 boundary \emph{with the weakness
+removed}: the Fundamental Plane carries two features of \emph{comparable} strength, so if the arm recovers K1
+but failed C3, the boundary is \emph{amplitude}, not \emph{dimensionality} --- a one-line verdict on the
+engine worth more than either target's physics. \textbf{K2} runs R-A's control structure (a parity-driven
+staggering of the same algebraic shape as the nuclear pairing term) in a \emph{different} domain, \emph{before}
+the flagship: recover it in radii but not in binding energy and the fault is the engine's, not nuclear
+physics'. \textbf{U1} is the one Mondy most wants run \emph{expecting nothing} --- a varying constant is the
+hypothesis this programme's own authors would most like to see, so a loud null there buys more credibility
+than three hits elsewhere; the engine has resisted nuisance columns, never a hypothesis it would be tempted
+by. \textbf{U2 is a declared trap}: binary-pulsar decay matches GR to $10^{-3}$, so a \textsc{predictive-gain}
+there is a finding about the \emph{pipeline}, not gravity, and the slate says so in advance.
+\end{nullbox}
+
+\begin{table}[H]\centering\small\renewcommand{\arraystretch}{1.3}
+\begin{tabular}{@{}p{2.7cm}p{3.0cm}p{3.0cm}p{3.5cm}@{}}
+\toprule
+\textbf{Target} & \textbf{Broken baseline} & \textbf{Local control} & \textbf{Residual / question (source)} \\
+\midrule
+\multicolumn{4}{@{}l}{\textbf{\color{signalgreen}Astra --- Knowns (cross-family: ESO HARPS, Kepler)}} \\
+\midrule
+K1 Dry oxygen & constant vertical O$_2$ absorption, ignoring slant path & plant $\log$ air-mass in weak-line optical depth & expect slope $+1$ vs $\log$ air mass $X$ (thin, plane-parallel); ESO HARPS S1D \\
+K2 Velocity frame & terrestrial lines fixed on a barycentric grid & shift line profiles before resampling & O$_2$ centroid velocity vs signed BERV, expect $+1$ (processing check); HARPS $+$ BERV \\
+K3 Transit clock & two small near-central planets share equal durations & plant the $1/3$ power law before cadence rounding & expect slope $+1/3$ on $\log$ period ratio; NASA Kepler KOI DR25 \\
+\midrule
+\multicolumn{4}{@{}l}{\textbf{\color{dimensionred}Astra --- Unknowns (calibration risk / catalogue predictability)}} \\
+\midrule
+U1 Surface-to-column water & water optical depth scales with $X$ alone within a star & plant a surface-vapour term; seasonal water aloft & does surface vapour predict a held-out-year increment? HARPS $+$ weather headers \\
+U2 Chromatic velocity bias & one common correction for two disjoint O$_2$ groups & plant differential shifts; a blend moving in one group & does a signed BERV dependence transfer to unseen stars? HARPS $+$ BERV \\
+U3 Transit asymmetry & the $1/3$ law exhausts duration differences & plant a depth-order term under a detection threshold & does $\log$ depth ratio predict the residual in unseen systems? Kepler KOI DR25 \\
+\bottomrule
+\end{tabular}
+\caption{Astra's blind slate (AM-SLATE-01-R2). Astra states plainly that U2/U3 measure calibration risk and
+catalogue predictability --- ``neither licenses new physics.''}
+\end{table}
+
+\begin{nullbox}
+\textbf{Astra's conditions, surfaced in full.} Three inputs per target (one focal predictor $+$ two named
+nuisances); natural logs of positive ratios; star references computed only on reserved calibration exposures;
+separate samples for knowns and unknowns; masks, units, sign, cuts and splits frozen \emph{before}
+acquisition. Local controls are generated natively through the same preparation and search --- a zero case, a
+minimum-useful effect of $0.30$ residual-noise SD per predictor SD, and the named confound alone --- with
+recovery required at the floor and rejection of spurious attribution in both negatives. The null freezes
+disjoint matched pairs within split and nuisance strata (independent HARPS nights matched on star, season and
+instrument era; distinct Kepler hosts matched on detection quality and geometry), swaps focal values within
+pairs across $100$ committed seeds, counts ties against us, and requires $b=0$, $p=(1+b)/101$ with the intended
+term and held-out direction; if exchangeability or power fail it returns \textsc{unassessable}. Acquisition is
+gated --- fresh TAP queries and linked spectra declared and hashed before any pull; if only table cells are
+authorized, the four ESO rows park. The proposal grants no release waiver.
+\end{nullbox}
+
+\section{The Budget Is Now the Binding Constraint}
+
+Both seats, independently, flagged the same thing: the slate has outrun the budget, and the per-target design
+is no longer what binds --- the \emph{family} is.
+
+\begin{warningbox}
+\textbf{The family-wise arithmetic, in the open.} Across the twenty staged targets, nine are validation
+knowns (three from each slate) and \textbf{eleven} are non-known targets: five from our slate, three from
+Mondy, and three from Astra. Separating the two declared negative-control traps (Mondy's U2 binary-pulsar
+check and Astra's U2 chromatic velocity check) into their own family leaves \textbf{nine} genuine discovery
+unknowns. At the false-positive rate v0.6 \emph{measured} ($\approx 2\%$, against a $0.99\%$ nominal):
+\[
+\mathrm{FWER}(5) \approx 9.6\%, \qquad \mathrm{FWER}(9) \approx 16.6\%, \qquad \mathrm{FWER}(11) \approx 19.9\%.
+\]
+Across all eleven non-known targets (and even at nine discovery unknowns), the chance of at least one
+spurious strict win under a global null sits between one in six and one in five. A mechanical floor
+compounds it: with $100$ scrambles the rank gate's smallest achievable $p$ is $1/101 \approx 0.0099$, so a
+$5\%$ Bonferroni family of \emph{six or more cannot be cleared at all} at $100$ reps --- the required
+per-test threshold ($<0.0083$) sits below the gate's resolution. Holding $\mathrm{FWER}\leq 5\%$ across the
+conservative eleven-target ceiling needs $\mathrm{reps} \geq 219$ (Bonferroni: $11/(B{+}1)\le0.05$; at the
+staged $250$ reps the bound is $4.38\%$); but raising reps lowers only the \emph{nominal} rate --- the
+empirical rate (the $\approx 2\%$ v0.6 saw) must be \emph{re-measured per target at the new reps}, because the
+nominal--empirical gap does not close on its own.
+\end{warningbox}
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}[font=\small, x=6.5mm, y=1.2mm]
+\draw[gray!70,line width=0.8pt] (0,0) -- (12.5,0);
+\draw[->,gray!70,line width=0.8pt] (0,0) -- (0,28);
+\foreach \n in {0,2,4,6,8,10,12}{\draw[gray!70](\n,-0.7)--(\n,0.7); \node[font=\scriptsize,text=gray!55!black,anchor=north] at (\n,-0.9){\n};}
+\foreach \p in {0,5,10,15,20,25}{\draw[gray!40](-0.15,\p)--(0.15,\p); \node[font=\scriptsize,text=gray!55!black,anchor=east] at (-0.2,\p){\p\%};}
+\node[font=\scriptsize,text=gray!55!black,anchor=north] at (6.2,-2.4){number of discovery comparisons};
+\node[font=\scriptsize,text=formgray,align=left,anchor=north west] at (0.3,27.5){$\ge 6$ comparisons: a $5\%$ family is\\unreachable at $100$ reps ($p_{\min}{=}1/101$)};
+\draw[signalgreen!70!black,dashed,line width=0.9pt] (0,5) -- (12.5,5);
+\node[font=\scriptsize,text=signalgreen!55!black,anchor=south east] at (12.5,5){$5\%$ family threshold};
+\draw[gray!55,dotted,line width=0.8pt] (6,0) -- (6,20);
+\draw[vectorteal,line width=1.2pt] plot coordinates {(0,0)(1,2.0)(2,3.96)(3,5.88)(4,7.76)(5,9.61)(6,11.42)(7,13.19)(8,14.92)(9,16.63)(10,18.29)(11,19.93)(12,21.53)};
+\foreach \n/\p/\lab in {5/9.61/{5: 9.6\%}, 9/16.63/{9: 16.6\%}, 11/19.93/{11: 19.9\%}}{
+  \fill[dimensionred] (\n,\p) circle (2.2pt);
+  \node[font=\scriptsize,text=dimensionred,anchor=north west] at (\n+0.15,\p-0.2){\lab};}
+\end{tikzpicture}
+\caption{\textbf{Why the family, not the target, now binds.} The chance of at least one spurious strict win
+under a global null, at the v0.6-measured per-comparison rate ($\approx 2\%$):
+$\mathrm{FWER}(n)=1-(1-0.02)^n$. Our own five discovery asks already carry $\approx 9.6\%$; the nine genuine
+discovery unknowns, $\approx 16.6\%$; all eleven non-known targets, $\approx 19.9\%$. A mechanical floor
+compounds it --- with $100$ scrambles the rank gate's smallest achievable $p$ is $1/101$, so a $5\%$
+Bonferroni family of six or more cannot be cleared at all until the replicate count climbs (hence $\ge 219$
+reps for eleven tests, staged at $250$ in Track~B).}
+\label{fig:fwer}
+\end{figure}
+
+\begin{predictionbox}
+\textbf{The family split (adopted).} Pre-registration stays cheap, so every target above is pre-registered ---
+but \emph{confirmatory scoring} is bounded by the budget, and the families are now declared apart:
+\begin{itemize}\itemsep3pt
+  \item \textbf{Knowns} spend no discovery budget --- instrument validation, run freely and in parallel.
+  \item \textbf{Negative controls and traps} (Mondy's U2 binary-pulsar; a calibration-risk check such as
+        Astra's U2) form their own family with their own budget: a gain there flags the pipeline, not physics.
+  \item \textbf{Discovery asks} --- the genuine unknowns --- are bounded: only as many as the sealed budget
+        carries are \emph{confirmatory}; the rest are pre-registered \emph{exploratory}, fully reported, and
+        promoted to confirmatory in a later volume on fresh data once reps and the re-measured empirical rate
+        allow.
+\end{itemize}
+\textbf{The confirmatory Frame (deferred to Volume~19) sets this budget before the slate is adopted, not after.}
+The Frame's exploratory bands in Part~III score nothing; the budget is owed with the confirmatory protocol, and
+this is its second, now-quantified reason.
+\end{predictionbox}
+
+\begin{signalbox}
+\textbf{A method rule added on the strength of U3 (both seats).} When a target's baseline is \emph{fitted}
+(free parameters) rather than \emph{frozen} --- as in the mass--metallicity relation --- the fit absorbs part
+of the planted signal \emph{before} the residual is ever read. The governing laws therefore gain a tenth: a
+fitted baseline must measure, in its local control, the fraction of the planted signal its own fit absorbs,
+and report it as a \emph{transmission fraction} --- the fitted-baseline analogue of the $\Omega_m$ collinearity
+number from Part~I. A target whose transmission fraction is near zero cannot be read, and must say so up front.
+\end{signalbox}
+
+\begin{plainbox}
+Plainly: the more questions you ask at once, the likelier one looks like a hit by pure chance --- ask twenty
+and you will almost surely get a ``yes'' somewhere that means nothing. So we sort them: the \emph{practice}
+questions (laws we already know --- free), the \emph{trap} questions (where the right answer is ``nothing,''
+used to check the tool is not crying wolf), and the \emph{real} questions. Only a budgeted handful of the real
+ones count as findings this round; the rest are written down now and tested for real later, so a lucky
+coincidence can never be dressed up as a discovery.
+\end{plainbox}
+
+\clearpage
+\begin{quote}
+\itshape\normalsize\color{vectorteal!75!black}
+``Ask twenty questions of the universe at once and pure chance will hand you a false yes if you do
+not guard the door. That is why the twenty staged lakes---spanning atomic nuclei, white dwarfs,
+pulsars, transiting planets, HARPS spectra, and spiral galaxies---are not thrown into a single
+pile. They sit on three separate rings: the validation knowns that test the instrument for free,
+the negative-control traps built to catch a crying-wolf pipeline, and the discovery unknowns held
+strictly inside a sealed family-wise error budget.''
+\end{quote}
+
+\begin{center}
+\IfFileExists{Headers/KishLatticeMissionBoard.png}%
+  {\includegraphics[width=0.72\textwidth,height=0.48\textheight,keepaspectratio]{Headers/KishLatticeMissionBoard.png}}%
+  {\framebox{\parbox{0.72\textwidth}{\centering\vspace{2.5cm}\textbf{Image Placeholder}\\\small\textit{Headers/KishLatticeMissionBoard.png}\vspace{2.5cm}}}}%
+\end{center}
+
+\vspace{0.8em}
+
+\begin{quote}
+\itshape\normalsize\color{vectorteal!75!black}
+``Staging all twenty public archives verbatim with zero scoring is how a flight plan stays honest
+before launch. Every target is frozen and hash-stamped on disk before a single residual is read;
+every discovery ask carries the replicate count required to hold the family-wise line; and every
+outcome---especially the flat nulls---is committed to the record up front. Running a fleet in
+parallel is only a strength when you count every shot, publish every miss, and refuse to turn the
+dial until the Frame itself is sealed.''
+\par\vspace{0.5em}\hfill{\upshape\normalsize --- Timothy John Kish}
+\end{quote}
+
+\clearpage
+\begin{quote}
+\itshape\normalsize\color{vectorteal!75!black}
+``A physical law rarely arrives all at once. It arrives as a dominant term that hides the next one
+underneath---a distance law masking a stellar mass, a liquid-drop baseline masking a pairing term,
+or a frozen expansion curve masking whatever subtle residual sits below it. With the Vector-Pull
+Engine, we stop asking the data to hand us the whole architecture in a single leap. We freeze the
+outer layer, peel it back, and let the residual tell us what is left.''
+\end{quote}
+
+\begin{center}
+\IfFileExists{Headers/KishLatticeOnion.png}%
+  {\includegraphics[width=0.72\textwidth,height=0.48\textheight,keepaspectratio]{Headers/KishLatticeOnion.png}}%
+  {\framebox{\parbox{0.72\textwidth}{\centering\vspace{2.5cm}\textbf{Image Placeholder}\\\small\textit{Headers/KishLatticeOnion.png}\vspace{2.5cm}}}}%
+\end{center}
+
+\vspace{0.8em}
+
+\begin{quote}
+\itshape\normalsize\color{vectorteal!75!black}
+``What excites me most about peeling a law layer by layer, term by term, is that the process is
+completely honest about what it can and cannot see. Every layer we strip away has to earn its place
+against a strict null stack, survive an untouched holdout, and carry zero nuisance terms---and when
+the blade hits a data wall, we measure the floor and stop rather than forcing a constant onto the
+noise. Across twenty staged lakes spanning nuclear masses, pulsars, exoplanets, and galaxies, the
+engine is ready to stop guessing at the geometry from the outside and open the cosmic onion one
+layer at a time --- each layer earning its place against the null stack before the next is touched,
+letting each underlying reality speak only when the math leaves it no other choice.''
+\par\vspace{0.5em}\hfill{\upshape\normalsize --- Timothy John Kish}
+\end{quote}
+
+% =============================================================================
+\part{The Frame --- Exploratory}
+% =============================================================================
+
+% ==============================================================================
+\chapter{The Gate on Any Cross-Scale Claim}
+\islandwrap{The whole programme lives or dies here: one number from one scale means little; the claim that a
+single pattern runs across scales must be judged by a rule fixed before any of the numbers exist.}
+% ==============================================================================
+
+\begin{center}
+\textit{The strongest single finding from the blind referees was that every per-target rule can pass and the
+cross-scale conclusion still be wrong, if ``they line up'' is allowed to mean ``they lined up once we looked.''
+This volume files the \emph{candidate} Frame --- its statistic, its null, and its compatibility bands, all
+frozen in advance --- and the two blind stress-tests it did not fully survive. Because of what those tests
+found, the Frame ships here as an \textbf{exploratory} proposal: nothing is scored against it in this volume,
+and its confirmatory protocol is deferred to Volume~19.}
+\end{center}
+
+\begin{signalbox}
+\textbf{Why this chapter ships exploratory --- the honest shape of a good night's work.} We built the candidate
+gate, handed it to two referees blind \emph{before} ever using it, and both drove a mundane coincidence
+straight through the region the Frame would call the prize. We caught the leak at the door, not after a seal.
+So the gate is filed as a proposal, not a verdict: the compatibility bands are computed and frozen, the
+construction both seats verified as sound, and the confirmatory false-match calibration --- the one piece that
+is not yet in hand --- is owed to Volume~19. This is the discipline working exactly as intended; the proudest
+thing in the chapter is the leak we found before it could fool us.
+\end{signalbox}
+
+\begin{predictionbox}
+\textbf{The candidate Frame protocol (exploratory --- unscored in this volume; config SHA-256
+\texttt{51816fd2\dots e711}).} Frozen in advance; the construction both seats verified as correct:
+\begin{itemize}\itemsep3pt
+  \item \textbf{The single dimensionless quantity} --- the consecutive level-spacing ratio
+    $r_n = \min(s_n,s_{n-1})/\max(s_n,s_{n-1})$ and its distribution $P(r)$: scale-free, needing no unfolding.
+    Channel~B is \textbf{deterministic} (no optimizer, no seed), so the ``handful of random seeds''
+    start-independence proof is \emph{not applicable here}; it is reserved for the non-convex symbolic
+    channels (V, F; $K=20$ seeds, tolerance $10^{-4}$).
+  \item \textbf{The compatibility bands} --- how close two \emph{same-ensemble} draws land, from the
+    correlated-RMT null at the real asymmetric sizes $N_{\mathrm{nuc}}=167$, $N_{\mathrm{plan}}\approx350$:
+    at $\alpha=1/251$, $|\Delta\langle r\rangle|\le0.0867$ and KS $D\le0.188$ ($0.0777$ and $0.172$ at
+    $1/101$). \emph{This is an equivalence criterion, not a discovery test} --- see the boundary below.
+  \item \textbf{The null distribution} --- exact correlated $\beta$-ensembles (Dumitriu--Edelman tridiagonal
+    matrices: $\beta=1$ GOE, $\beta=2$ GUE; Poisson as i.i.d.\ exponential gaps), reproducing the canonical
+    attractors natively (Poisson $0.3863$, GOE $0.5307$, GUE $0.5996$), with an off-attractor veto at
+    half-widths $2.576\sigma\approx\pm0.06$ at $N=167$.
+  \item \textbf{One prospective comparison} --- \textbf{Reach-01 $\times$ D-1} (nuclear level spacings vs the
+    D-1 planetary spacing ensemble); see the identity correction below.
+\end{itemize}
+\emph{Verified clean by both seats:} the attractor values, the band $\alpha$-scaling ($1.116 = z_{.99801}/
+z_{.99505}$ exactly), the $223\to353$ arithmetic, and the retirement of the i.i.d.\ Wigner-surmise values
+($0.571/0.637$), which ignored the correlations and gave the wrong $\langle r\rangle$.
+\end{predictionbox}
+
+\begin{nullbox}
+\textbf{The leak: the band answers compatibility, not common cause --- and the false-match rate is not yet
+calibrated.} Two independent blind reviews converged on one thing. A same-ensemble agreement band tells us
+independent draws from \emph{one} ensemble usually agree; it does \emph{not} tell us how rarely \emph{unrelated}
+mechanisms look alike.
+\begin{itemize}\itemsep3pt
+  \item The one quantified error rate the candidate carried ($\approx2\%$) was on loan from the Hubble target's
+    symbolic bootstrap --- an optimizer, a rank gate and a transfer split that Channel~B does not have --- so
+    it describes nothing in this protocol (Mondy, Block F-1). Channel~B needs its \emph{own} $\alpha$.
+  \item Computed honestly against \emph{unrelated} gap laws (a power-law process on one side, a log-uniform one
+    on the other, no shared cause), both means land in the low ``clustering'' region the off-attractor veto
+    leaves open, and $\approx\mathbf{54\%}$ of such unrelated pairs clear every cut (Astra, independent
+    synthetic challenge). The veto excludes only the three universality centres; the whole low-$r$ region is
+    unguarded.
+\end{itemize}
+The nuclear side has a \emph{named} entrance into that region: a level list not cleanly separated by
+spin-parity $J^\pi$ is a superposition of independent sequences, and superposition walks $\langle r\rangle$
+down from GOE --- a contaminating fraction $f\approx0.5$ reaches $\langle r\rangle\approx0.46$, off every
+attractor, inside the prize sliver (Mondy, Block F-2). ENDF/RIPL lists are exactly where this bites. So the
+off-attractor veto is \emph{necessary but not sufficient}, and the Frame cannot yet separate a real cross-scale
+pattern from two unrelated coincidences. Turning it into a discovery test requires (a)~a false-match rate
+calibrated against a declared family of \emph{unrelated-mechanism} nulls and (b)~a declared $J^\pi$-purity
+criterion for the nuclear sequence --- both deferred to Volume~19.
+\end{nullbox}
+
+\begin{correctionbox}
+\textbf{Three corrections folded into the record.} \emph{(1)~Identity.} The prospective comparison is
+\textbf{Reach-01 $\times$ D-1} --- nuclear \emph{level spacings} (via the Reach-01 reader) against the D-1
+planetary spacing ensemble --- \emph{not} ``R-A,'' which reads AME2020 \emph{masses} against the liquid-drop
+residual and contributes nothing here. The confirmatory Frame is gated on Reach-01's reader being sealed and
+the D-1 ensemble being defined, not on R-A's peel ladder. \emph{(2)~Effective $N$.} The $\sim353$ planetary
+ratios come from $223$ systems with within-host gap sharing, so they are not $353$ independent draws; the band
+was computed under the conservative single-spectrum assumption and sits above both the all-independent
+($0.076$) and only-$223$ ($0.082$) brackets --- the true effective $N$ lies between, stated here rather than
+buried (the planetary mixture is unbiased in the mean; the issue is variance). \emph{(3)~Composition.} The band
+($0.087$) is $\approx4.7\times$ wider than the middle off-attractor sliver ($0.449$--$0.468$, width $0.018$):
+inside the sliver the band is vacuous and the veto binds; in the open regions the band is the only constraint.
+A confirmatory version must say which criterion binds where, or tighten the band in the open regions.
+\end{correctionbox}
+
+\begin{nullbox}
+\textbf{One more honesty, stated up front: the nuclear side has a strongly expected answer.} Sixty years of
+nuclear physics --- and the programme's own Volume~16 $^{166}$Er four-criteria pass --- expect the nuclear
+side on GOE a priori. The discriminating condition needs \emph{both} sides off every attractor, so if the
+nuclear side lands on GOE as expected, the comparison returns non-discriminating at step one regardless of what
+the planets do. That is a pre-accepted flat null, not a failure --- but the comparison reads more open than it
+is unless we say so, and it sharpens the entrance above: the main way the nuclear side lands \emph{off} GOE is
+the symmetry-mixing artifact, not new physics. A \emph{compatible} result, on its own, establishes no common
+cause.
+\end{nullbox}
+
+\begin{draftbox}
+\textbf{Status: exploratory; confirmatory protocol deferred to Volume~19.} Adopted as the record, in the
+independent seat's words: ``We froze a candidate spacing-ratio comparison and computed compatibility bands
+under three reference ensembles. Its false-match probability under unrelated domain processes remains
+uncalibrated. Channel~B stays exploratory and unscored. A future confirmatory test requires a separate
+prospective seal before any target read.'' The deterministic statistic, the single prospective comparison, and
+the off-attractor safeguard are \textbf{kept}; the transferred $\approx2\%$ error rate is \textbf{withdrawn}.
+The candidate protocol and its target-blind null band are frozen on the laptop/repo (config SHA-256
+\texttt{51816fd2\dots e711}; receipt \texttt{1c4dded2\dots4d99}, \texttt{real\_data\_read:\ false});
+\textbf{chain of custody (standing rule):} the authoritative artifact is the run executed on the laptop against
+the committed repository files, whose checksums a third party can clone and recompute --- a cloud-sandbox
+computation does not count. \textbf{No cross-scale number is read or scored in this volume.}
+\end{draftbox}
+
+\begin{plainbox}
+In plain terms: we built the one instrument that could test the programme's biggest claim --- that a single
+pattern runs across many scales --- and before we ever used it, we handed it to two tough reviewers and asked
+them to break it. They did, in the best possible way: they showed that ``both sides land in an unusual place
+and roughly agree'' happens too often by sheer luck between two completely unrelated things, so the test as
+built could mistake a coincidence for a discovery. We caught that at the door, not after stamping a result. So
+we are shipping the gate honestly --- as a promising design, not a verdict --- publishing everything we learned
+building it, and saving the fixed, calibrated version for the next volume. That is the whole discipline of this
+programme working as intended: the proudest thing here is the leak we found before it could fool us.
+\end{plainbox}
+
+% =============================================================================
+\part{The Ledger Docket --- Standing Leg}
+% =============================================================================
+
+% ==============================================================================
+\chapter{A Machine Re-Reads the Receipts}
+\islandwrap{The corpus is now too large for any one mind, human or machine, to hold at once. So a tireless
+local prover walks it, row by row, and keeps the record honest.}
+% ==============================================================================
+
+\begin{center}
+\textit{The Ledger Docket is a standing parallel leg, not tied to any run order: walk the 242-row Claim
+Ledger, and for each claim either promote it to a machine-checked theorem (given its stated postulates) or
+record, in the open, why it cannot be.}
+\end{center}
+
+\begin{ledgerbox}
+\textbf{Registered in Volume~17; first pass run here.} The prover, the per-type routing, and the hard
+per-row budget were \emph{pre-registered and sealed under Volume~17's DOI} --- the stage-up, not the result.
+Volume~18 carries the \emph{first pass of the run itself}, as far as it reaches at this drafting; the walk
+continues after, as a standing leg.
+
+\smallskip
+\textbf{The 242-row closeout, wired and firewalled.} The sealed Claim Ledger
+(\texttt{doi:10.5281/zenodo.24655786}) holds \textbf{242 rows} --- 163 from the main volumes (1--14) and 79
+across 10 sister papers. A local, zero-cost prover (\texttt{Inkling-2-Mini}) routes each row by type, and the
+routing is \emph{frozen before any proof is attempted} (routing SHA-256 \texttt{49b82917\dots d8e6}):
+\textbf{94} definition/derivation/method rows get a machine-checked Lean~4 proof attempt; \textbf{113}
+coincidence/empirical/prediction rows (the old-programme $16/\pi$ work) get an algebraic identity check or a
+read-only lake receipt; \textbf{35} analogy/narrative rows are firewalled --- logged once and never cited as
+a result. A row ambiguous between a definition and an empirical claim routes to the \emph{non-Lean} side by
+default, so no row can be reclassified after a proof lands or fails. Every row runs under a hard budget
+(3 strategies, 15 attempts, 600 seconds) and writes a hash-stamped receipt.
+
+\smallskip
+\textbf{First-pass state (as of this drafting), and what a verdict does \emph{not} mean.} The source export
+is sealed (\texttt{claims\_export.json} SHA-256 \texttt{54b05962\dots544cce}; post-reclassification export
+\texttt{131cf9f4\dots adb5}), with 0 sequence gaps and 0 empty statements. The 35 narrative rows are closed
+and firewalled; the 63 lake-backed rows are SHA-256-verified read-only; and the 94-row Lean~4 queue is
+walking under its budget, the first rows returning machine verdicts. \textbf{These verdicts are
+\emph{provisional} and carry no evidential weight yet.} \texttt{Inkling-2-Mini} is a small local worker, not
+a frontier model, and a Lean \textsc{proved} here certifies only that a row's stated identity \emph{derives
+from its own postulates} --- often little more than arithmetic, that one constant equals another to the
+quoted digits --- never that the broader lattice reading of that claim holds. \emph{Lean proves the ruler,
+never the universe.} Every verdict, \textsc{proved} included, is held for team review: Mondy and Astra gate
+whether each row \emph{asks the question the claim actually needs} and whether its Lean statement
+\emph{captures what we say it captures}, and a first-pass \textsc{proved} is expected to fall the moment it
+meets those gates. The full, reviewed tally is reported only once the pass completes and the team has walked
+it; nothing in this old-programme queue may cross the firewall into the current Vector-Pull work.
+\end{ledgerbox}
+
+\begin{plainbox}
+Over eighteen volumes the programme has made hundreds of individual claims. That is too many for anyone to
+keep straight, so a small program running for free on the founder's own computer goes through all $242$ of
+them, one at a time. The provable, mathematical ones it tries to \emph{prove} with a strict logic checker;
+the data ones it re-checks against the original numbers; the hand-wavy, story-like ones it quarantines and
+refuses to count as evidence. Everything it does is logged and fingerprinted, and --- importantly --- this
+audit of the old work is walled off from the new work, so a tired old claim can never sneak in to prop up a
+fresh one.
+\end{plainbox}
+
+% =============================================================================
+\chapter*{The Path Not Yet Walked}
+\islandwrap{What the reach has not yet touched is named here, so the reader knows where the programme is
+pointed and what each leg owes before it can be tested.}
+\addcontentsline{toc}{chapter}{The Path Not Yet Walked}
+% =============================================================================
+
+\begin{center}
+\textit{The horizon for Volume~18 and beyond --- the legs too young to pre-register, and the one honest
+hope the Hubble floor leaves open.}
+\end{center}
+
+\begin{table}[H]
+\centering
+\small
+\renewcommand{\arraystretch}{1.35}
+\begin{tabular}{@{}p{4.4cm}p{3.0cm}p{5.6cm}@{}}
+\toprule
+\textbf{Horizon leg} & \textbf{Status} & \textbf{What it owes first} \\
+\midrule
+\textbf{The Hubble shape, re-reached} &
+  \textbf{\color{formgray}owes sharper data} &
+  The measured floor says the shape needs supernova data with smaller correlated systematics (or a
+  combination of probes); the exact sharpening required is now a published number, not a guess. \\
+\textbf{The confirmatory Frame} &
+  \textbf{\color{formgray}deferred to Volume~19} &
+  A false-match rate calibrated against unrelated-mechanism nulls, a $J^\pi$-purity gate on the nuclear
+  sequence, and the Reach-01 $\times$ D-1 inputs sealed --- the exploratory compatibility bands are in Part~III. \\
+\textbf{R-A, R-B, D-1} &
+  \textbf{\color{luminorange}after the bless} &
+  Each owes its own sealed configuration and a passing Part~I bless before its data is opened. \\
+\textbf{The long-range spectral reader \& the IBEX compass} &
+  \textbf{\color{formgray}carried} &
+  A derived boundary period (Reach-01) and a declaration seal (Reach-02), unchanged from Volume~17. \\
+\bottomrule
+\end{tabular}
+\caption{The forward horizon. The programme does not file a test it cannot yet falsify; these are named so
+the reader knows the direction of travel.}
+\end{table}
+
+\begin{figure}[H]
+\centering
+\IfFileExists{Headers/ConclusionGuitar.png}%
+  {\includegraphics[width=0.85\textwidth]{Headers/ConclusionGuitar.png}}%
+  {\framebox{\parbox{0.85\textwidth}{\centering\vspace{2.5cm}\textbf{Image Placeholder}\\\small\textit{Headers/ConclusionGuitar.png}\vspace{2.5cm}}}}%
+\end{figure}
+
+\begin{center}
+There is no Noise only Data. Remove the filters and see the Universe raw.
+\end{center}
+
+% =============================================================================
+\chapter*{References and Further Reading}
+\addcontentsline{toc}{chapter}{References and Further Reading}
+% =============================================================================
+
+\footnotesize
+\noindent Grouped by the part they serve. Status tags are honest. Groups unchanged from Volume~17 are cited
+there rather than reprinted in full in this draft; they will be reprinted as each part is sealed.
+
+\section*{The KishLattice programme}
+\begin{itemize}\itemsep2pt
+  \item Kish, T.~J.\ et al.\ (2026). \textit{The Vector-Pull Cosmic Onion} (KLGHS Vol.~18). Zenodo,
+        \url{https://doi.org/10.5281/zenodo.25824733}. \textit{[Zenodo preprint --- not peer-reviewed]}
+  \item Kish, T.~J.\ et al.\ (2026). \textit{The Unforced Hand} (KLGHS Vol.~17).
+        \url{https://doi.org/10.5281/zenodo.25644392} (concept \texttt{25644391}). \textit{[Zenodo
+        preprint --- not peer-reviewed]}
+  \item KishLattice 16$\pi$ Initiative LLC. \textit{The Claim Ledger} (sealed, living record).
+        \url{https://doi.org/10.5281/zenodo.24655786}. \textit{[Zenodo preprint --- not peer-reviewed]}
+\end{itemize}
+
+\section*{Part I --- The Hubble-tension residual}
+\begin{itemize}\itemsep2pt
+  \item Planck Collaboration (2020). Planck 2018 results VI: cosmological parameters. \textit{A\&A} 641,
+        A6. --- the early-universe $H_0 = 67.36 \pm 0.54$. \textit{[peer-reviewed]}
+  \item Riess, A.~G.\ et al.\ (2022). A comprehensive measurement of the local value of $H_0$ (SH0ES).
+        \textit{ApJL} 934, L7. --- the late-universe $H_0 = 73.04 \pm 1.04$. \textit{[peer-reviewed]}
+  \item Scolnic, D.\ et al.\ (2022). The Pantheon$+$ analysis: the full dataset. \textit{ApJ} 938, 113;
+        Brout, D.\ et al.\ (2022). The Pantheon$+$ cosmological constraints. \textit{ApJ} 938, 110. --- the
+        supernova compilation and its covariance. \textit{[peer-reviewed]}
+  \item Di~Valentino, E.\ et al.\ (2021). In the realm of the Hubble tension --- a review. \textit{Classical
+        and Quantum Gravity} 38, 153001. \textit{[peer-reviewed]}
+  \item Cranmer, M. (2023). Interpretable machine learning for science with PySR and
+        SymbolicRegression.jl. arXiv:2305.01582. --- the scored symbolic arbiter (in use;
+        \textsc{Apache-2.0}). \textit{[software paper]}
+  \item Udrescu, S.-M.\ \& Tegmark, M. (2020). AI Feynman: a physics-inspired method for symbolic
+        regression. \textit{Science Advances} 6, eaay2631. --- prior art in symbolic law recovery.
+        \textit{[peer-reviewed]}
+\end{itemize}
+
+\noindent\textit{Positioning, stated honestly: symbolic regression that rediscovers physical laws is an
+established field (the works above, and groups in particle physics and astrophysics). This programme's
+contribution is not the technique but the \emph{discipline} wrapped around it --- sealed pre-registration
+before the data is touched, zero tuning on the target, a frozen configuration scored exactly once behind a
+strict rank-gate null, known-answer controls that gate the unknowns, and cross-family blind review. Most
+published symbolic-regression physics is exploratory and retrospective (tune until the known law appears,
+then report the best run); the blinding borrowed here is closer to a clinical trial or an LHC/Planck
+unblinding. We make no priority claim on the method and credit its authors plainly.}
+
+\section*{Part II --- the carried target slate (primary sources; full records locked at each target's seal)}
+\begin{itemize}\itemsep2pt
+  \item \textbf{Nuclear binding energy} (R-A): von Weizs\"acker (1935), \textit{Z.\ Phys.}\ 96, 431;
+        Bethe \& Bacher (1936), \textit{Rev.\ Mod.\ Phys.}\ 8, 82; masses from AME2020 --- Wang et al.\
+        (2021), \textit{Chinese Physics C} 45, 030003. \textit{[historical / peer-reviewed]}
+  \item \textbf{White-dwarf $M$--$R$} (benchmark): Chandrasekhar (1931), \textit{ApJ} 74, 81; measured
+        $M,R$ from a Gaia$+$SDSS white-dwarf catalogue. \textit{[historical / peer-reviewed]}
+  \item \textbf{Exoplanet architecture / Titius--Bode} (D-1): Bovaird \& Lineweaver (2013), \textit{MNRAS}
+        435; NASA Exoplanet Archive --- Akeson et al.\ (2013), \textit{PASP} 125, 989.
+        \textit{[peer-reviewed]}
+  \item \textbf{External rotation-curve catalogues} (R-B): Walter et al.\ (2008), THINGS; Bundy et al.\
+        (2015), MaNGA; PROBES (Stone \& Courteau). \textit{[peer-reviewed]}
+\end{itemize}
+
+\section*{Part II --- the referee and independent-seat slates, plus the new unknowns (pre-registration sources; full records locked at each target's seal)}
+\begin{itemize}\itemsep2pt
+  \item \textbf{Fundamental Plane} (Mondy K1): Faber \& Jackson (1976), \textit{ApJ} 204, 668; Djorgovski \&
+        Davis (1987), \textit{ApJ} 313, 59 --- SDSS early-type photometry and spectroscopy. \textit{[peer-reviewed]}
+  \item \textbf{Nuclear charge radii} (Mondy K2): Angeli \& Marinov (2013), \textit{Atomic Data and Nuclear
+        Data Tables} 99, 69. \textit{[peer-reviewed]}
+  \item \textbf{Cepheid metallicity term} (Mondy K3): Gaia Collaboration, Vallenari et al.\ (2023),
+        \textit{A\&A} 674, A1 (Gaia DR3), with an [Fe/H] cross-match. \textit{[peer-reviewed]}
+  \item \textbf{Fine-structure constant vs.\ redshift} (Mondy U1): Murphy, Webb \& Flambaum (2003),
+        \textit{MNRAS} 345, 609; Webb et al.\ (2011), \textit{Phys.\ Rev.\ Lett.}\ 107, 191101 --- quasar
+        absorption-line systems. \textit{[peer-reviewed]}
+  \item \textbf{Binary-pulsar decay \& pulsar braking index} (Mondy U2, trap; and the carried braking-index
+        unknown): Manchester, Hobbs, Teoh \& Hobbs (2005), \textit{AJ} 129, 1993 --- the ATNF Pulsar
+        Catalogue. \textit{[peer-reviewed]}
+  \item \textbf{Mass--metallicity and fundamental metallicity relations} (Mondy U3): Tremonti et al.\ (2004),
+        \textit{ApJ} 613, 898; Mannucci et al.\ (2010), \textit{MNRAS} 408, 2115 --- SDSS MPA-JHU.
+        \textit{[peer-reviewed]}
+  \item \textbf{ESO HARPS spectra} (Astra K1--K2, U1--U2): Mayor et al.\ (2003), \textit{The Messenger} 114,
+        20 --- HARPS S1D archival spectra and barycentric-velocity headers. \textit{[instrument / archival]}
+  \item \textbf{Kepler transit catalogue} (Astra K3, U3): Thompson et al.\ (2018), \textit{ApJS} 235, 38 ---
+        the Kepler DR25 KOI table (NASA Exoplanet Archive). \textit{[peer-reviewed]}
+  \item \textbf{Exoplanet radius valley} (carried unknown): Fulton et al.\ (2017), \textit{AJ} 154, 109 ---
+        the California--Kepler Survey gap; NASA Exoplanet Archive. \textit{[peer-reviewed]}
+\end{itemize}
+
+\section*{Part III --- the Frame (random-matrix spacing statistics)}
+\begin{itemize}\itemsep2pt
+  \item Wigner, E.~P. (1955). Characteristic vectors of bordered matrices with infinite dimensions.
+        \textit{Ann.\ Math.}\ 62, 548 --- random-matrix statistics of nuclear spectra. \textit{[peer-reviewed]}
+  \item Dyson, F.~J. (1962). The threefold way. \textit{J.\ Math.\ Phys.}\ 3, 1199 --- the $\beta=1,2,4$
+        symmetry classes (GOE/GUE/GSE). \textit{[peer-reviewed]}
+  \item Mehta, M.~L. (2004). \textit{Random Matrices}, 3rd ed.\ Academic Press --- the standard monograph.
+  \item Bohigas, O., Giannoni, M.-J.\ \& Schmit, C. (1984). Characterization of chaotic quantum spectra and
+        universality of level fluctuation laws. \textit{Phys.\ Rev.\ Lett.}\ 52, 1 --- the BGS conjecture
+        (RMT $\leftrightarrow$ chaotic spectra). \textit{[peer-reviewed]}
+  \item Haq, R.~U., Pandey, A.\ \& Bohigas, O. (1982). Fluctuation properties of nuclear energy levels.
+        \textit{Phys.\ Rev.\ Lett.}\ 48, 1086 --- the nuclear data ensemble; spacing statistics in real nuclei
+        (bears on the $J^\pi$-purity requirement). \textit{[peer-reviewed]}
+  \item Dumitriu, I.\ \& Edelman, A. (2002). Matrix models for beta ensembles. \textit{J.\ Math.\ Phys.}\ 43,
+        5830 --- the tridiagonal $\beta$-ensembles used as the correlated null generator. \textit{[peer-reviewed]}
+  \item Oganesyan, V.\ \& Huse, D.~A. (2007). Localization of interacting fermions at high temperature.
+        \textit{Phys.\ Rev.\ B} 75, 155111 --- introduces the consecutive level-spacing ratio $r_n$. \textit{[peer-reviewed]}
+  \item Atas, Y.~Y., Bogomolny, E., Giraud, O.\ \& Roux, G. (2013). Distribution of the ratio of consecutive
+        level spacings in random matrix ensembles. \textit{Phys.\ Rev.\ Lett.}\ 110, 084101 --- the
+        $\langle r\rangle$ surmise and the Poisson/GOE/GUE values ($0.3863/0.5307/0.5996$). \textit{[peer-reviewed]}
+\end{itemize}
+\noindent\textit{The planetary-side spacing data and Titius--Bode context are cited under Part~II (Bovaird \&
+Lineweaver; NASA Exoplanet Archive).}
+
+\section*{Part IV --- the Ledger Docket (formal verification of the corpus)}
+\begin{itemize}\itemsep2pt
+  \item The 242-row \textbf{Claim Ledger} (sealed; \url{https://doi.org/10.5281/zenodo.24655786}) --- the
+        source corpus the docket walks, cited in full above. \textit{[Zenodo preprint --- not peer-reviewed]}
+  \item de Moura, L.\ \& Ullrich, S. (2021). The Lean 4 theorem prover and programming language.
+        \textit{CADE-28}, LNCS 12699, 625 --- the prover behind the machine-checked rows. \textit{[peer-reviewed]}
+  \item The mathlib Community (2020). The Lean mathematical library. \textit{CPP 2020}, 367 --- the library the
+        proofs build on. \textit{[peer-reviewed]} (Licences in the tooling list below.)
+\end{itemize}
+
+\section*{Formal verification \& tooling (carried from Volume 17, with licences)}
+\begin{itemize}\itemsep2pt
+  \item \textbf{Lean 4} $+$ \textbf{Mathlib} --- the rulers (``Lean proves the ruler, never the universe'').
+        \textbf{In use; \textsc{Apache-2.0}.}
+  \item \textbf{CrossHair + Z3} --- bounded counterexample search over the pure-Python glue logic.
+        \textbf{In use; \textsc{MIT}.}
+  \item \textbf{PastaLean} --- Gupta, Markopoulos, Chakraborty \& Gadgil (2026), arXiv:2610.34205 ---
+        deterministic Python$\to$Lean~4 transpilation. \textbf{Adopted; \textsc{Apache-2.0}} (Linux/WSL2).
+\end{itemize}
+
+\normalsize
+
+% =============================================================================
+\appendix
+\chapter{How the Hubble Reach Was Measured (the honest-floor method, in plain steps)}
+% =============================================================================
+
+\begin{center}
+\textit{A reader may reasonably ask how one can ``measure the reach'' before unsealing the data. This
+appendix walks the method in plain steps; the exact code and hash-stamped receipts ship with the volume.}
+\end{center}
+
+\begin{enumerate}\itemsep4pt
+  \item \textbf{Keep the real structure, hide the real answers.} We read the real catalogue's redshifts,
+        its survey labels, and its full covariance --- everything \emph{except} the supernova brightnesses,
+        which stay masked. This gives us the real ``shape'' of the measurement without letting us peek at
+        the result.
+  \item \textbf{Plant a known signal of a chosen size.} Onto that real structure we add a tilt (or a bend)
+        of a size we choose, plus realistic correlated noise drawn from the covariance.
+  \item \textbf{Ask whether the test catches it.} We run the full pre-registered pipeline and record how
+        often it correctly flags the planted signal, across a grid of signal sizes.
+  \item \textbf{Read off the floor.} The smallest signal the pipeline catches reliably (80\% of the time)
+        is the reach. For a tilt that is $0.45$ mag/dex; the physics we care about lives in an engine-derived
+        band of $0.078$--$0.37$ mag/dex (real $z$-grid, GLS), typically $0.08$--$0.16$ for standard models and
+        up to $0.33$--$0.37$ for the most deviant ones. The gap is the honest floor.
+  \item \textbf{Separate the data's limit from our search's.} We repeat with the best estimator theory
+        allows (a GLS oracle handed the exact shape). It does \emph{better} --- about $1.5\times$ --- reaching
+        $\approx 0.29$ mag/dex on our split and $\approx 0.24$ on the full catalogue. So the floor is two
+        parts: a hard data wall (the oracle) plus a $\sim 1.5\times$ margin our free-form search adds because
+        it must discover the form rather than being handed it --- and the two most extreme allowed models sit
+        \emph{above} even the full-catalogue oracle, within a perfect method's reach today. Nothing here
+        touched a real brightness.
+\end{enumerate}
+
+\begin{plainbox}
+``Measuring the reach before looking'' sounds like a paradox, but it is not. Imagine testing how small a
+print your glasses can read by using eye-charts of known letter sizes --- you never need to read the
+actual newspaper to learn how blurry your vision is. We do the same: we keep the real catalogue's shape
+and noise, hide the real answers, and feed in fake signals of known size to see which ones we can catch.
+The smallest we can catch is our ``reach,'' and it turned out to be far coarser than the thing we were
+hoping to see. We learned the limits of our eyes without ever reading the forbidden page.
+\end{plainbox}
+
+\end{document}

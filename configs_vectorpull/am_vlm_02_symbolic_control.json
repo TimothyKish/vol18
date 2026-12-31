@@ -1,0 +1,61 @@
+{
+  "_doc": "AM-VLM-02 Symbolic Recovery Control Config (DRAFT v0.3 -> v0.4). Scored PySR runs are HARD-BLOCKED until doi_sealed is true and doi_record is populated.",
+  "protocol": "AM-VLM-02",
+  "doi_record": null,
+  "run_gate": {
+    "pysr_toolchain_pinned": true,
+    "lakes_sealed": true,
+    "doi_sealed": false
+  },
+  "pysr_knobs": {
+    "binary_operators": ["+", "-", "*", "/"],
+    "unary_operators": ["log", "sqrt"],
+    "niterations": 40,
+    "populations": 15,
+    "population_size": 33,
+    "ncycles_per_iteration": 550,
+    "maxsize": 12,
+    "maxdepth": null,
+    "parsimony": 0.0032,
+    "elementwise_loss": "L2DistLoss()",
+    "model_selection": "best",
+    "select_k_features": null,
+    "deterministic": true,
+    "parallelism": "serial"
+  },
+  "scramble_null": {
+    "reps": 1000,
+    "seed": 0
+  },
+  "controls": {
+    "C1_Cepheid_Leavitt": {
+      "probe_dir": "lakes_vectorpull/P1b_Gaia_Cepheids_Wesenheit",
+      "csv_file": "P1b_lake.csv",
+      "features_X": ["log10_P"],
+      "target_y": "abs_W_G",
+      "role_col": null,
+      "fit_frac_if_no_role": 0.70,
+      "split_seed": 0,
+      "reference_slope": -3.3533,
+      "r2_min": 0.50
+    },
+    "C2_SPARC_BTFR_TrainOnly": {
+      "probe_dir": "lakes_vectorpull/C2_SPARC_BTFR_TrainOnly",
+      "csv_file": "C2_btfr_train_lake.csv",
+      "features_X": ["log10_Vflat"],
+      "target_y": "log10_Mbar_1e9",
+      "role_col": "c2_role",
+      "reference_slope": 4.0,
+      "r2_min": 0.50
+    },
+    "C3_Kepler_Exoplanets": {
+      "probe_dir": "lakes_vectorpull/C3_Kepler_Exoplanets",
+      "csv_file": "C3_kepler_lake.csv",
+      "features_X": ["log10_a"],
+      "target_y": "log10_T",
+      "role_col": "c3_role",
+      "reference_slope": 1.5,
+      "r2_min": 0.50
+    }
+  }
+}

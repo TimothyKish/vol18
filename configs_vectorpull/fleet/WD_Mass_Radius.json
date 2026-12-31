@@ -1,0 +1,46 @@
+{
+  "target_id": "WD_Mass_Radius",
+  "am_id": "AM-V18-WD",
+  "slate_owner": "KishLattice",
+  "budget_family": "known_validation",
+  "description": "White-dwarf M-R relation: non-relativistic polytrope R ~ M^(-1/3) + relativistic steepening toward Chandrasekhar.",
+  "baseline": {
+    "type": "frozen",
+    "formula": "log10_R = -1/3 * log10_M + c",
+    "transmission_fraction_required": false
+  },
+  "local_control": "Known polytrope + relativistic steepening benchmark.",
+  "null_spec": {
+    "method": "permute_rows_within_fit_only",
+    "n_reps": 100,
+    "strict_b": 0
+  },
+  "scalarize": {
+    "target_col": "logg",
+    "features": [
+      "MassH",
+      "TeffH",
+      "Gmag",
+      "Plx"
+    ],
+    "group_col": "WDJName",
+    "cuts": "Pwd>0.75, finite MassH, TeffH",
+    "split": "70/30 hash split"
+  },
+  "acquisition": {
+    "kind": "astroquery_vizier",
+    "endpoint": "astroquery.vizier",
+    "catalog": "J/MNRAS/508/3877/maincat",
+    "row_limit": 50000,
+    "query": "astroquery.vizier (IDIA/China-VO mirror): J/MNRAS/508/3877/maincat (row_limit=50000)"
+  },
+  "governance": {
+    "frame_sealed": false,
+    "am_frame_01_doi": null,
+    "scoring_authorized": false,
+    "frozen_pysr_config_sha256": "bfee806155478a11a8b49152c78e6c4986b955e97ce74690848cc9a52a360813",
+    "no_16pi_filter": true,
+    "retain_all_raw_fields_verbatim": true
+  },
+  "frozen_config_sha256": "d9f0a02e41c30941fedc1f42fd44b8b816ef23767c5cae214d4aa6e78ed9805e"
+}

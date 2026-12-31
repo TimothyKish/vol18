@@ -1,0 +1,42 @@
+{
+  "target_id": "C3_Peel",
+  "am_id": "AM-PEEL-01",
+  "slate_owner": "KishLattice",
+  "budget_family": "known_validation",
+  "description": "Stage-2 peel of C3 Kepler residual: subtract frozen Stage-1 a-law, recover -0.5*log10(M_star).",
+  "baseline": {
+    "type": "frozen",
+    "formula": "1.464*log10_a + 2.560",
+    "transmission_fraction_required": false
+  },
+  "local_control": "Recover -0.5*log10(M_star) on residual; reject 2 nuisance columns.",
+  "null_spec": {
+    "method": "permute_whole_host_vectors_within_multiplicity_strata_fit_only",
+    "n_reps": 100,
+    "strict_b": 0
+  },
+  "scalarize": {
+    "target_col": "pl_orbper",
+    "features": [
+      "pl_orbsmax",
+      "st_mass"
+    ],
+    "group_col": "hostname",
+    "cuts": "pl_controv_flag=0, finite>0",
+    "split": "70/30 grouped by hostname"
+  },
+  "acquisition": {
+    "kind": "tap_csv",
+    "endpoint": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync",
+    "query": "SELECT * FROM pscomppars WHERE pl_orbper IS NOT NULL AND pl_orbsmax IS NOT NULL AND st_mass IS NOT NULL"
+  },
+  "governance": {
+    "frame_sealed": false,
+    "am_frame_01_doi": null,
+    "scoring_authorized": false,
+    "frozen_pysr_config_sha256": "bfee806155478a11a8b49152c78e6c4986b955e97ce74690848cc9a52a360813",
+    "no_16pi_filter": true,
+    "retain_all_raw_fields_verbatim": true
+  },
+  "frozen_config_sha256": "4f589b35ec81f57d14f56897cff389fc5427ddf06b50564e845416ad13c18dfb"
+}

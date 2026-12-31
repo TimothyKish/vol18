@@ -1,0 +1,43 @@
+{
+  "target_id": "Astra_K2_HARPS_Velocity_Frame",
+  "am_id": "AM-SLATE-01-R2-K2",
+  "slate_owner": "Astra",
+  "budget_family": "known_validation",
+  "description": "Terrestrial O2 centroid velocity vs signed BERV (expect slope +1, processing check) on ESO HARPS S1D.",
+  "baseline": {
+    "type": "frozen",
+    "formula": "terrestrial lines fixed on barycentric grid",
+    "transmission_fraction_required": false
+  },
+  "local_control": "Shift line profiles before resampling; zero/MUE/confound checks.",
+  "null_spec": {
+    "method": "disjoint_matched_pairs_swap_within_strata",
+    "n_reps": 100,
+    "strict_b": 0
+  },
+  "scalarize": {
+    "target_col": "v_O2_centroid",
+    "features": [
+      "BERV",
+      "nuis_1",
+      "nuis_2"
+    ],
+    "group_col": "target_name",
+    "cuts": "HARPS S1D, SNR>=50",
+    "split": "disjoint stars/nights"
+  },
+  "acquisition": {
+    "kind": "eso_tap_fits",
+    "endpoint": "https://archive.eso.org/tap_obs/sync",
+    "query": "SELECT TOP 200 dp_id, target_name, s_ra, s_dec, t_min, t_exptime, snr, access_url FROM ivoa.ObsCore WHERE obs_collection = 'HARPS' AND dataproduct_type = 'spectrum' AND snr >= 50"
+  },
+  "governance": {
+    "frame_sealed": false,
+    "am_frame_01_doi": null,
+    "scoring_authorized": false,
+    "frozen_pysr_config_sha256": "bfee806155478a11a8b49152c78e6c4986b955e97ce74690848cc9a52a360813",
+    "no_16pi_filter": true,
+    "retain_all_raw_fields_verbatim": true
+  },
+  "frozen_config_sha256": "59de1870898025991892709a5a0eaa9069b4cd2cc1a458638819a143ad14b7bb"
+}

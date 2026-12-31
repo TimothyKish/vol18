@@ -1,0 +1,43 @@
+{
+  "target_id": "Astra_K3_Kepler_Transit_Clock",
+  "am_id": "AM-SLATE-01-R2-K3",
+  "slate_owner": "Astra",
+  "budget_family": "known_validation",
+  "description": "Kepler KOI DR25 transit duration ratio vs log period ratio (expect slope +1/3).",
+  "baseline": {
+    "type": "frozen",
+    "formula": "equal durations for near-central planets",
+    "transmission_fraction_required": false
+  },
+  "local_control": "Plant +1/3 power law before cadence rounding; zero/MUE/confound checks.",
+  "null_spec": {
+    "method": "disjoint_matched_pairs_swap_within_strata",
+    "n_reps": 100,
+    "strict_b": 0
+  },
+  "scalarize": {
+    "target_col": "ln_dur_ratio",
+    "features": [
+      "ln_per_ratio",
+      "nuis_1",
+      "nuis_2"
+    ],
+    "group_col": "kepid",
+    "cuts": "KOI DR25 CONFIRMED/CANDIDATE, near-central b<0.5",
+    "split": "distinct Kepler hosts"
+  },
+  "acquisition": {
+    "kind": "tap_csv",
+    "endpoint": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync",
+    "query": "SELECT * FROM q1_q17_dr25_koi WHERE koi_period IS NOT NULL AND koi_duration IS NOT NULL"
+  },
+  "governance": {
+    "frame_sealed": false,
+    "am_frame_01_doi": null,
+    "scoring_authorized": false,
+    "frozen_pysr_config_sha256": "bfee806155478a11a8b49152c78e6c4986b955e97ce74690848cc9a52a360813",
+    "no_16pi_filter": true,
+    "retain_all_raw_fields_verbatim": true
+  },
+  "frozen_config_sha256": "f522c58494184e0aeecaa59186b6a72f2231227204b4f4dbeb5ed8587df3b391"
+}

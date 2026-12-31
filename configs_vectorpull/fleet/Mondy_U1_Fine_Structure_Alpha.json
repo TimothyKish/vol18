@@ -1,0 +1,45 @@
+{
+  "target_id": "Mondy_U1_Fine_Structure_Alpha",
+  "am_id": "AM-SLATE-01-R1-U1",
+  "slate_owner": "Mondy",
+  "budget_family": "discovery_unknown",
+  "description": "Fine-structure constant drift Delta_alpha/alpha vs redshift z in quasar absorption lines (King+2012 VLT+Keck).",
+  "baseline": {
+    "type": "frozen",
+    "formula": "alpha = constant (Delta_alpha/alpha = 0)",
+    "transmission_fraction_required": false
+  },
+  "local_control": "Plant log(1+z) drift at historical-claim amplitude and 1/3.",
+  "null_spec": {
+    "method": "permute_rows_within_fit_only",
+    "n_reps": 250,
+    "strict_b": 0,
+    "remeasure_empirical_fpr": true
+  },
+  "scalarize": {
+    "target_col": "da_a",
+    "features": [
+      "zabs",
+      "log1p_z"
+    ],
+    "group_col": "QSO",
+    "cuts": "all published quasar absorbers with finite da/a and err",
+    "split": "70/30 grouped by QSO"
+  },
+  "acquisition": {
+    "kind": "astroquery_vizier",
+    "endpoint": "astroquery.vizier",
+    "catalog": "J/MNRAS/422/3370",
+    "row_limit": 10000,
+    "query": "astroquery.vizier (IDIA/China-VO mirror): J/MNRAS/422/3370 (row_limit=10000)"
+  },
+  "governance": {
+    "frame_sealed": false,
+    "am_frame_01_doi": null,
+    "scoring_authorized": false,
+    "frozen_pysr_config_sha256": "bfee806155478a11a8b49152c78e6c4986b955e97ce74690848cc9a52a360813",
+    "no_16pi_filter": true,
+    "retain_all_raw_fields_verbatim": true
+  },
+  "frozen_config_sha256": "77f874e66ab1d719a8b0264eb56f0d7dfba69b62ccdeafcc7ace8b2cfdcf91d1"
+}

@@ -1,0 +1,45 @@
+{
+  "target_id": "RA_Nuclear_Binding_AME2020",
+  "am_id": "AM-V18-RA",
+  "slate_owner": "KishLattice",
+  "budget_family": "discovery_unknown",
+  "description": "Flagship R-A: Nuclear binding energy residual beyond liquid-drop (AME2020); requires AM-PEEL-01.",
+  "baseline": {
+    "type": "frozen",
+    "formula": "Weizsacker-Bethe liquid-drop (pairing omitted)",
+    "transmission_fraction_required": false
+  },
+  "local_control": "Recover omitted pairing delta ~ c*parity/sqrt(A); magic-number shells named as representation limit.",
+  "null_spec": {
+    "method": "permute_rows_within_fit_only",
+    "n_reps": 250,
+    "strict_b": 0,
+    "remeasure_empirical_fpr": true
+  },
+  "scalarize": {
+    "target_col": "BE_per_A",
+    "features": [
+      "Z",
+      "N",
+      "A",
+      "parity"
+    ],
+    "group_col": "Z",
+    "cuts": "AME2020 measured masses (non-estimated)",
+    "split": "70/30 grouped by Z"
+  },
+  "acquisition": {
+    "kind": "http_raw",
+    "endpoint": "https://www-nds.iaea.org/amdc/ame2020/mass_1.mas20.txt",
+    "query": "GET https://www-nds.iaea.org/amdc/ame2020/mass_1.mas20.txt (full verbatim AME2020 table)"
+  },
+  "governance": {
+    "frame_sealed": false,
+    "am_frame_01_doi": null,
+    "scoring_authorized": false,
+    "frozen_pysr_config_sha256": "bfee806155478a11a8b49152c78e6c4986b955e97ce74690848cc9a52a360813",
+    "no_16pi_filter": true,
+    "retain_all_raw_fields_verbatim": true
+  },
+  "frozen_config_sha256": "6bfb08a8e3d66580a1197adfb28a347f38565495763ac78164258d24c862ea66"
+}

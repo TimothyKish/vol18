@@ -1,0 +1,44 @@
+{
+  "target_id": "Astra_U2_HARPS_Chromatic_Velocity",
+  "am_id": "AM-SLATE-01-R2-U2",
+  "slate_owner": "Astra",
+  "budget_family": "negative_control_trap",
+  "description": "TRAP (calibration risk): Signed BERV dependence between two disjoint O2 groups on ESO HARPS S1D.",
+  "baseline": {
+    "type": "frozen",
+    "formula": "one common correction for two disjoint O2 groups",
+    "transmission_fraction_required": false
+  },
+  "local_control": "Plant differential shifts; blend moving in one group.",
+  "null_spec": {
+    "method": "disjoint_matched_pairs_swap_within_strata",
+    "n_reps": 250,
+    "strict_b": 0,
+    "remeasure_empirical_fpr": true
+  },
+  "scalarize": {
+    "target_col": "delta_v_chromatic",
+    "features": [
+      "BERV",
+      "nuis_1",
+      "nuis_2"
+    ],
+    "group_col": "target_name",
+    "cuts": "HARPS S1D, SNR>=50, disjoint sample from K1/K2",
+    "split": "unseen stars"
+  },
+  "acquisition": {
+    "kind": "eso_tap_fits",
+    "endpoint": "https://archive.eso.org/tap_obs/sync",
+    "query": "SELECT TOP 200 dp_id, target_name, s_ra, s_dec, t_min, t_exptime, snr, access_url FROM ivoa.ObsCore WHERE obs_collection = 'HARPS' AND dataproduct_type = 'spectrum' AND snr >= 50"
+  },
+  "governance": {
+    "frame_sealed": false,
+    "am_frame_01_doi": null,
+    "scoring_authorized": false,
+    "frozen_pysr_config_sha256": "bfee806155478a11a8b49152c78e6c4986b955e97ce74690848cc9a52a360813",
+    "no_16pi_filter": true,
+    "retain_all_raw_fields_verbatim": true
+  },
+  "frozen_config_sha256": "2a95b61daf2aa2a021a395bc0056387529da1b3178ded642bcf9840234c6be1a"
+}

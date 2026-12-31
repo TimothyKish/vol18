@@ -1,0 +1,45 @@
+{
+  "target_id": "Exoplanet_Radius_Valley",
+  "am_id": "AM-V18-RV",
+  "slate_owner": "KishLattice",
+  "budget_family": "discovery_unknown",
+  "description": "Fulton super-Earth / sub-Neptune radius valley residual: insolation vs stellar-mass driver (NASA Exo).",
+  "baseline": {
+    "type": "frozen",
+    "formula": "simple R(M) baseline",
+    "transmission_fraction_required": false
+  },
+  "local_control": "Planted gap slope in insolation/mass.",
+  "null_spec": {
+    "method": "permute_whole_host_vectors_within_multiplicity_strata_fit_only",
+    "n_reps": 250,
+    "strict_b": 0,
+    "remeasure_empirical_fpr": true
+  },
+  "scalarize": {
+    "target_col": "pl_rade",
+    "features": [
+      "pl_bmasse",
+      "pl_insol",
+      "st_mass",
+      "pl_orbper"
+    ],
+    "group_col": "hostname",
+    "cuts": "pl_controv_flag=0, 0.5<=pl_rade<=6.0",
+    "split": "70/30 grouped by hostname"
+  },
+  "acquisition": {
+    "kind": "tap_csv",
+    "endpoint": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync",
+    "query": "SELECT * FROM pscomppars WHERE pl_rade IS NOT NULL AND pl_insol IS NOT NULL AND st_mass IS NOT NULL"
+  },
+  "governance": {
+    "frame_sealed": false,
+    "am_frame_01_doi": null,
+    "scoring_authorized": false,
+    "frozen_pysr_config_sha256": "bfee806155478a11a8b49152c78e6c4986b955e97ce74690848cc9a52a360813",
+    "no_16pi_filter": true,
+    "retain_all_raw_fields_verbatim": true
+  },
+  "frozen_config_sha256": "87deac2fe598c2a0dc160281d316e098201fecd0d5b3e9f8c767ccab0d11f7f1"
+}

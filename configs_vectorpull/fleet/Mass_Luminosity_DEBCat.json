@@ -1,0 +1,47 @@
+{
+  "target_id": "Mass_Luminosity_DEBCat",
+  "am_id": "AM-V18-ML",
+  "slate_owner": "KishLattice",
+  "budget_family": "known_validation",
+  "description": "Detached eclipsing binaries mass-luminosity power law L ~ M^alpha (Southworth DEBCat V/152).",
+  "baseline": {
+    "type": "frozen",
+    "formula": "log10_L = alpha * log10_M + c",
+    "transmission_fraction_required": false
+  },
+  "local_control": "High-precision single power-law recovery benchmark.",
+  "null_spec": {
+    "method": "permute_rows_within_fit_only",
+    "n_reps": 100,
+    "strict_b": 0
+  },
+  "scalarize": {
+    "target_col": "logL",
+    "features": [
+      "logM",
+      "logR",
+      "logTeff",
+      "FeH"
+    ],
+    "group_col": "System",
+    "cuts": "all detached systems with finite M, L",
+    "split": "70/30 grouped by binary system"
+  },
+  "acquisition": {
+    "kind": "astroquery_vizier",
+    "endpoint": "astroquery.vizier",
+    "catalog": "V/152",
+    "fallback_catalog": "J/other/A+ARV/18.67",
+    "row_limit": 10000,
+    "query": "astroquery.vizier (IDIA mirror): V/152 (Southworth DEBCat; fallback: J/other/A+ARV/18.67)"
+  },
+  "governance": {
+    "frame_sealed": false,
+    "am_frame_01_doi": null,
+    "scoring_authorized": false,
+    "frozen_pysr_config_sha256": "bfee806155478a11a8b49152c78e6c4986b955e97ce74690848cc9a52a360813",
+    "no_16pi_filter": true,
+    "retain_all_raw_fields_verbatim": true
+  },
+  "frozen_config_sha256": "3f520c1f1ad1e24d4a56a1170858ed48636c87a3397c518a74912cf031fc7d82"
+}

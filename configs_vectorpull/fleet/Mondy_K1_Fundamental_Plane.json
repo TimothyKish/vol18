@@ -1,0 +1,44 @@
+{
+  "target_id": "Mondy_K1_Fundamental_Plane",
+  "am_id": "AM-SLATE-01-R1-K1",
+  "slate_owner": "Mondy",
+  "budget_family": "known_validation",
+  "description": "Fundamental Plane of 6dFGS early-type galaxies (Campbell+2014, 11,102 rows; 2 comparable-strength features).",
+  "baseline": {
+    "type": "frozen",
+    "formula": "Faber-Jackson 1D projection L ~ sigma^4",
+    "transmission_fraction_required": false
+  },
+  "local_control": "Plant a*log(sigma) + b*<mu_e> at published ratio.",
+  "null_spec": {
+    "method": "permute_rows_within_fit_only",
+    "n_reps": 100,
+    "strict_b": 0
+  },
+  "scalarize": {
+    "target_col": "logRe",
+    "features": [
+      "logSigma",
+      "mu_e"
+    ],
+    "group_col": "6dFGS",
+    "cuts": "6dFGSv early-type Fundamental Plane sample (Campbell+2014)",
+    "split": "70/30 hash split"
+  },
+  "acquisition": {
+    "kind": "astroquery_vizier",
+    "endpoint": "astroquery.vizier",
+    "catalog": "J/MNRAS/443/1231/FPsample",
+    "row_limit": 50000,
+    "query": "astroquery.vizier (IDIA mirror): J/MNRAS/443/1231/FPsample (6dFGS Fundamental Plane, 11,102 rows)"
+  },
+  "governance": {
+    "frame_sealed": false,
+    "am_frame_01_doi": null,
+    "scoring_authorized": false,
+    "frozen_pysr_config_sha256": "bfee806155478a11a8b49152c78e6c4986b955e97ce74690848cc9a52a360813",
+    "no_16pi_filter": true,
+    "retain_all_raw_fields_verbatim": true
+  },
+  "frozen_config_sha256": "bbc1fa5af1b4fbe079ef6daabf0936adf566a1b50a77842484d29bc395d6ec14"
+}

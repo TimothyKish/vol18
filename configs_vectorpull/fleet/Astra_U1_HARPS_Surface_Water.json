@@ -1,0 +1,44 @@
+{
+  "target_id": "Astra_U1_HARPS_Surface_Water",
+  "am_id": "AM-SLATE-01-R2-U1",
+  "slate_owner": "Astra",
+  "budget_family": "discovery_unknown",
+  "description": "Surface-to-column water vapour increment on held-out year (ESO HARPS S1D + weather headers).",
+  "baseline": {
+    "type": "frozen",
+    "formula": "water optical depth scales with airmass X alone within a star",
+    "transmission_fraction_required": false
+  },
+  "local_control": "Plant surface-vapour term; seasonal water aloft confound.",
+  "null_spec": {
+    "method": "disjoint_matched_pairs_swap_within_strata",
+    "n_reps": 250,
+    "strict_b": 0,
+    "remeasure_empirical_fpr": true
+  },
+  "scalarize": {
+    "target_col": "ln_tau_H2O_resid",
+    "features": [
+      "ln_surface_vapour",
+      "nuis_1",
+      "nuis_2"
+    ],
+    "group_col": "target_name",
+    "cuts": "HARPS S1D, SNR>=50, disjoint sample from K1/K2",
+    "split": "held-out year"
+  },
+  "acquisition": {
+    "kind": "eso_tap_fits",
+    "endpoint": "https://archive.eso.org/tap_obs/sync",
+    "query": "SELECT TOP 200 dp_id, target_name, s_ra, s_dec, t_min, t_exptime, snr, access_url FROM ivoa.ObsCore WHERE obs_collection = 'HARPS' AND dataproduct_type = 'spectrum' AND snr >= 50"
+  },
+  "governance": {
+    "frame_sealed": false,
+    "am_frame_01_doi": null,
+    "scoring_authorized": false,
+    "frozen_pysr_config_sha256": "bfee806155478a11a8b49152c78e6c4986b955e97ce74690848cc9a52a360813",
+    "no_16pi_filter": true,
+    "retain_all_raw_fields_verbatim": true
+  },
+  "frozen_config_sha256": "18f38c6a42c902d1befa5d9d38d3660e06a2c8e8313523efe71ec653d0ffb51e"
+}

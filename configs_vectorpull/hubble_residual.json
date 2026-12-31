@@ -1,0 +1,224 @@
+{
+  "target_id": "hubble_tension_residual",
+  "description": "Pantheon+ Type Ia supernova distance-modulus residual against a frozen Planck-2018 flat-LCDM baseline.",
+  "declaration_sealed": false,
+  "doi": null,
+  "baseline": {
+    "model": "flat_lcdm_planck2018",
+    "reference": "Planck Collaboration 2020, A&A 641, A6 (TT,TE,EE+lowE+lensing)",
+    "h0_km_s_mpc": 67.36,
+    "omega_m": 0.3153,
+    "omega_l": 0.6847,
+    "c_km_s": 299792.458,
+    "z_hel_mode": "observer_prefactor",
+    "quad_epsabs": 1e-12,
+    "quad_epsrel": 1e-12,
+    "baseline_sha256": "9aadf6acf1db81fe948a07377baa34fdaf64369a685457d565c2a39d3ccdeb87"
+  },
+  "dataset": {
+    "name": "Pantheon+SH0ES",
+    "release": "Scolnic et al. 2022 (ApJ 938, 113) / Brout et al. 2022 (ApJ 938, 110)",
+    "data_url": "https://raw.githubusercontent.com/PantheonPlusSH0ES/DataRelease/main/Pantheon%2B_Data/4_DISTANCES_AND_COVAR/Pantheon%2BSH0ES.dat",
+    "cov_url": "https://raw.githubusercontent.com/PantheonPlusSH0ES/DataRelease/main/Pantheon%2B_Data/4_DISTANCES_AND_COVAR/Pantheon%2BSH0ES_STAT%2BSYS.cov",
+    "local_raw_dir": "lakes_vectorpull/PantheonPlus/lake/raw",
+    "local_sealed_dir": "lakes_vectorpull/PantheonPlus/lake/sealed",
+    "fields": {
+      "cid": "CID",
+      "survey_id": "IDSURVEY",
+      "z_cmb": "zHD",
+      "z_hel": "zHEL",
+      "mu_obs": "MU_SH0ES",
+      "mu_err_diag": "MU_SH0ES_ERR_DIAG",
+      "is_calibrator": "IS_CALIBRATOR"
+    },
+    "anchor": {
+      "name": "Pantheon+SH0ES_fiducial_MB",
+      "mb_value": -19.253,
+      "mb_err": 0.027,
+      "anchor_conditional": true,
+      "report_h0_km_s_mpc": false
+    },
+    "cuts": {
+      "primary_z_cmb_min": 0.01,
+      "sensitivity_z_cmb_min": 0.023,
+      "exclude_calibrators": true,
+      "require_finite_fields": true
+    },
+    "cid_combination": {
+      "method": "inverse_diagonal_variance_A_matrix",
+      "row_sum_atol": 1e-12,
+      "sym_atol": 1e-10
+    }
+  },
+  "split": {
+    "atomic_unit": "CID",
+    "fit_fraction": 0.55,
+    "candidate_fit_fractions": [
+      0.55,
+      0.6,
+      0.65,
+      0.7
+    ],
+    "target_free_dim_margin": 50,
+    "split_seed": 20261229,
+    "note": "fit_fraction is locked deterministically from the public covariance matrix via plan_split_fraction_from_public_covariance before sealing."
+  },
+  "features": {
+    "signal_columns": [
+      "z_cmb",
+      "log10_1_plus_z"
+    ],
+    "nuisance_columns": [
+      "nuisance_1",
+      "nuisance_2"
+    ],
+    "nuisance_seed": 2026122901
+  },
+  "pysr_knobs": {
+    "inherited_from": "Vol17_sealed_config",
+    "config_sha256_prefix": "bfee8061",
+    "fit_weights": "inverse_diagonal_variance",
+    "loss": "L2DistLoss",
+    "maxsize": 12,
+    "parsimony": 0.0032,
+    "niterations": 80,
+    "populations": 25,
+    "optimizer_seed": 42
+  },
+  "scorer": {
+    "metric": "transfer_marginal_generalized_r2_c",
+    "subset_before_solve": true,
+    "comparator": "fit_only_gls_baseline",
+    "translation_invariance_shifts": [
+      -2.5,
+      0.176,
+      10.0
+    ],
+    "translation_invariance_atol": 1e-10,
+    "delta_mu_0_validation_band": {
+      "center": -0.176,
+      "half_width": 0.04,
+      "components_budgeted": [
+        "sample_cuts",
+        "cid_reweighting",
+        "omega_m_projection"
+      ]
+    },
+    "primary_statistic": "nuisance_invariant_transfer_gain_S",
+    "descriptive_secondary_statistic": "centered_generalized_r2_c",
+    "nuisance_invariance_shift_scale": 3.5,
+    "nuisance_invariance_atol": 1e-10
+  },
+  "controls_and_power": {
+    "planted_constant_dmu0": -0.176,
+    "planted_slope_beta": 0.1,
+    "beta_ceiling": 0.12,
+    "single_fit_draws_per_scenario": 200,
+    "nested_rank_confirmation_signal_draws": 25,
+    "nested_rank_confirmation_null_draws": 10,
+    "no_m_nesting_outside_confirmation_subset": true,
+    "recovery_binomial_lower_bound_95": 0.8,
+    "false_shape_binomial_upper_bound_95": 0.05,
+    "reference_slope_scenario": 0.05,
+    "derived_physics_model_grid": [
+      {
+        "name": "w0_-0.95_wa_0.00",
+        "type": "w0wa",
+        "w0": -0.95,
+        "wa": 0.0
+      },
+      {
+        "name": "w0_-0.90_wa_-0.30",
+        "type": "w0wa",
+        "w0": -0.9,
+        "wa": -0.3
+      },
+      {
+        "name": "w0_-0.83_wa_-0.62_DESI",
+        "type": "w0wa",
+        "w0": -0.83,
+        "wa": -0.62
+      },
+      {
+        "name": "w0_-0.90_wa_0.00",
+        "type": "w0wa",
+        "w0": -0.9,
+        "wa": 0.0
+      },
+      {
+        "name": "w0_-0.80_wa_0.00",
+        "type": "w0wa",
+        "w0": -0.8,
+        "wa": 0.0
+      },
+      {
+        "name": "local_void_z0.07_dmu_-0.10",
+        "type": "smooth_void",
+        "z_void": 0.07,
+        "width": 0.02,
+        "depth_mag": -0.1
+      }
+    ]
+  },
+  "config_version": "0.6-preseal",
+  "access_record": {
+    "disclosure": "Real design metadata and covariance were accessed before the DOI. All response vectors used for calibration were synthetic. The team reports no access to real magnitudes.",
+    "magnitudes_masked": true,
+    "raw_files_saved_to_disk": false
+  },
+  "null_model": {
+    "primary_null": "joint_gaussian_zero_mean_invariant",
+    "description": "Draw one full vector eps* ~ N(0, C) per replicate at zero mean, split at locked CIDs, refit all nuisance coefficients by GLS on F, subtract on both F and T, rerun identical search, and score the nuisance-invariant transfer statistic S = 1 - Q(r_T - f_T)/Q(r_T).",
+    "m_replicates": 100,
+    "tie_policy": "count_against_real",
+    "h0_empirical_fpr_draws": 300,
+    "independent_design_basis": true,
+    "drop_reference_survey_idx": 0,
+    "archived_rotation_null": {
+      "method": "covariance_preserving_two_stage_svd_rotation",
+      "modes": [
+        "mode_1_constant",
+        "mode_2_full"
+      ],
+      "design_rank_rtol": 1e-10,
+      "cft_rank_rtol": 1e-10,
+      "min_free_dims": 2,
+      "m_replicates": 100,
+      "tie_policy": "count_against_real",
+      "invariance_audit_atol": 1e-10,
+      "fallback_if_unresolved": "joint_gaussian_pipeline_simulation"
+    }
+  },
+  "decision_contract": {
+    "live_nulls": 1,
+    "channels": [
+      "mode_1_total_slope",
+      "mode_2_beyond_lcdm_curvature"
+    ],
+    "multiplicity_rule": "bonferroni_two_channel_alpha_split_or_documented_familywise_budget",
+    "pre_unmask_failure_policy": "INVALID or CONTROL-FAIL before unmasking yields diagnostics only; no real x2, beta, or beta2 published.",
+    "interval_policy": "Fixed-template GLS intervals reported separately from any PySR selection-adjusted intervals."
+  },
+  "sharpness_map": {
+    "signal_family": "smooth_gaussian_in_log10_1pz",
+    "center_log10_1pz": 0.15,
+    "scales_ell": [
+      0.05,
+      0.1,
+      0.2,
+      0.4
+    ],
+    "amplitudes_in_se_units": [
+      0.0,
+      1.5,
+      3.0,
+      4.5,
+      6.0
+    ],
+    "normalization": "unit_gls_norm_after_nuisance_removal_on_F",
+    "paired_noise_draws": 25,
+    "m_replicates": 100,
+    "seed": 2026123001
+  },
+  "science_magnitude_access_authorized": false
+}

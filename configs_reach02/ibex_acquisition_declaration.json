@@ -1,0 +1,28 @@
+{
+  "_doc": "Pre-registered data acquisition declaration for Reach-02 (Vector-Compass IBEX Ribbon Rescue). Scope change declared under Rule 8 BEFORE any download.",
+  "protocol": "Reach-02_Compass_IBEX_Ribbon_Rescue",
+  "scope_change_rule": "Rule 8 - declared pre-registered public acquisition (not a reuse-only breach)",
+  "declaration_sealed": false,
+  "declaration_sealed_utc": null,
+  "doi_record": null,
+  "target_dataset": {
+    "mission": "NASA Interstellar Boundary Explorer (IBEX)",
+    "release": "IBEX Data Release 18 (Fourteen Years of Energetic Neutral Atom Observations, 2009-2022)",
+    "citation": "McComas et al. (2023), ApJS - IBEX Data Release 18",
+    "official_landing_url": "https://ibex.princeton.edu/DataRelease18",
+    "product_selected": "14-year combined IBEX-Hi all-sky ENA flux + exposure-time maps (0.5-6 keV FWHM, ram+antiram combined, J2000 Solar Ecliptic coordinates; energy steps Hi-2 through Hi-6, primary ribbon band Hi-4 ~1.74 keV)",
+    "coordinate_frame": "J2000 Solar Ecliptic (6 deg x 6 deg pixels)",
+    "planned_retrieval_date_utc": "PENDING_DECLARATION_SEAL"
+  },
+  "compass_control_spec": {
+    "statistic": "orientation_tensor_T_girdle_tau3",
+    "girdle_signature": "tau3 -> 0 with tau1 ~ tau2 ~ 0.5",
+    "negative_fixture": "four_concentrations_vs_filled_ring (identical tensor negative test)",
+    "null_stack": [
+      "isotropic",
+      "rotation",
+      "pixel_scramble_with_exposure_map"
+    ],
+    "falsification_rule": "If Compass fails to recover the IBEX ribbon normal within pre-declared angular tolerance, directional engine is declared NOT-YET-TRUSTWORTHY and 24-cell lattice test remains parked."
+  }
+}
