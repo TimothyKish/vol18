@@ -1,0 +1,9 @@
+{
+  "lake": "C1_Cepheid_Leavitt_Control",
+  "sealed_utc": "2026-12-15T03:50:12.733690+00:00",
+  "root_digest": "55cb059ee6006d0468fc766f6a1272833084577e56d186cf9e2fc87bd653be37",
+  "files": [
+    "C1_cepheid_control_lake.csv",
+    "PROVENANCE.json"
+  ]
+}

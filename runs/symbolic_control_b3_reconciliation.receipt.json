@@ -1,0 +1,183 @@
+{
+  "executed_utc": "2026-12-17T00:27:29.019851+00:00",
+  "config_sha256": "bfee806155478a11a8b49152c78e6c4986b955e97ce74690848cc9a52a360813",
+  "L1_c4_noise_structure": {
+    "iid_per_row_confirmed": true,
+    "sigma_dex": 0.0457,
+    "within_galaxy_noise_component": false,
+    "lake_rebuild_required": false,
+    "c4_null_algorithm": "permute_rows_within_fit_only"
+  },
+  "L2_c3_fit_multiplicity_strata": {
+    "total_fit_hosts": 2808,
+    "total_fit_rows": 3810,
+    "movable_hosts": 2806,
+    "movable_rows": 3795,
+    "fixed_singleton_hosts": 2,
+    "fixed_singleton_rows": 15,
+    "log10_assignment_count_prod_nk_factorial": 7532.1713,
+    "strata": {
+      "1": {
+        "multiplicity_k": 1,
+        "n_hosts_n_k": 2159,
+        "n_rows": 2159,
+        "movable": true,
+        "log10_n_k_factorial": 6263.0759
+      },
+      "2": {
+        "multiplicity_k": 2,
+        "n_hosts_n_k": 426,
+        "n_rows": 852,
+        "movable": true,
+        "log10_n_k_factorial": 936.8329
+      },
+      "3": {
+        "multiplicity_k": 3,
+        "n_hosts_n_k": 135,
+        "n_rows": 405,
+        "movable": true,
+        "log10_n_k_factorial": 230.4298
+      },
+      "4": {
+        "multiplicity_k": 4,
+        "n_hosts_n_k": 59,
+        "n_rows": 236,
+        "movable": true,
+        "log10_n_k_factorial": 80.142
+      },
+      "5": {
+        "multiplicity_k": 5,
+        "n_hosts_n_k": 19,
+        "n_rows": 95,
+        "movable": true,
+        "log10_n_k_factorial": 17.0851
+      },
+      "6": {
+        "multiplicity_k": 6,
+        "n_hosts_n_k": 8,
+        "n_rows": 48,
+        "movable": true,
+        "log10_n_k_factorial": 4.6055
+      },
+      "7": {
+        "multiplicity_k": 7,
+        "n_hosts_n_k": 1,
+        "n_rows": 7,
+        "movable": false,
+        "log10_n_k_factorial": 0.0
+      },
+      "8": {
+        "multiplicity_k": 8,
+        "n_hosts_n_k": 1,
+        "n_rows": 8,
+        "movable": false,
+        "log10_n_k_factorial": 0.0
+      }
+    }
+  },
+  "L5_reconciliations": {
+    "c3_5509_to_5464": {
+      "matched_with_finite_positive_st_mass": 5509,
+      "scored_after_pl_controv_flag_eq_0": 5464,
+      "excluded_controversial_planets": 45,
+      "note": "Phase 1 TAP audit confirmed 5,509/5,509 matched planets had finite st_mass > 0; all 45 excluded rows were pl_controv_flag != 0."
+    },
+    "c2_55_29_to_61_23": {
+      "v0_4_salt": "AM_VLM_02_C2_SPLIT:<galaxy> -> 55 fit / 29 transfer",
+      "v0_5_salt": "SYMBOLIC_CTRL_C2_SPLIT:<galaxy> -> 61 fit / 23 transfer",
+      "reason_and_timing": "Occurred strictly pre-seal during the R3 nuisance-column rebuild when internal memo codes were removed from public scripts/salts. Both splits applied the same 70/30 SHA-256 rule strictly inside SPARC train-102 with zero live scoring ever executed."
+    },
+    "lf_40_vs_20_trials": {
+      "development_comparator_runs": "2 budgets (40x15 and 80x25) x 5 regimes x 4 paired seeds = 40 trials",
+      "final_frozen_budget_run": "1 frozen budget (80x25) x 5 regimes x 4 paired seeds = 20 trials (20/20 clean, 0/20 nuisance hallucinations)"
+    }
+  },
+  "L5_full_64hex_partition_manifest": {
+    "sparc_firewall": {
+      "source_lake": "lakes_vectorpull/P2_SPARC/lake/sealed/P2_SPARC_lake.csv",
+      "source_root_digest": "2528767e56f2a4c1da2591321eaa082347cd7464a7cf5c242f0f9055aa808ef0",
+      "source_csv_sha256": "866bac2c01cd6458679f448e792f9d6c00e6312908f926960ef39a67b42d3d55",
+      "sparc_quality_cut_lineage": "175 SPARC galaxies -> 149 after McGaugh+2016 quality cuts (26 rejected) -> 102 train / 47 held-out test",
+      "train_102_count": 102,
+      "train_102_ids_sha256": "dbdfc68fabee4bcd163c21452dda2427da4163e4696238978c9d5be2174be4ee",
+      "excluded_test_47_count": 47,
+      "excluded_test_47_ids_sha256": "b089d5a8c3eb6d92b784e34d5b5423f2dda95acd727dbb0a57a3b649086c9ada",
+      "disjointness_verified_normalized_ids": true
+    },
+    "controls": {
+      "C1": {
+        "lake": "C1_Cepheid_Leavitt_Control",
+        "csv_sha256": "36b7bb160d7c422888c8fa2008618788bd719143c480833bf433d95f415b770f",
+        "root_digest": "55cb059ee6006d0468fc766f6a1272833084577e56d186cf9e2fc87bd653be37",
+        "nuisance_seed": 10101,
+        "counts": {
+          "total": 577,
+          "fit": 412,
+          "transfer": 165
+        },
+        "partition_hashes": {
+          "fit_ids_sha256": "e39d6417a6cf4c49810332cc57b08c4a9dd548224b9ed3c06f58d40419a130fd",
+          "transfer_ids_sha256": "487efaf582a0c54babec534415cc2e603b1720d552bcbf9808265da1b1cc0119"
+        }
+      },
+      "C2": {
+        "lake": "C2_SPARC_BTFR_TrainOnly",
+        "csv_sha256": "f5d0db018af168589889004bf813fc91f806524065c5690ca591b721c439b4ca",
+        "root_digest": "1f0f2c5958e298884dddd4102e6fb8067abbe3f4b6c8bc6d3ad5002a7f6c795a",
+        "nuisance_seed": 20202,
+        "counts": {
+          "sparc_train_total": 102,
+          "excluded_train_no_vflat": 18,
+          "selected_total": 84,
+          "fit": 61,
+          "transfer": 23
+        },
+        "partition_hashes": {
+          "selected_84_ids_sha256": "314cb3fe71c579607486853875ea4d286f1e71e52cb47b58e0e33462271ce19d",
+          "excluded_train_18_ids_sha256": "47fc1bb3437aab782978aa1c736ac635064c8299c758246201b1eba2a9375458",
+          "excluded_test_47_ids_sha256": "b089d5a8c3eb6d92b784e34d5b5423f2dda95acd727dbb0a57a3b649086c9ada",
+          "fit_ids_sha256": "b2aa68d86be26ec172981fe3682cc5a805c427864279ed7739e025831a22969a",
+          "transfer_ids_sha256": "f3339591fb7f4e9baafade6a96edcd4b1764ec9bb419871e9df43e4545a26024"
+        }
+      },
+      "C3": {
+        "lake": "C3_Kepler_Exoplanets",
+        "csv_sha256": "e763bb2c08b5abd75954cb579b766710276fa076cdadace1eff7f03d4099119e",
+        "root_digest": "52c8dcadc0127d821dd6d27d87139f6067e9f538e26da45ccca41defb877752c",
+        "nuisance_seed": 30303,
+        "counts": {
+          "matched_before_controv_and_stmass_cut": 5509,
+          "n_planets": 5464,
+          "n_host_systems": 4045,
+          "fit_planets": 3810,
+          "transfer_planets": 1654,
+          "fit_systems": 2808,
+          "transfer_systems": 1237
+        },
+        "partition_hashes": {
+          "fit_hosts_sha256": "f91c43ce19b4313414854c5dc0c33846a28503d45ffe58af4e07b4dfdb9262ca",
+          "transfer_hosts_sha256": "eba4f2bf55b8e36b2f460af4c417aec7b8b17f2ee54e3515cd40b323d1982a08"
+        }
+      },
+      "C4": {
+        "lake": "C4_SPARC_Planted_Law",
+        "csv_sha256": "f2a78d854fab842f292034ba9fd8e150a1821731db944c1bb36bc3b5c90c626b",
+        "root_digest": "ef1e2f5c435529e368ca71e0139b63b27b81b23f951f8c20d7dbfd1d3e536adb",
+        "nuisance_seed": 40404,
+        "counts": {
+          "galaxies_total": 102,
+          "galaxies_fit": 55,
+          "galaxies_transfer": 47,
+          "rows_total": 1718,
+          "rows_fit": 749,
+          "rows_transfer": 969
+        },
+        "partition_hashes": {
+          "fit_55_galaxies_sha256": "75c2cdd03170e27e6b053b6fc5de536683383017bb80fd095de399670eba339a",
+          "transfer_47_galaxies_sha256": "33ed2501087c861bdca9996669da0b353457e762cc74d8b71cb4f88c390cb9e9",
+          "excluded_sparc_test_47_ids_sha256": "b089d5a8c3eb6d92b784e34d5b5423f2dda95acd727dbb0a57a3b649086c9ada"
+        }
+      }
+    }
+  }
+}

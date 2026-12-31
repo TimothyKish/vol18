@@ -1,0 +1,1959 @@
+{
+  "timestamp_utc": "2026-12-30T22:59:58.653136+00:00",
+  "source_export_path": "references\\claims_export.json",
+  "source_export_sha256": "54b059621a3998dcfdcb9cacc2427c5c111e1b211156f34e028fb4f62c544cce",
+  "claim_ledger_doi": "10.5281/zenodo.24655786",
+  "total_rows": 242,
+  "empty_statements": 0,
+  "duplicate_ids": 0,
+  "route_counts": {
+    "LEAN_4_PROVER": 94,
+    "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT": 113,
+    "FIREWALLED_NARRATIVE": 35
+  },
+  "tie_break_rule": "Ambiguous definition vs empirical/coincidence routes to NON_LEAN by default.",
+  "budget_per_row": {
+    "max_strategies": 3,
+    "max_attempts": 15,
+    "max_seconds": 600
+  },
+  "routing": [
+    {
+      "ledger_id": "V1.1",
+      "source_volume": "V1",
+      "claim_type": "definition",
+      "triage_bin": "lean_docket",
+      "backing_mode": "formal_contract",
+      "frozen_route": "LEAN_4_PROVER"
+    },
+    {
+      "ledger_id": "V1.2",
+      "source_volume": "V1",
+      "claim_type": "derivation",
+      "triage_bin": "lean_docket",
+      "backing_mode": "formal_contract",
+      "frozen_route": "LEAN_4_PROVER"
+    },
+    {
+      "ledger_id": "V1.3",
+      "source_volume": "V1",
+      "claim_type": "coincidence",
+      "triage_bin": "engine_or_algebra_audit",
+      "backing_mode": "non_lake_arithmetic",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "V1.4",
+      "source_volume": "V1",
+      "claim_type": "coincidence",
+      "triage_bin": "engine_or_algebra_audit",
+      "backing_mode": "non_lake_arithmetic",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "V1.5",
+      "source_volume": "V1",
+      "claim_type": "coincidence",
+      "triage_bin": "engine_or_algebra_audit",
+      "backing_mode": "lake_backed",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "V1.6",
+      "source_volume": "V1",
+      "claim_type": "derivation",
+      "triage_bin": "lean_docket",
+      "backing_mode": "formal_contract",
+      "frozen_route": "LEAN_4_PROVER"
+    },
+    {
+      "ledger_id": "V1.7",
+      "source_volume": "V1",
+      "claim_type": "coincidence",
+      "triage_bin": "engine_or_algebra_audit",
+      "backing_mode": "non_lake_arithmetic",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "V1.8",
+      "source_volume": "V1",
+      "claim_type": "analogy",
+      "triage_bin": "firewalled",
+      "backing_mode": "firewalled_narrative",
+      "frozen_route": "FIREWALLED_NARRATIVE"
+    },
+    {
+      "ledger_id": "V1.9",
+      "source_volume": "V1",
+      "claim_type": "analogy",
+      "triage_bin": "firewalled",
+      "backing_mode": "firewalled_narrative",
+      "frozen_route": "FIREWALLED_NARRATIVE"
+    },
+    {
+      "ledger_id": "V1.10",
+      "source_volume": "V1",
+      "claim_type": "derivation",
+      "triage_bin": "lean_docket",
+      "backing_mode": "formal_contract",
+      "frozen_route": "LEAN_4_PROVER"
+    },
+    {
+      "ledger_id": "V1.11",
+      "source_volume": "V1",
+      "claim_type": "analogy",
+      "triage_bin": "firewalled",
+      "backing_mode": "firewalled_narrative",
+      "frozen_route": "FIREWALLED_NARRATIVE"
+    },
+    {
+      "ledger_id": "V1.12",
+      "source_volume": "V1",
+      "claim_type": "coincidence",
+      "triage_bin": "engine_or_algebra_audit",
+      "backing_mode": "lake_backed",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "V1.13",
+      "source_volume": "V1",
+      "claim_type": "coincidence",
+      "triage_bin": "engine_or_algebra_audit",
+      "backing_mode": "non_lake_arithmetic",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "V1.14",
+      "source_volume": "V1",
+      "claim_type": "derivation",
+      "triage_bin": "lean_docket",
+      "backing_mode": "formal_contract",
+      "frozen_route": "LEAN_4_PROVER"
+    },
+    {
+      "ledger_id": "V2.1",
+      "source_volume": "V2",
+      "claim_type": "derivation",
+      "triage_bin": "lean_docket",
+      "backing_mode": "lake_backed",
+      "frozen_route": "LEAN_4_PROVER"
+    },
+    {
+      "ledger_id": "V2.2",
+      "source_volume": "V2",
+      "claim_type": "derivation",
+      "triage_bin": "lean_docket",
+      "backing_mode": "formal_contract",
+      "frozen_route": "LEAN_4_PROVER"
+    },
+    {
+      "ledger_id": "V2.3",
+      "source_volume": "V2",
+      "claim_type": "analogy",
+      "triage_bin": "firewalled",
+      "backing_mode": "firewalled_narrative",
+      "frozen_route": "FIREWALLED_NARRATIVE"
+    },
+    {
+      "ledger_id": "V2.4",
+      "source_volume": "V2",
+      "claim_type": "derivation",
+      "triage_bin": "lean_docket",
+      "backing_mode": "lake_backed",
+      "frozen_route": "LEAN_4_PROVER"
+    },
+    {
+      "ledger_id": "V2.5",
+      "source_volume": "V2",
+      "claim_type": "prediction",
+      "triage_bin": "engine_only",
+      "backing_mode": "lake_backed",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "V2.6",
+      "source_volume": "V2",
+      "claim_type": "analogy",
+      "triage_bin": "firewalled",
+      "backing_mode": "firewalled_narrative",
+      "frozen_route": "FIREWALLED_NARRATIVE"
+    },
+    {
+      "ledger_id": "V2.7",
+      "source_volume": "V2",
+      "claim_type": "empirical",
+      "triage_bin": "engine_only",
+      "backing_mode": "lake_backed",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "V2.8",
+      "source_volume": "V2",
+      "claim_type": "analogy",
+      "triage_bin": "firewalled",
+      "backing_mode": "firewalled_narrative",
+      "frozen_route": "FIREWALLED_NARRATIVE"
+    },
+    {
+      "ledger_id": "V2.9",
+      "source_volume": "V2",
+      "claim_type": "coincidence",
+      "triage_bin": "engine_or_algebra_audit",
+      "backing_mode": "lake_backed",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "V2.10",
+      "source_volume": "V2",
+      "claim_type": "coincidence",
+      "triage_bin": "engine_or_algebra_audit",
+      "backing_mode": "non_lake_arithmetic",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "V2.11",
+      "source_volume": "V2",
+      "claim_type": "narrative",
+      "triage_bin": "firewalled",
+      "backing_mode": "firewalled_narrative",
+      "frozen_route": "FIREWALLED_NARRATIVE"
+    },
+    {
+      "ledger_id": "V3.1",
+      "source_volume": "V3",
+      "claim_type": "method",
+      "triage_bin": "lean_docket",
+      "backing_mode": "lake_backed",
+      "frozen_route": "LEAN_4_PROVER"
+    },
+    {
+      "ledger_id": "V3.2",
+      "source_volume": "V3",
+      "claim_type": "empirical",
+      "triage_bin": "engine_only",
+      "backing_mode": "lake_backed",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "V3.3",
+      "source_volume": "V3",
+      "claim_type": "derivation",
+      "triage_bin": "lean_docket",
+      "backing_mode": "formal_contract",
+      "frozen_route": "LEAN_4_PROVER"
+    },
+    {
+      "ledger_id": "V3.4",
+      "source_volume": "V3",
+      "claim_type": "empirical",
+      "triage_bin": "engine_only",
+      "backing_mode": "lake_backed",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "V3.5",
+      "source_volume": "V3",
+      "claim_type": "analogy",
+      "triage_bin": "firewalled",
+      "backing_mode": "firewalled_narrative",
+      "frozen_route": "FIREWALLED_NARRATIVE"
+    },
+    {
+      "ledger_id": "V3.6",
+      "source_volume": "V3",
+      "claim_type": "analogy",
+      "triage_bin": "firewalled",
+      "backing_mode": "firewalled_narrative",
+      "frozen_route": "FIREWALLED_NARRATIVE"
+    },
+    {
+      "ledger_id": "V3.7",
+      "source_volume": "V3",
+      "claim_type": "coincidence",
+      "triage_bin": "engine_or_algebra_audit",
+      "backing_mode": "non_lake_arithmetic",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "V3.8",
+      "source_volume": "V3",
+      "claim_type": "speculative",
+      "triage_bin": "firewalled",
+      "backing_mode": "firewalled_narrative",
+      "frozen_route": "FIREWALLED_NARRATIVE"
+    },
+    {
+      "ledger_id": "V4.1",
+      "source_volume": "V4",
+      "claim_type": "narrative",
+      "triage_bin": "firewalled",
+      "backing_mode": "firewalled_narrative",
+      "frozen_route": "FIREWALLED_NARRATIVE"
+    },
+    {
+      "ledger_id": "V4.2",
+      "source_volume": "V4",
+      "claim_type": "coincidence",
+      "triage_bin": "engine_or_algebra_audit",
+      "backing_mode": "lake_backed",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "V4.3",
+      "source_volume": "V4",
+      "claim_type": "coincidence",
+      "triage_bin": "engine_or_algebra_audit",
+      "backing_mode": "non_lake_arithmetic",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "V4.4",
+      "source_volume": "V4",
+      "claim_type": "derivation",
+      "triage_bin": "lean_docket",
+      "backing_mode": "formal_contract",
+      "frozen_route": "LEAN_4_PROVER"
+    },
+    {
+      "ledger_id": "V4.5",
+      "source_volume": "V4",
+      "claim_type": "coincidence",
+      "triage_bin": "engine_or_algebra_audit",
+      "backing_mode": "non_lake_arithmetic",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "V4.6",
+      "source_volume": "V4",
+      "claim_type": "analogy",
+      "triage_bin": "firewalled",
+      "backing_mode": "firewalled_narrative",
+      "frozen_route": "FIREWALLED_NARRATIVE"
+    },
+    {
+      "ledger_id": "V4.7",
+      "source_volume": "V4",
+      "claim_type": "coincidence",
+      "triage_bin": "engine_or_algebra_audit",
+      "backing_mode": "non_lake_arithmetic",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "V4.8",
+      "source_volume": "V4",
+      "claim_type": "derivation",
+      "triage_bin": "lean_docket",
+      "backing_mode": "formal_contract",
+      "frozen_route": "LEAN_4_PROVER"
+    },
+    {
+      "ledger_id": "V4.9",
+      "source_volume": "V4",
+      "claim_type": "coincidence",
+      "triage_bin": "engine_or_algebra_audit",
+      "backing_mode": "non_lake_arithmetic",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "V4.10",
+      "source_volume": "V4",
+      "claim_type": "coincidence",
+      "triage_bin": "engine_or_algebra_audit",
+      "backing_mode": "non_lake_arithmetic",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "V4.11",
+      "source_volume": "V4",
+      "claim_type": "coincidence",
+      "triage_bin": "engine_or_algebra_audit",
+      "backing_mode": "non_lake_arithmetic",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "V4.12",
+      "source_volume": "V4",
+      "claim_type": "empirical",
+      "triage_bin": "engine_only",
+      "backing_mode": "lake_backed",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "V4.13",
+      "source_volume": "V4",
+      "claim_type": "empirical",
+      "triage_bin": "engine_only",
+      "backing_mode": "lake_backed",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "V4.14",
+      "source_volume": "V4",
+      "claim_type": "empirical",
+      "triage_bin": "engine_only",
+      "backing_mode": "lake_backed",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "V5.1",
+      "source_volume": "V5",
+      "claim_type": "method",
+      "triage_bin": "lean_docket",
+      "backing_mode": "formal_contract",
+      "frozen_route": "LEAN_4_PROVER"
+    },
+    {
+      "ledger_id": "V5.2",
+      "source_volume": "V5",
+      "claim_type": "empirical",
+      "triage_bin": "engine_only",
+      "backing_mode": "lake_backed",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "V5.3",
+      "source_volume": "V5",
+      "claim_type": "empirical",
+      "triage_bin": "engine_only",
+      "backing_mode": "lake_backed",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "V5.4",
+      "source_volume": "V5",
+      "claim_type": "empirical",
+      "triage_bin": "engine_only",
+      "backing_mode": "lake_backed",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "V5.5",
+      "source_volume": "V5",
+      "claim_type": "empirical",
+      "triage_bin": "engine_only",
+      "backing_mode": "lake_backed",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "V5.6",
+      "source_volume": "V5",
+      "claim_type": "empirical",
+      "triage_bin": "engine_only",
+      "backing_mode": "lake_backed",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "V5.7",
+      "source_volume": "V5",
+      "claim_type": "empirical",
+      "triage_bin": "engine_only",
+      "backing_mode": "lake_backed",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "V5.8",
+      "source_volume": "V5",
+      "claim_type": "empirical",
+      "triage_bin": "engine_only",
+      "backing_mode": "lake_backed",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "V5.9",
+      "source_volume": "V5",
+      "claim_type": "empirical",
+      "triage_bin": "engine_only",
+      "backing_mode": "lake_backed",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "V5.10",
+      "source_volume": "V5",
+      "claim_type": "method",
+      "triage_bin": "lean_docket",
+      "backing_mode": "formal_contract",
+      "frozen_route": "LEAN_4_PROVER"
+    },
+    {
+      "ledger_id": "V5.11",
+      "source_volume": "V5",
+      "claim_type": "coincidence",
+      "triage_bin": "engine_or_algebra_audit",
+      "backing_mode": "non_lake_arithmetic",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "V5.12",
+      "source_volume": "V5",
+      "claim_type": "derivation",
+      "triage_bin": "lean_docket",
+      "backing_mode": "formal_contract",
+      "frozen_route": "LEAN_4_PROVER"
+    },
+    {
+      "ledger_id": "V5.13",
+      "source_volume": "V5",
+      "claim_type": "method",
+      "triage_bin": "lean_docket",
+      "backing_mode": "formal_contract",
+      "frozen_route": "LEAN_4_PROVER"
+    },
+    {
+      "ledger_id": "V5.14",
+      "source_volume": "V5",
+      "claim_type": "narrative",
+      "triage_bin": "firewalled",
+      "backing_mode": "firewalled_narrative",
+      "frozen_route": "FIREWALLED_NARRATIVE"
+    },
+    {
+      "ledger_id": "V6.1",
+      "source_volume": "V6",
+      "claim_type": "method",
+      "triage_bin": "lean_docket",
+      "backing_mode": "formal_contract",
+      "frozen_route": "LEAN_4_PROVER"
+    },
+    {
+      "ledger_id": "V6.2",
+      "source_volume": "V6",
+      "claim_type": "method",
+      "triage_bin": "lean_docket",
+      "backing_mode": "formal_contract",
+      "frozen_route": "LEAN_4_PROVER"
+    },
+    {
+      "ledger_id": "V6.3",
+      "source_volume": "V6",
+      "claim_type": "empirical",
+      "triage_bin": "engine_only",
+      "backing_mode": "lake_backed",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "V6.4",
+      "source_volume": "V6",
+      "claim_type": "coincidence",
+      "triage_bin": "engine_or_algebra_audit",
+      "backing_mode": "lake_backed",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "V6.5",
+      "source_volume": "V6",
+      "claim_type": "coincidence",
+      "triage_bin": "engine_or_algebra_audit",
+      "backing_mode": "lake_backed",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "V6.6",
+      "source_volume": "V6",
+      "claim_type": "empirical",
+      "triage_bin": "engine_only",
+      "backing_mode": "lake_backed",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "V6.7",
+      "source_volume": "V6",
+      "claim_type": "empirical",
+      "triage_bin": "engine_only",
+      "backing_mode": "lake_backed",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "V6.8",
+      "source_volume": "V6",
+      "claim_type": "method",
+      "triage_bin": "lean_docket",
+      "backing_mode": "lake_backed",
+      "frozen_route": "LEAN_4_PROVER"
+    },
+    {
+      "ledger_id": "V6.9",
+      "source_volume": "V6",
+      "claim_type": "coincidence",
+      "triage_bin": "engine_or_algebra_audit",
+      "backing_mode": "lake_backed",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "V6.10",
+      "source_volume": "V6",
+      "claim_type": "derivation",
+      "triage_bin": "lean_docket",
+      "backing_mode": "formal_contract",
+      "frozen_route": "LEAN_4_PROVER"
+    },
+    {
+      "ledger_id": "V6.11",
+      "source_volume": "V6",
+      "claim_type": "empirical",
+      "triage_bin": "engine_only",
+      "backing_mode": "lake_backed",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "V6.12",
+      "source_volume": "V6",
+      "claim_type": "prediction",
+      "triage_bin": "engine_only",
+      "backing_mode": "lake_backed",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "V7.1",
+      "source_volume": "V7",
+      "claim_type": "method",
+      "triage_bin": "lean_docket",
+      "backing_mode": "formal_contract",
+      "frozen_route": "LEAN_4_PROVER"
+    },
+    {
+      "ledger_id": "V7.2",
+      "source_volume": "V7",
+      "claim_type": "method",
+      "triage_bin": "lean_docket",
+      "backing_mode": "lake_backed",
+      "frozen_route": "LEAN_4_PROVER"
+    },
+    {
+      "ledger_id": "V7.3",
+      "source_volume": "V7",
+      "claim_type": "method",
+      "triage_bin": "lean_docket",
+      "backing_mode": "lake_backed",
+      "frozen_route": "LEAN_4_PROVER"
+    },
+    {
+      "ledger_id": "V7.4",
+      "source_volume": "V7",
+      "claim_type": "coincidence",
+      "triage_bin": "engine_or_algebra_audit",
+      "backing_mode": "lake_backed",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "V7.5",
+      "source_volume": "V7",
+      "claim_type": "empirical",
+      "triage_bin": "engine_only",
+      "backing_mode": "lake_backed",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "V7.6",
+      "source_volume": "V7",
+      "claim_type": "empirical",
+      "triage_bin": "engine_only",
+      "backing_mode": "lake_backed",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "V7.7",
+      "source_volume": "V7",
+      "claim_type": "derivation",
+      "triage_bin": "lean_docket",
+      "backing_mode": "lake_backed",
+      "frozen_route": "LEAN_4_PROVER"
+    },
+    {
+      "ledger_id": "V7.8",
+      "source_volume": "V7",
+      "claim_type": "empirical",
+      "triage_bin": "engine_only",
+      "backing_mode": "lake_backed",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "V7.9",
+      "source_volume": "V7",
+      "claim_type": "empirical",
+      "triage_bin": "engine_only",
+      "backing_mode": "lake_backed",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "V7.10",
+      "source_volume": "V7",
+      "claim_type": "empirical",
+      "triage_bin": "engine_only",
+      "backing_mode": "lake_backed",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "V7.11",
+      "source_volume": "V7",
+      "claim_type": "method",
+      "triage_bin": "lean_docket",
+      "backing_mode": "formal_contract",
+      "frozen_route": "LEAN_4_PROVER"
+    },
+    {
+      "ledger_id": "V7.12",
+      "source_volume": "V7",
+      "claim_type": "empirical",
+      "triage_bin": "engine_only",
+      "backing_mode": "lake_backed",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "V8.1",
+      "source_volume": "V8",
+      "claim_type": "method",
+      "triage_bin": "lean_docket",
+      "backing_mode": "lake_backed",
+      "frozen_route": "LEAN_4_PROVER"
+    },
+    {
+      "ledger_id": "V8.2",
+      "source_volume": "V8",
+      "claim_type": "empirical",
+      "triage_bin": "engine_only",
+      "backing_mode": "lake_backed",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "V8.3",
+      "source_volume": "V8",
+      "claim_type": "derivation",
+      "triage_bin": "lean_docket",
+      "backing_mode": "lake_backed",
+      "frozen_route": "LEAN_4_PROVER"
+    },
+    {
+      "ledger_id": "V8.4",
+      "source_volume": "V8",
+      "claim_type": "empirical",
+      "triage_bin": "engine_only",
+      "backing_mode": "lake_backed",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "V8.5",
+      "source_volume": "V8",
+      "claim_type": "empirical",
+      "triage_bin": "engine_only",
+      "backing_mode": "lake_backed",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "V8.6",
+      "source_volume": "V8",
+      "claim_type": "empirical",
+      "triage_bin": "engine_only",
+      "backing_mode": "lake_backed",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "V8.7",
+      "source_volume": "V8",
+      "claim_type": "method",
+      "triage_bin": "lean_docket",
+      "backing_mode": "lake_backed",
+      "frozen_route": "LEAN_4_PROVER"
+    },
+    {
+      "ledger_id": "V8.8",
+      "source_volume": "V8",
+      "claim_type": "coincidence",
+      "triage_bin": "engine_or_algebra_audit",
+      "backing_mode": "lake_backed",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "V8.9",
+      "source_volume": "V8",
+      "claim_type": "narrative",
+      "triage_bin": "firewalled",
+      "backing_mode": "firewalled_narrative",
+      "frozen_route": "FIREWALLED_NARRATIVE"
+    },
+    {
+      "ledger_id": "V9.1",
+      "source_volume": "V9",
+      "claim_type": "method",
+      "triage_bin": "lean_docket",
+      "backing_mode": "formal_contract",
+      "frozen_route": "LEAN_4_PROVER"
+    },
+    {
+      "ledger_id": "V9.2",
+      "source_volume": "V9",
+      "claim_type": "method",
+      "triage_bin": "lean_docket",
+      "backing_mode": "lake_backed",
+      "frozen_route": "LEAN_4_PROVER"
+    },
+    {
+      "ledger_id": "V9.3",
+      "source_volume": "V9",
+      "claim_type": "definition",
+      "triage_bin": "lean_docket",
+      "backing_mode": "formal_contract",
+      "frozen_route": "LEAN_4_PROVER"
+    },
+    {
+      "ledger_id": "V9.4",
+      "source_volume": "V9",
+      "claim_type": "coincidence",
+      "triage_bin": "engine_or_algebra_audit",
+      "backing_mode": "lake_backed",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "V9.5",
+      "source_volume": "V9",
+      "claim_type": "empirical",
+      "triage_bin": "engine_only",
+      "backing_mode": "lake_backed",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "V9.6",
+      "source_volume": "V9",
+      "claim_type": "empirical",
+      "triage_bin": "engine_only",
+      "backing_mode": "lake_backed",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "V9.7",
+      "source_volume": "V9",
+      "claim_type": "coincidence",
+      "triage_bin": "engine_or_algebra_audit",
+      "backing_mode": "lake_backed",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "V9.8",
+      "source_volume": "V9",
+      "claim_type": "empirical",
+      "triage_bin": "engine_only",
+      "backing_mode": "lake_backed",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "V9.9",
+      "source_volume": "V9",
+      "claim_type": "speculative",
+      "triage_bin": "firewalled",
+      "backing_mode": "firewalled_narrative",
+      "frozen_route": "FIREWALLED_NARRATIVE"
+    },
+    {
+      "ledger_id": "V9.10",
+      "source_volume": "V9",
+      "claim_type": "method",
+      "triage_bin": "lean_docket",
+      "backing_mode": "formal_contract",
+      "frozen_route": "LEAN_4_PROVER"
+    },
+    {
+      "ledger_id": "V9.11",
+      "source_volume": "V9",
+      "claim_type": "empirical",
+      "triage_bin": "engine_only",
+      "backing_mode": "lake_backed",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "V10.1",
+      "source_volume": "V10",
+      "claim_type": "method",
+      "triage_bin": "lean_docket",
+      "backing_mode": "lake_backed",
+      "frozen_route": "LEAN_4_PROVER"
+    },
+    {
+      "ledger_id": "V10.2",
+      "source_volume": "V10",
+      "claim_type": "method",
+      "triage_bin": "lean_docket",
+      "backing_mode": "formal_contract",
+      "frozen_route": "LEAN_4_PROVER"
+    },
+    {
+      "ledger_id": "V10.3",
+      "source_volume": "V10",
+      "claim_type": "derivation",
+      "triage_bin": "lean_docket",
+      "backing_mode": "lake_backed",
+      "frozen_route": "LEAN_4_PROVER"
+    },
+    {
+      "ledger_id": "V10.4",
+      "source_volume": "V10",
+      "claim_type": "coincidence",
+      "triage_bin": "engine_or_algebra_audit",
+      "backing_mode": "lake_backed",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "V10.5",
+      "source_volume": "V10",
+      "claim_type": "empirical",
+      "triage_bin": "engine_only",
+      "backing_mode": "lake_backed",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "V10.6",
+      "source_volume": "V10",
+      "claim_type": "method",
+      "triage_bin": "lean_docket",
+      "backing_mode": "lake_backed",
+      "frozen_route": "LEAN_4_PROVER"
+    },
+    {
+      "ledger_id": "V10.7",
+      "source_volume": "V10",
+      "claim_type": "method",
+      "triage_bin": "lean_docket",
+      "backing_mode": "lake_backed",
+      "frozen_route": "LEAN_4_PROVER"
+    },
+    {
+      "ledger_id": "V10.8",
+      "source_volume": "V10",
+      "claim_type": "speculative",
+      "triage_bin": "firewalled",
+      "backing_mode": "firewalled_narrative",
+      "frozen_route": "FIREWALLED_NARRATIVE"
+    },
+    {
+      "ledger_id": "V10.9",
+      "source_volume": "V10",
+      "claim_type": "method",
+      "triage_bin": "lean_docket",
+      "backing_mode": "formal_contract",
+      "frozen_route": "LEAN_4_PROVER"
+    },
+    {
+      "ledger_id": "V10.10",
+      "source_volume": "V10",
+      "claim_type": "method",
+      "triage_bin": "lean_docket",
+      "backing_mode": "formal_contract",
+      "frozen_route": "LEAN_4_PROVER"
+    },
+    {
+      "ledger_id": "V11.1",
+      "source_volume": "V11",
+      "claim_type": "method",
+      "triage_bin": "lean_docket",
+      "backing_mode": "formal_contract",
+      "frozen_route": "LEAN_4_PROVER"
+    },
+    {
+      "ledger_id": "V11.2",
+      "source_volume": "V11",
+      "claim_type": "method",
+      "triage_bin": "lean_docket",
+      "backing_mode": "formal_contract",
+      "frozen_route": "LEAN_4_PROVER"
+    },
+    {
+      "ledger_id": "V11.3",
+      "source_volume": "V11",
+      "claim_type": "method",
+      "triage_bin": "lean_docket",
+      "backing_mode": "lake_backed",
+      "frozen_route": "LEAN_4_PROVER"
+    },
+    {
+      "ledger_id": "V11.4",
+      "source_volume": "V11",
+      "claim_type": "method",
+      "triage_bin": "lean_docket",
+      "backing_mode": "formal_contract",
+      "frozen_route": "LEAN_4_PROVER"
+    },
+    {
+      "ledger_id": "V11.5",
+      "source_volume": "V11",
+      "claim_type": "empirical",
+      "triage_bin": "engine_only",
+      "backing_mode": "lake_backed",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "V11.6",
+      "source_volume": "V11",
+      "claim_type": "method",
+      "triage_bin": "lean_docket",
+      "backing_mode": "formal_contract",
+      "frozen_route": "LEAN_4_PROVER"
+    },
+    {
+      "ledger_id": "V11.7",
+      "source_volume": "V11",
+      "claim_type": "empirical",
+      "triage_bin": "engine_only",
+      "backing_mode": "lake_backed",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "V11.8",
+      "source_volume": "V11",
+      "claim_type": "empirical",
+      "triage_bin": "engine_only",
+      "backing_mode": "lake_backed",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "V11.9",
+      "source_volume": "V11",
+      "claim_type": "method",
+      "triage_bin": "lean_docket",
+      "backing_mode": "lake_backed",
+      "frozen_route": "LEAN_4_PROVER"
+    },
+    {
+      "ledger_id": "V12.1",
+      "source_volume": "V12",
+      "claim_type": "method",
+      "triage_bin": "lean_docket",
+      "backing_mode": "lake_backed",
+      "frozen_route": "LEAN_4_PROVER"
+    },
+    {
+      "ledger_id": "V12.2",
+      "source_volume": "V12",
+      "claim_type": "method",
+      "triage_bin": "lean_docket",
+      "backing_mode": "formal_contract",
+      "frozen_route": "LEAN_4_PROVER"
+    },
+    {
+      "ledger_id": "V12.3",
+      "source_volume": "V12",
+      "claim_type": "method",
+      "triage_bin": "lean_docket",
+      "backing_mode": "lake_backed",
+      "frozen_route": "LEAN_4_PROVER"
+    },
+    {
+      "ledger_id": "V12.4",
+      "source_volume": "V12",
+      "claim_type": "method",
+      "triage_bin": "lean_docket",
+      "backing_mode": "formal_contract",
+      "frozen_route": "LEAN_4_PROVER"
+    },
+    {
+      "ledger_id": "V12.5",
+      "source_volume": "V12",
+      "claim_type": "method",
+      "triage_bin": "lean_docket",
+      "backing_mode": "formal_contract",
+      "frozen_route": "LEAN_4_PROVER"
+    },
+    {
+      "ledger_id": "V12.6",
+      "source_volume": "V12",
+      "claim_type": "empirical",
+      "triage_bin": "engine_only",
+      "backing_mode": "lake_backed",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "V12.7",
+      "source_volume": "V12",
+      "claim_type": "method",
+      "triage_bin": "lean_docket",
+      "backing_mode": "formal_contract",
+      "frozen_route": "LEAN_4_PROVER"
+    },
+    {
+      "ledger_id": "V12.8",
+      "source_volume": "V12",
+      "claim_type": "structural_limit",
+      "triage_bin": "lean_docket",
+      "backing_mode": "formal_contract",
+      "frozen_route": "LEAN_4_PROVER"
+    },
+    {
+      "ledger_id": "V12.9",
+      "source_volume": "V12",
+      "claim_type": "empirical",
+      "triage_bin": "engine_only",
+      "backing_mode": "lake_backed",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "V12.10",
+      "source_volume": "V12",
+      "claim_type": "method",
+      "triage_bin": "lean_docket",
+      "backing_mode": "formal_contract",
+      "frozen_route": "LEAN_4_PROVER"
+    },
+    {
+      "ledger_id": "V12.11",
+      "source_volume": "V12",
+      "claim_type": "empirical",
+      "triage_bin": "engine_only",
+      "backing_mode": "lake_backed",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "V12.12",
+      "source_volume": "V12",
+      "claim_type": "method",
+      "triage_bin": "lean_docket",
+      "backing_mode": "formal_contract",
+      "frozen_route": "LEAN_4_PROVER"
+    },
+    {
+      "ledger_id": "V12.13",
+      "source_volume": "V12",
+      "claim_type": "method",
+      "triage_bin": "lean_docket",
+      "backing_mode": "formal_contract",
+      "frozen_route": "LEAN_4_PROVER"
+    },
+    {
+      "ledger_id": "V13.1",
+      "source_volume": "V13",
+      "claim_type": "empirical",
+      "triage_bin": "engine_only",
+      "backing_mode": "lake_backed",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "V13.2",
+      "source_volume": "V13",
+      "claim_type": "method",
+      "triage_bin": "lean_docket",
+      "backing_mode": "lake_backed",
+      "frozen_route": "LEAN_4_PROVER"
+    },
+    {
+      "ledger_id": "V13.3",
+      "source_volume": "V13",
+      "claim_type": "method",
+      "triage_bin": "lean_docket",
+      "backing_mode": "formal_contract",
+      "frozen_route": "LEAN_4_PROVER"
+    },
+    {
+      "ledger_id": "V13.4",
+      "source_volume": "V13",
+      "claim_type": "method",
+      "triage_bin": "lean_docket",
+      "backing_mode": "formal_contract",
+      "frozen_route": "LEAN_4_PROVER"
+    },
+    {
+      "ledger_id": "V13.5",
+      "source_volume": "V13",
+      "claim_type": "empirical",
+      "triage_bin": "engine_only",
+      "backing_mode": "lake_backed",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "V13.6",
+      "source_volume": "V13",
+      "claim_type": "empirical",
+      "triage_bin": "engine_only",
+      "backing_mode": "lake_backed",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "V13.7",
+      "source_volume": "V13",
+      "claim_type": "coincidence",
+      "triage_bin": "engine_or_algebra_audit",
+      "backing_mode": "non_lake_arithmetic",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "V13.8",
+      "source_volume": "V13",
+      "claim_type": "method",
+      "triage_bin": "lean_docket",
+      "backing_mode": "formal_contract",
+      "frozen_route": "LEAN_4_PROVER"
+    },
+    {
+      "ledger_id": "V13.9",
+      "source_volume": "V13",
+      "claim_type": "coincidence",
+      "triage_bin": "engine_or_algebra_audit",
+      "backing_mode": "non_lake_arithmetic",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "V13.10",
+      "source_volume": "V13",
+      "claim_type": "method",
+      "triage_bin": "lean_docket",
+      "backing_mode": "formal_contract",
+      "frozen_route": "LEAN_4_PROVER"
+    },
+    {
+      "ledger_id": "V13.11",
+      "source_volume": "V13",
+      "claim_type": "method",
+      "triage_bin": "lean_docket",
+      "backing_mode": "lake_backed",
+      "frozen_route": "LEAN_4_PROVER"
+    },
+    {
+      "ledger_id": "V13.12",
+      "source_volume": "V13",
+      "claim_type": "method",
+      "triage_bin": "lean_docket",
+      "backing_mode": "formal_contract",
+      "frozen_route": "LEAN_4_PROVER"
+    },
+    {
+      "ledger_id": "V14.1",
+      "source_volume": "V14",
+      "claim_type": "empirical",
+      "triage_bin": "engine_only",
+      "backing_mode": "lake_backed",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "V14.2",
+      "source_volume": "V14",
+      "claim_type": "empirical",
+      "triage_bin": "engine_only",
+      "backing_mode": "lake_backed",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "V14.3",
+      "source_volume": "V14",
+      "claim_type": "method",
+      "triage_bin": "lean_docket",
+      "backing_mode": "formal_contract",
+      "frozen_route": "LEAN_4_PROVER"
+    },
+    {
+      "ledger_id": "V14.4",
+      "source_volume": "V14",
+      "claim_type": "coincidence",
+      "triage_bin": "engine_or_algebra_audit",
+      "backing_mode": "non_lake_arithmetic",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "V14.5",
+      "source_volume": "V14",
+      "claim_type": "empirical",
+      "triage_bin": "engine_only",
+      "backing_mode": "lake_backed",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "V14.6",
+      "source_volume": "V14",
+      "claim_type": "method",
+      "triage_bin": "lean_docket",
+      "backing_mode": "formal_contract",
+      "frozen_route": "LEAN_4_PROVER"
+    },
+    {
+      "ledger_id": "V14.7",
+      "source_volume": "V14",
+      "claim_type": "coincidence",
+      "triage_bin": "engine_or_algebra_audit",
+      "backing_mode": "lake_backed",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "V14.8",
+      "source_volume": "V14",
+      "claim_type": "coincidence",
+      "triage_bin": "engine_or_algebra_audit",
+      "backing_mode": "lake_backed",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "V14.9",
+      "source_volume": "V14",
+      "claim_type": "coincidence",
+      "triage_bin": "engine_or_algebra_audit",
+      "backing_mode": "lake_backed",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "V14.10",
+      "source_volume": "V14",
+      "claim_type": "method",
+      "triage_bin": "lean_docket",
+      "backing_mode": "formal_contract",
+      "frozen_route": "LEAN_4_PROVER"
+    },
+    {
+      "ledger_id": "V14.11",
+      "source_volume": "V14",
+      "claim_type": "method",
+      "triage_bin": "lean_docket",
+      "backing_mode": "formal_contract",
+      "frozen_route": "LEAN_4_PROVER"
+    },
+    {
+      "ledger_id": "V14.12",
+      "source_volume": "V14",
+      "claim_type": "method",
+      "triage_bin": "lean_docket",
+      "backing_mode": "formal_contract",
+      "frozen_route": "LEAN_4_PROVER"
+    },
+    {
+      "ledger_id": "V14.13",
+      "source_volume": "V14",
+      "claim_type": "narrative",
+      "triage_bin": "firewalled",
+      "backing_mode": "firewalled_narrative",
+      "frozen_route": "FIREWALLED_NARRATIVE"
+    },
+    {
+      "ledger_id": "V14.14",
+      "source_volume": "V14",
+      "claim_type": "coincidence",
+      "triage_bin": "engine_or_algebra_audit",
+      "backing_mode": "lake_backed",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "NDNL.1",
+      "source_volume": "NDNL",
+      "claim_type": "coincidence",
+      "triage_bin": "engine_or_algebra_audit",
+      "backing_mode": "non_lake_arithmetic",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "NDNL.2",
+      "source_volume": "NDNL",
+      "claim_type": "method",
+      "triage_bin": "lean_docket",
+      "backing_mode": "formal_contract",
+      "frozen_route": "LEAN_4_PROVER"
+    },
+    {
+      "ledger_id": "NDNL.3",
+      "source_volume": "NDNL",
+      "claim_type": "method",
+      "triage_bin": "lean_docket",
+      "backing_mode": "formal_contract",
+      "frozen_route": "LEAN_4_PROVER"
+    },
+    {
+      "ledger_id": "NDNL.4",
+      "source_volume": "NDNL",
+      "claim_type": "method",
+      "triage_bin": "lean_docket",
+      "backing_mode": "formal_contract",
+      "frozen_route": "LEAN_4_PROVER"
+    },
+    {
+      "ledger_id": "NDNL.5",
+      "source_volume": "NDNL",
+      "claim_type": "empirical",
+      "triage_bin": "engine_only",
+      "backing_mode": "lake_backed",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "NDNL.6",
+      "source_volume": "NDNL",
+      "claim_type": "empirical",
+      "triage_bin": "engine_only",
+      "backing_mode": "lake_backed",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "NDNL.7",
+      "source_volume": "NDNL",
+      "claim_type": "empirical",
+      "triage_bin": "engine_only",
+      "backing_mode": "lake_backed",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "NDNL.8",
+      "source_volume": "NDNL",
+      "claim_type": "empirical",
+      "triage_bin": "engine_only",
+      "backing_mode": "lake_backed",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "NDNL.9",
+      "source_volume": "NDNL",
+      "claim_type": "coincidence",
+      "triage_bin": "engine_or_algebra_audit",
+      "backing_mode": "lake_backed",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "NDNL.10",
+      "source_volume": "NDNL",
+      "claim_type": "empirical",
+      "triage_bin": "engine_only",
+      "backing_mode": "lake_backed",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "NDNL.11",
+      "source_volume": "NDNL",
+      "claim_type": "coincidence",
+      "triage_bin": "engine_or_algebra_audit",
+      "backing_mode": "lake_backed",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "NDNL.12",
+      "source_volume": "NDNL",
+      "claim_type": "derivation",
+      "triage_bin": "lean_docket",
+      "backing_mode": "lake_backed",
+      "frozen_route": "LEAN_4_PROVER"
+    },
+    {
+      "ledger_id": "NDNL.13",
+      "source_volume": "NDNL",
+      "claim_type": "method",
+      "triage_bin": "lean_docket",
+      "backing_mode": "formal_contract",
+      "frozen_route": "LEAN_4_PROVER"
+    },
+    {
+      "ledger_id": "ROSETTA.1",
+      "source_volume": "ROSETTA",
+      "claim_type": "derivation",
+      "triage_bin": "lean_docket",
+      "backing_mode": "formal_contract",
+      "frozen_route": "LEAN_4_PROVER"
+    },
+    {
+      "ledger_id": "ROSETTA.2",
+      "source_volume": "ROSETTA",
+      "claim_type": "coincidence",
+      "triage_bin": "engine_or_algebra_audit",
+      "backing_mode": "non_lake_arithmetic",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "ROSETTA.3",
+      "source_volume": "ROSETTA",
+      "claim_type": "method",
+      "triage_bin": "lean_docket",
+      "backing_mode": "formal_contract",
+      "frozen_route": "LEAN_4_PROVER"
+    },
+    {
+      "ledger_id": "ROSETTA.4",
+      "source_volume": "ROSETTA",
+      "claim_type": "coincidence",
+      "triage_bin": "engine_or_algebra_audit",
+      "backing_mode": "non_lake_arithmetic",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "ROSETTA.5",
+      "source_volume": "ROSETTA",
+      "claim_type": "method",
+      "triage_bin": "lean_docket",
+      "backing_mode": "formal_contract",
+      "frozen_route": "LEAN_4_PROVER"
+    },
+    {
+      "ledger_id": "ROSETTA.6",
+      "source_volume": "ROSETTA",
+      "claim_type": "coincidence",
+      "triage_bin": "engine_or_algebra_audit",
+      "backing_mode": "non_lake_arithmetic",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "ROSETTA.7",
+      "source_volume": "ROSETTA",
+      "claim_type": "narrative",
+      "triage_bin": "firewalled",
+      "backing_mode": "firewalled_narrative",
+      "frozen_route": "FIREWALLED_NARRATIVE"
+    },
+    {
+      "ledger_id": "ROSETTA.8",
+      "source_volume": "ROSETTA",
+      "claim_type": "coincidence",
+      "triage_bin": "engine_or_algebra_audit",
+      "backing_mode": "non_lake_arithmetic",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "ROSETTA.9",
+      "source_volume": "ROSETTA",
+      "claim_type": "analogy",
+      "triage_bin": "firewalled",
+      "backing_mode": "firewalled_narrative",
+      "frozen_route": "FIREWALLED_NARRATIVE"
+    },
+    {
+      "ledger_id": "ROSETTA.10",
+      "source_volume": "ROSETTA",
+      "claim_type": "coincidence",
+      "triage_bin": "engine_or_algebra_audit",
+      "backing_mode": "non_lake_arithmetic",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "ROSETTA.11",
+      "source_volume": "ROSETTA",
+      "claim_type": "analogy",
+      "triage_bin": "firewalled",
+      "backing_mode": "firewalled_narrative",
+      "frozen_route": "FIREWALLED_NARRATIVE"
+    },
+    {
+      "ledger_id": "ROSETTA.12",
+      "source_volume": "ROSETTA",
+      "claim_type": "coincidence",
+      "triage_bin": "engine_or_algebra_audit",
+      "backing_mode": "non_lake_arithmetic",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "ROSETTA.13",
+      "source_volume": "ROSETTA",
+      "claim_type": "method",
+      "triage_bin": "lean_docket",
+      "backing_mode": "formal_contract",
+      "frozen_route": "LEAN_4_PROVER"
+    },
+    {
+      "ledger_id": "STAR.1",
+      "source_volume": "STAR",
+      "claim_type": "empirical",
+      "triage_bin": "engine_only",
+      "backing_mode": "lake_backed",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "STAR.2",
+      "source_volume": "STAR",
+      "claim_type": "method",
+      "triage_bin": "lean_docket",
+      "backing_mode": "formal_contract",
+      "frozen_route": "LEAN_4_PROVER"
+    },
+    {
+      "ledger_id": "STAR.3",
+      "source_volume": "STAR",
+      "claim_type": "method",
+      "triage_bin": "lean_docket",
+      "backing_mode": "formal_contract",
+      "frozen_route": "LEAN_4_PROVER"
+    },
+    {
+      "ledger_id": "STAR.4",
+      "source_volume": "STAR",
+      "claim_type": "coincidence",
+      "triage_bin": "engine_or_algebra_audit",
+      "backing_mode": "non_lake_arithmetic",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "STAR.5",
+      "source_volume": "STAR",
+      "claim_type": "coincidence",
+      "triage_bin": "engine_or_algebra_audit",
+      "backing_mode": "lake_backed",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "STAR.6",
+      "source_volume": "STAR",
+      "claim_type": "coincidence",
+      "triage_bin": "engine_or_algebra_audit",
+      "backing_mode": "lake_backed",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "STAR.7",
+      "source_volume": "STAR",
+      "claim_type": "empirical",
+      "triage_bin": "engine_only",
+      "backing_mode": "lake_backed",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "STAR.8",
+      "source_volume": "STAR",
+      "claim_type": "method",
+      "triage_bin": "lean_docket",
+      "backing_mode": "formal_contract",
+      "frozen_route": "LEAN_4_PROVER"
+    },
+    {
+      "ledger_id": "STAR.9",
+      "source_volume": "STAR",
+      "claim_type": "method",
+      "triage_bin": "lean_docket",
+      "backing_mode": "formal_contract",
+      "frozen_route": "LEAN_4_PROVER"
+    },
+    {
+      "ledger_id": "STAR.10",
+      "source_volume": "STAR",
+      "claim_type": "coincidence",
+      "triage_bin": "engine_or_algebra_audit",
+      "backing_mode": "non_lake_arithmetic",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "STAR.11",
+      "source_volume": "STAR",
+      "claim_type": "narrative",
+      "triage_bin": "firewalled",
+      "backing_mode": "firewalled_narrative",
+      "frozen_route": "FIREWALLED_NARRATIVE"
+    },
+    {
+      "ledger_id": "STAR.12",
+      "source_volume": "STAR",
+      "claim_type": "method",
+      "triage_bin": "lean_docket",
+      "backing_mode": "formal_contract",
+      "frozen_route": "LEAN_4_PROVER"
+    },
+    {
+      "ledger_id": "SEIS.1",
+      "source_volume": "SEIS",
+      "claim_type": "coincidence",
+      "triage_bin": "engine_or_algebra_audit",
+      "backing_mode": "non_lake_arithmetic",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "SEIS.2",
+      "source_volume": "SEIS",
+      "claim_type": "method",
+      "triage_bin": "lean_docket",
+      "backing_mode": "formal_contract",
+      "frozen_route": "LEAN_4_PROVER"
+    },
+    {
+      "ledger_id": "SEIS.3",
+      "source_volume": "SEIS",
+      "claim_type": "analogy",
+      "triage_bin": "firewalled",
+      "backing_mode": "firewalled_narrative",
+      "frozen_route": "FIREWALLED_NARRATIVE"
+    },
+    {
+      "ledger_id": "SEIS.4",
+      "source_volume": "SEIS",
+      "claim_type": "method",
+      "triage_bin": "lean_docket",
+      "backing_mode": "formal_contract",
+      "frozen_route": "LEAN_4_PROVER"
+    },
+    {
+      "ledger_id": "SEIS.5",
+      "source_volume": "SEIS",
+      "claim_type": "method",
+      "triage_bin": "lean_docket",
+      "backing_mode": "formal_contract",
+      "frozen_route": "LEAN_4_PROVER"
+    },
+    {
+      "ledger_id": "BREATH.1",
+      "source_volume": "BREATH",
+      "claim_type": "empirical",
+      "triage_bin": "engine_only",
+      "backing_mode": "lake_backed",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "BREATH.2",
+      "source_volume": "BREATH",
+      "claim_type": "empirical",
+      "triage_bin": "engine_only",
+      "backing_mode": "lake_backed",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "BREATH.3",
+      "source_volume": "BREATH",
+      "claim_type": "derivation",
+      "triage_bin": "lean_docket",
+      "backing_mode": "formal_contract",
+      "frozen_route": "LEAN_4_PROVER"
+    },
+    {
+      "ledger_id": "BREATH.4",
+      "source_volume": "BREATH",
+      "claim_type": "coincidence",
+      "triage_bin": "engine_or_algebra_audit",
+      "backing_mode": "non_lake_arithmetic",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "BREATH.5",
+      "source_volume": "BREATH",
+      "claim_type": "derivation",
+      "triage_bin": "lean_docket",
+      "backing_mode": "formal_contract",
+      "frozen_route": "LEAN_4_PROVER"
+    },
+    {
+      "ledger_id": "BREATH.6",
+      "source_volume": "BREATH",
+      "claim_type": "empirical",
+      "triage_bin": "engine_only",
+      "backing_mode": "lake_backed",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "BREATH.7",
+      "source_volume": "BREATH",
+      "claim_type": "narrative",
+      "triage_bin": "firewalled",
+      "backing_mode": "firewalled_narrative",
+      "frozen_route": "FIREWALLED_NARRATIVE"
+    },
+    {
+      "ledger_id": "VISC.1",
+      "source_volume": "VISC",
+      "claim_type": "coincidence",
+      "triage_bin": "engine_or_algebra_audit",
+      "backing_mode": "non_lake_arithmetic",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "VISC.2",
+      "source_volume": "VISC",
+      "claim_type": "coincidence",
+      "triage_bin": "engine_or_algebra_audit",
+      "backing_mode": "non_lake_arithmetic",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "VISC.3",
+      "source_volume": "VISC",
+      "claim_type": "method",
+      "triage_bin": "lean_docket",
+      "backing_mode": "formal_contract",
+      "frozen_route": "LEAN_4_PROVER"
+    },
+    {
+      "ledger_id": "VISC.4",
+      "source_volume": "VISC",
+      "claim_type": "method",
+      "triage_bin": "lean_docket",
+      "backing_mode": "formal_contract",
+      "frozen_route": "LEAN_4_PROVER"
+    },
+    {
+      "ledger_id": "VISC.5",
+      "source_volume": "VISC",
+      "claim_type": "empirical",
+      "triage_bin": "engine_only",
+      "backing_mode": "lake_backed",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "PMUON.1",
+      "source_volume": "PMUON",
+      "claim_type": "analogy",
+      "triage_bin": "firewalled",
+      "backing_mode": "firewalled_narrative",
+      "frozen_route": "FIREWALLED_NARRATIVE"
+    },
+    {
+      "ledger_id": "PMUON.2",
+      "source_volume": "PMUON",
+      "claim_type": "coincidence",
+      "triage_bin": "engine_or_algebra_audit",
+      "backing_mode": "non_lake_arithmetic",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "PMUON.3",
+      "source_volume": "PMUON",
+      "claim_type": "narrative",
+      "triage_bin": "firewalled",
+      "backing_mode": "firewalled_narrative",
+      "frozen_route": "FIREWALLED_NARRATIVE"
+    },
+    {
+      "ledger_id": "PMUON.4",
+      "source_volume": "PMUON",
+      "claim_type": "analogy",
+      "triage_bin": "firewalled",
+      "backing_mode": "firewalled_narrative",
+      "frozen_route": "FIREWALLED_NARRATIVE"
+    },
+    {
+      "ledger_id": "PMUON.5",
+      "source_volume": "PMUON",
+      "claim_type": "narrative",
+      "triage_bin": "firewalled",
+      "backing_mode": "firewalled_narrative",
+      "frozen_route": "FIREWALLED_NARRATIVE"
+    },
+    {
+      "ledger_id": "MATTER.1",
+      "source_volume": "MATTER",
+      "claim_type": "empirical",
+      "triage_bin": "engine_only",
+      "backing_mode": "lake_backed",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "MATTER.2",
+      "source_volume": "MATTER",
+      "claim_type": "empirical",
+      "triage_bin": "engine_only",
+      "backing_mode": "lake_backed",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "MATTER.3",
+      "source_volume": "MATTER",
+      "claim_type": "analogy",
+      "triage_bin": "firewalled",
+      "backing_mode": "firewalled_narrative",
+      "frozen_route": "FIREWALLED_NARRATIVE"
+    },
+    {
+      "ledger_id": "MATTER.4",
+      "source_volume": "MATTER",
+      "claim_type": "analogy",
+      "triage_bin": "firewalled",
+      "backing_mode": "firewalled_narrative",
+      "frozen_route": "FIREWALLED_NARRATIVE"
+    },
+    {
+      "ledger_id": "MATTER.5",
+      "source_volume": "MATTER",
+      "claim_type": "coincidence",
+      "triage_bin": "engine_or_algebra_audit",
+      "backing_mode": "lake_backed",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "MATTER.6",
+      "source_volume": "MATTER",
+      "claim_type": "coincidence",
+      "triage_bin": "engine_or_algebra_audit",
+      "backing_mode": "non_lake_arithmetic",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "MATTER.7",
+      "source_volume": "MATTER",
+      "claim_type": "coincidence",
+      "triage_bin": "engine_or_algebra_audit",
+      "backing_mode": "non_lake_arithmetic",
+      "frozen_route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT"
+    },
+    {
+      "ledger_id": "MATTER.8",
+      "source_volume": "MATTER",
+      "claim_type": "analogy",
+      "triage_bin": "firewalled",
+      "backing_mode": "firewalled_narrative",
+      "frozen_route": "FIREWALLED_NARRATIVE"
+    },
+    {
+      "ledger_id": "MATTER.9",
+      "source_volume": "MATTER",
+      "claim_type": "analogy",
+      "triage_bin": "firewalled",
+      "backing_mode": "firewalled_narrative",
+      "frozen_route": "FIREWALLED_NARRATIVE"
+    },
+    {
+      "ledger_id": "INTERP.1",
+      "source_volume": "INTERP",
+      "claim_type": "analogy",
+      "triage_bin": "firewalled",
+      "backing_mode": "firewalled_narrative",
+      "frozen_route": "FIREWALLED_NARRATIVE"
+    },
+    {
+      "ledger_id": "INTERP.2",
+      "source_volume": "INTERP",
+      "claim_type": "analogy",
+      "triage_bin": "firewalled",
+      "backing_mode": "firewalled_narrative",
+      "frozen_route": "FIREWALLED_NARRATIVE"
+    },
+    {
+      "ledger_id": "INTERP.3",
+      "source_volume": "INTERP",
+      "claim_type": "analogy",
+      "triage_bin": "firewalled",
+      "backing_mode": "firewalled_narrative",
+      "frozen_route": "FIREWALLED_NARRATIVE"
+    },
+    {
+      "ledger_id": "INTERP.4",
+      "source_volume": "INTERP",
+      "claim_type": "narrative",
+      "triage_bin": "firewalled",
+      "backing_mode": "firewalled_narrative",
+      "frozen_route": "FIREWALLED_NARRATIVE"
+    },
+    {
+      "ledger_id": "COMM.1",
+      "source_volume": "COMM",
+      "claim_type": "derivation",
+      "triage_bin": "lean_docket",
+      "backing_mode": "formal_contract",
+      "frozen_route": "LEAN_4_PROVER"
+    },
+    {
+      "ledger_id": "COMM.2",
+      "source_volume": "COMM",
+      "claim_type": "derivation",
+      "triage_bin": "lean_docket",
+      "backing_mode": "formal_contract",
+      "frozen_route": "LEAN_4_PROVER"
+    },
+    {
+      "ledger_id": "COMM.3",
+      "source_volume": "COMM",
+      "claim_type": "derivation",
+      "triage_bin": "lean_docket",
+      "backing_mode": "formal_contract",
+      "frozen_route": "LEAN_4_PROVER"
+    },
+    {
+      "ledger_id": "COMM.4",
+      "source_volume": "COMM",
+      "claim_type": "method",
+      "triage_bin": "lean_docket",
+      "backing_mode": "formal_contract",
+      "frozen_route": "LEAN_4_PROVER"
+    },
+    {
+      "ledger_id": "COMM.5",
+      "source_volume": "COMM",
+      "claim_type": "method",
+      "triage_bin": "lean_docket",
+      "backing_mode": "formal_contract",
+      "frozen_route": "LEAN_4_PROVER"
+    },
+    {
+      "ledger_id": "COMM.6",
+      "source_volume": "COMM",
+      "claim_type": "method",
+      "triage_bin": "lean_docket",
+      "backing_mode": "formal_contract",
+      "frozen_route": "LEAN_4_PROVER"
+    }
+  ],
+  "frozen_routing_sha256": "49b82917502109518be523661888d922c3a8146908009b234c02e55b70cdd8e6"
+}

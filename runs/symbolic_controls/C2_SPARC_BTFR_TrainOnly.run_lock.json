@@ -1,0 +1,9 @@
+{
+  "run_id": "C2_SPARC_BTFR_TrainOnly__a01bdc48a7b5",
+  "control": "C2_SPARC_BTFR_TrainOnly",
+  "claimed_utc": "2026-12-30T20:21:14.825855+00:00",
+  "pid": 18016,
+  "config_sha256": "e7dd760086197d389f73ea788a3b1089302e29b12641f5ac642f6531e513febb",
+  "status": "CLAIMED_IN_PROGRESS",
+  "crash_recovery_policy": "If process crashes BEFORE holdout access, archive failed lock with reason and issue a documented new run_id. If holdout was accessed, NO second look is permitted."
+}

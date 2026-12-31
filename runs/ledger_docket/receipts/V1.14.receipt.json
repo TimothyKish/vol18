@@ -1,0 +1,21 @@
+{
+  "timestamp_utc": "2026-12-31T00:31:19.667323+00:00",
+  "ledger_id": "V1.14",
+  "frozen_routing_sha256": "49b82917502109518be523661888d922c3a8146908009b234c02e55b70cdd8e6",
+  "route": "LEAN_4_PROVER",
+  "model": "inkling-2-mini:latest",
+  "lean_target_stub": "lean/Closeout/V1_14.lean",
+  "lean_file_sha256": "77cee61e842dfd29cbec8e093805020acb2d29b444d6d99606e91fc84519f2d3",
+  "budget": {
+    "max_strategies": 3,
+    "max_attempts": 15,
+    "max_seconds": 600.0
+  },
+  "strategies_used": 2,
+  "attempts_used": 2,
+  "winning_strategy": "strategy_2_reasoned_parameterized",
+  "elapsed_seconds": 190.6,
+  "terminal_verdict": "PROVED",
+  "diagnostic": "",
+  "receipt_sha256": "77b2f7a99e2ffac41b97799da8e080bbfdeaa6ae9aa4b55981b19c81792658c4"
+}

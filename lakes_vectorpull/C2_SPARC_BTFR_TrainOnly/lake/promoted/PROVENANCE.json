@@ -1,0 +1,57 @@
+{
+  "lake": "C2_SPARC_BTFR_TrainOnly",
+  "role": "Symbolic recovery generalization control C2 \u2014 Baryonic Tully-Fisher on SPARC train-102 only (test-47 hard-excluded) with two nuisance features",
+  "published_reference": {
+    "citation": "Lelli, McGaugh, Schombert, Desmond & Katz (2019), MNRAS 484, 3267, Table 1",
+    "velocity_definition": "V_f (V_flat)",
+    "upsilon_star_3p6um": 0.5,
+    "slope": 3.85,
+    "slope_err": 0.09
+  },
+  "firewall": {
+    "source_lake": "lakes_vectorpull/P2_SPARC/lake/sealed/P2_SPARC_lake.csv",
+    "source_root_digest": "2528767e56f2a4c1da2591321eaa082347cd7464a7cf5c242f0f9055aa808ef0",
+    "source_csv_sha256": "866bac2c01cd6458679f448e792f9d6c00e6312908f926960ef39a67b42d3d55",
+    "sparc_quality_cut_lineage": "175 SPARC galaxies -> 149 after McGaugh+2016 quality cuts (26 rejected) -> 102 train / 47 held-out test",
+    "train_102_count": 102,
+    "train_102_ids_sha256": "dbdfc68fabee4bcd163c21452dda2427da4163e4696238978c9d5be2174be4ee",
+    "excluded_test_47_count": 47,
+    "excluded_test_47_ids_sha256": "b089d5a8c3eb6d92b784e34d5b5423f2dda95acd727dbb0a57a3b649086c9ada",
+    "disjointness_verified_normalized_ids": true
+  },
+  "features_X": [
+    "log10_Vflat",
+    "nuis_1",
+    "nuis_2"
+  ],
+  "target_y": "log10_Mbar_1e9",
+  "nuisance_seed": 20202,
+  "split_recipe": "Deterministic SHA-256 on galaxy ('SYMBOLIC_CTRL_C2_SPLIT:' + galaxy)[:8] % 100 < 70 -> fit else transfer (strictly within train-102)",
+  "unit_of_independence": "galaxy",
+  "counts": {
+    "sparc_train_total": 102,
+    "excluded_train_no_vflat": 18,
+    "selected_total": 84,
+    "fit": 61,
+    "transfer": 23
+  },
+  "partition_hashes": {
+    "selected_84_ids_sha256": "314cb3fe71c579607486853875ea4d286f1e71e52cb47b58e0e33462271ce19d",
+    "excluded_train_18_ids_sha256": "47fc1bb3437aab782978aa1c736ac635064c8299c758246201b1eba2a9375458",
+    "excluded_test_47_ids_sha256": "b089d5a8c3eb6d92b784e34d5b5423f2dda95acd727dbb0a57a3b649086c9ada",
+    "fit_ids_sha256": "b2aa68d86be26ec172981fe3682cc5a805c427864279ed7739e025831a22969a",
+    "transfer_ids_sha256": "f3339591fb7f4e9baafade6a96edcd4b1764ec9bb419871e9df43e4545a26024"
+  },
+  "fit_affine_baseline_diagnostic": {
+    "n_fit": 61,
+    "intercept": -6.578974,
+    "coefficients": {
+      "log10_Vflat": 3.646534,
+      "nuis_1": 0.009824,
+      "nuis_2": -0.007931
+    },
+    "r2_fit_ols": 0.941154,
+    "note": "Fit-partition affine diagnostic only; cannot select, rescue, or retune symbolic regression."
+  },
+  "built_utc": "2026-12-15T03:50:12.748029+00:00"
+}

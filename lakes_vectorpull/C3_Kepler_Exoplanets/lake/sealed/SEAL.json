@@ -1,0 +1,9 @@
+{
+  "lake": "C3_Kepler_Exoplanets",
+  "sealed_utc": "2026-12-15T03:50:14.819090+00:00",
+  "root_digest": "52c8dcadc0127d821dd6d27d87139f6067e9f538e26da45ccca41defb877752c",
+  "files": [
+    "C3_kepler_lake.csv",
+    "PROVENANCE.json"
+  ]
+}

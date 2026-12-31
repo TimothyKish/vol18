@@ -1,0 +1,28 @@
+{
+  "target_id": "C3_Peel",
+  "frozen_config_sha256": "4f589b35ec81f57d14f56897cff389fc5427ddf06b50564e845416ad13c18dfb",
+  "raw_lake_path": "lakes_vectorpull\\fleet\\C3_Peel\\raw\\C3_Peel_raw.csv",
+  "raw_lake_sha256": "e479fc846155cf279e1788b98f16d217faad61a3ec4c8ef18a4094670d8bb86b",
+  "scalarize_spec": {
+    "target_col": "pl_orbper",
+    "features": [
+      "pl_orbsmax",
+      "st_mass"
+    ],
+    "group_col": "hostname",
+    "cuts": "pl_controv_flag=0, finite>0",
+    "split": "70/30 grouped by hostname"
+  },
+  "baseline": {
+    "type": "frozen",
+    "formula": "1.464*log10_a + 2.560",
+    "transmission_fraction_required": false
+  },
+  "null_spec": {
+    "method": "permute_whole_host_vectors_within_multiplicity_strata_fit_only",
+    "n_reps": 100,
+    "strict_b": 0
+  },
+  "budget_family": "known_validation",
+  "scoring_authorized": false
+}

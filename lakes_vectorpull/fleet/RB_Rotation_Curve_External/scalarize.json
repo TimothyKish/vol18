@@ -1,0 +1,30 @@
+{
+  "target_id": "RB_Rotation_Curve_External",
+  "frozen_config_sha256": "7bb4295816ac244e9485e135291631c751c0f04ba3177ac6c393e93d8a5077c6",
+  "raw_lake_path": "lakes_vectorpull\\fleet\\RB_Rotation_Curve_External\\raw\\RB_Rotation_Curve_External_raw.csv",
+  "raw_lake_sha256": "885803c3ecf71509eeed804756407cebad9080cc1f1bd258cbd5f8f8fb23b0a2",
+  "scalarize_spec": {
+    "target_col": "log_gobs_resid",
+    "features": [
+      "log_gbar",
+      "gas_fraction",
+      "sb_eff"
+    ],
+    "group_col": "Galaxy",
+    "cuts": "fresh external PROBES catalog (SPARC test-47 excluded)",
+    "split": "70/30 grouped by galaxy"
+  },
+  "baseline": {
+    "type": "frozen",
+    "formula": "RAR/MOND interpolating baseline",
+    "transmission_fraction_required": false
+  },
+  "null_spec": {
+    "method": "permute_rows_within_fit_only",
+    "n_reps": 250,
+    "strict_b": 0,
+    "remeasure_empirical_fpr": true
+  },
+  "budget_family": "discovery_unknown",
+  "scoring_authorized": false
+}

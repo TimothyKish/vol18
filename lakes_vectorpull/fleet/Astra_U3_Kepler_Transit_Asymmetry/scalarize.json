@@ -1,0 +1,30 @@
+{
+  "target_id": "Astra_U3_Kepler_Transit_Asymmetry",
+  "frozen_config_sha256": "df2552e19203e9ea6d0b5c51ccf29e4d3c4857efe9f8a8c8e9385da92afa515b",
+  "raw_lake_path": "lakes_vectorpull\\fleet\\Astra_U3_Kepler_Transit_Asymmetry\\raw\\Astra_U3_Kepler_Transit_Asymmetry_raw.csv",
+  "raw_lake_sha256": "18fb26be8b7b5e5eed18d0440e6388665a1c85e5d8613a9f9670fc13ceeec27c",
+  "scalarize_spec": {
+    "target_col": "ln_dur_ratio_resid",
+    "features": [
+      "ln_depth_ratio",
+      "nuis_1",
+      "nuis_2"
+    ],
+    "group_col": "kepid",
+    "cuts": "KOI DR25 disjoint sample from K3",
+    "split": "unseen Kepler hosts"
+  },
+  "baseline": {
+    "type": "frozen",
+    "formula": "1/3 period-ratio law exhausts duration differences",
+    "transmission_fraction_required": false
+  },
+  "null_spec": {
+    "method": "disjoint_matched_pairs_swap_within_strata",
+    "n_reps": 250,
+    "strict_b": 0,
+    "remeasure_empirical_fpr": true
+  },
+  "budget_family": "discovery_unknown",
+  "scoring_authorized": false
+}

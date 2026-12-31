@@ -1,0 +1,13 @@
+{
+  "timestamp_utc": "2026-12-30T23:00:21.680961+00:00",
+  "ledger_id": "NDNL.8",
+  "frozen_routing_sha256": "49b82917502109518be523661888d922c3a8146908009b234c02e55b70cdd8e6",
+  "route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT",
+  "backing_mode": "lake_backed",
+  "lake_refs_verified": [],
+  "lake_refs_mismatched": [],
+  "lake_refs_missing": [],
+  "terminal_verdict": "NON_LAKE_CONTRACT_OR_ALGEBRA_AUDIT",
+  "note": "Non-Lean row with no external lake_refs declared; routed to algebraic/contract audit (0 missing lake files).",
+  "receipt_sha256": "87ac7706b38beee93234383460788d312341cc8145ad80f32385db512fed5a53"
+}

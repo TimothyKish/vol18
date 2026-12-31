@@ -1,0 +1,62 @@
+{
+  "lake": "C4_SPARC_Planted_Law",
+  "role": "Symbolic recovery dimension-matched control C4 \u2014 real SPARC train-102 features (d=4) + 2 nuisance columns (d=6 total) with a synthetic 1-constant planted law at Vol 16 intrinsic scatter",
+  "firewall": {
+    "source_lake": "lakes_vectorpull/P2_SPARC/lake/sealed/P2_SPARC_lake.csv",
+    "source_root_digest": "2528767e56f2a4c1da2591321eaa082347cd7464a7cf5c242f0f9055aa808ef0",
+    "source_csv_sha256": "866bac2c01cd6458679f448e792f9d6c00e6312908f926960ef39a67b42d3d55",
+    "sparc_quality_cut_lineage": "175 SPARC galaxies -> 149 after McGaugh+2016 quality cuts (26 rejected) -> 102 train / 47 held-out test",
+    "train_102_count": 102,
+    "train_102_ids_sha256": "dbdfc68fabee4bcd163c21452dda2427da4163e4696238978c9d5be2174be4ee",
+    "excluded_test_47_count": 47,
+    "excluded_test_47_ids_sha256": "b089d5a8c3eb6d92b784e34d5b5423f2dda95acd727dbb0a57a3b649086c9ada",
+    "disjointness_verified_normalized_ids": true
+  },
+  "planted_law": {
+    "formula": "y_planted_dex = 0.12 * gas_fraction + Normal(0, 0.0457)",
+    "true_active_feature": "gas_fraction",
+    "true_coefficient": 0.12,
+    "noise_sigma_dex": 0.0457,
+    "noise_seed": 40499
+  },
+  "features_X": [
+    "log10_g_bar",
+    "radius_norm",
+    "log10_surface_brightness",
+    "gas_fraction",
+    "nuis_1",
+    "nuis_2"
+  ],
+  "target_y": "y_planted_dex",
+  "nuisance_seed": 40404,
+  "split_recipe": "Deterministic SHA-256 rank sort on train-102 galaxy names ('SYMBOLIC_CTRL_C4_SPLIT:' + galaxy); first 55 galaxies -> fit, remaining 47 galaxies -> transfer (exact match to Part II n_test=47)",
+  "unit_of_independence": "galaxy",
+  "counts": {
+    "galaxies_total": 102,
+    "galaxies_fit": 55,
+    "galaxies_transfer": 47,
+    "rows_total": 1718,
+    "rows_fit": 749,
+    "rows_transfer": 969
+  },
+  "partition_hashes": {
+    "fit_55_galaxies_sha256": "75c2cdd03170e27e6b053b6fc5de536683383017bb80fd095de399670eba339a",
+    "transfer_47_galaxies_sha256": "33ed2501087c861bdca9996669da0b353457e762cc74d8b71cb4f88c390cb9e9",
+    "excluded_sparc_test_47_ids_sha256": "b089d5a8c3eb6d92b784e34d5b5423f2dda95acd727dbb0a57a3b649086c9ada"
+  },
+  "fit_affine_baseline_diagnostic": {
+    "n_fit": 749,
+    "intercept": 0.044023,
+    "coefficients": {
+      "log10_g_bar": 0.004064,
+      "radius_norm": -0.000475,
+      "log10_surface_brightness": -0.000531,
+      "gas_fraction": 0.134404,
+      "nuis_1": -0.001668,
+      "nuis_2": -0.001019
+    },
+    "r2_fit_ols": 0.370312,
+    "note": "Fit-partition affine diagnostic only; cannot select, rescue, or retune symbolic regression."
+  },
+  "built_utc": "2026-12-15T03:50:14.842848+00:00"
+}

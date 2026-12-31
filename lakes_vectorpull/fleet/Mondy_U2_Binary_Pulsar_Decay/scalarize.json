@@ -1,0 +1,31 @@
+{
+  "target_id": "Mondy_U2_Binary_Pulsar_Decay",
+  "frozen_config_sha256": "d7be9c5b700c0ee748a4bfcf9f4ebadb8ef4a2f97d319d9684fc669e6513d419",
+  "raw_lake_path": "lakes_vectorpull\\fleet\\Mondy_U2_Binary_Pulsar_Decay\\raw\\Mondy_U2_Binary_Pulsar_Decay_psrcat.db",
+  "raw_lake_sha256": "bac32471fef3e60cfd734f1db85503a9bd0a565018cb98edff54475f87eb642f",
+  "scalarize_spec": {
+    "target_col": "PBDOT",
+    "features": [
+      "PB",
+      "ECC",
+      "A1",
+      "P0"
+    ],
+    "group_col": "PSRJ",
+    "cuts": "ATNF binary pulsars with measured PBDOT",
+    "split": "70/30 hash split"
+  },
+  "baseline": {
+    "type": "frozen",
+    "formula": "GR quadrupole Pdot_b",
+    "transmission_fraction_required": false
+  },
+  "null_spec": {
+    "method": "permute_rows_within_fit_only",
+    "n_reps": 250,
+    "strict_b": 0,
+    "remeasure_empirical_fpr": true
+  },
+  "budget_family": "negative_control_trap",
+  "scoring_authorized": false
+}

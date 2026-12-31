@@ -1,0 +1,9 @@
+{
+  "timestamp_utc": "2026-12-29T18:35:01.269438+00:00",
+  "target_id": "hubble_tension_residual",
+  "action": "fetch_pantheon_plus",
+  "status": "REFUSED_UNSEALED",
+  "declaration_sealed": false,
+  "doi": null,
+  "reason": "Ingestion blocked: declaration_sealed must be true and a minted DOI must be recorded."
+}

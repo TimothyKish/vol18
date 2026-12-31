@@ -1,0 +1,22 @@
+{
+  "timestamp_utc": "2026-12-30T23:00:21.470348+00:00",
+  "ledger_id": "V13.1",
+  "frozen_routing_sha256": "49b82917502109518be523661888d922c3a8146908009b234c02e55b70cdd8e6",
+  "route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT",
+  "backing_mode": "lake_backed",
+  "lake_refs_verified": [
+    {
+      "rel_path": "lakes/inputs_promoted/k2_pulsar_periods_promoted.jsonl",
+      "actual_sha256": "032d75c35fb73e0015db81f5f9cb544287e058c8e345621eb8cbff4e40d55c29",
+      "expected_sha256": "032d75c35fb73e0015db81f5f9cb544287e058c8e345621eb8cbff4e40d55c29",
+      "sha256_match": true,
+      "actual_lines": 2527,
+      "expected_rows": 2527
+    }
+  ],
+  "lake_refs_mismatched": [],
+  "lake_refs_missing": [],
+  "terminal_verdict": "LAKE_CHECKED",
+  "note": "Old-programme empirical/coincidence row routed to non-Lean audit; firewalled from Vector Pull.",
+  "receipt_sha256": "0f4d3e286ea318e988adc7ae362baeafb02d137094fc39bbba0dfe9ed7b90d37"
+}

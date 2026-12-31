@@ -1,0 +1,24 @@
+{
+  "timestamp_utc": "2026-12-31T01:12:49.494719+00:00",
+  "target_id": "Mondy_U2_Binary_Pulsar_Decay",
+  "am_id": "AM-SLATE-01-R1-U2",
+  "budget_family": "negative_control_trap",
+  "frozen_config_sha256": "d7be9c5b700c0ee748a4bfcf9f4ebadb8ef4a2f97d319d9684fc669e6513d419",
+  "declared_endpoint": "https://www.atnf.csiro.au/research/pulsar/psrcat/downloads/psrcat_pkg.tar.gz",
+  "declared_query": "GET https://www.atnf.csiro.au/research/pulsar/psrcat/downloads/psrcat_pkg.tar.gz -> psrcat.db",
+  "allow_unverified_ssl": true,
+  "raw_lake_path": "lakes_vectorpull\\fleet\\Mondy_U2_Binary_Pulsar_Decay\\raw\\Mondy_U2_Binary_Pulsar_Decay_psrcat.db",
+  "raw_lake_bytes": 10548603,
+  "raw_lake_sha256": "bac32471fef3e60cfd734f1db85503a9bd0a565018cb98edff54475f87eb642f",
+  "raw_columns": [
+    "ATNF_psrcat_db_records"
+  ],
+  "row_count": 5032,
+  "fits_spectra_downloaded": 0,
+  "fits_manifest": [],
+  "scalarize_json_path": "lakes_vectorpull\\fleet\\Mondy_U2_Binary_Pulsar_Decay\\scalarize.json",
+  "scalarize_json_sha256": "174fa3cb25ea0abb37db87a8f093ebec0c13168b8737ae84b883f71a8415511e",
+  "plumbing_ok": true,
+  "scoring_executed": false,
+  "elapsed_seconds": 3.68
+}

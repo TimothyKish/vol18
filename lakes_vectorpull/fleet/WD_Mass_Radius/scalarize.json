@@ -1,0 +1,30 @@
+{
+  "target_id": "WD_Mass_Radius",
+  "frozen_config_sha256": "d9f0a02e41c30941fedc1f42fd44b8b816ef23767c5cae214d4aa6e78ed9805e",
+  "raw_lake_path": "lakes_vectorpull\\fleet\\WD_Mass_Radius\\raw\\WD_Mass_Radius_raw.csv",
+  "raw_lake_sha256": "1ebebb95a6b8646910b7f2e4f3c8a0abd412ae78038a0dfbe4e332086a5ba9eb",
+  "scalarize_spec": {
+    "target_col": "logg",
+    "features": [
+      "MassH",
+      "TeffH",
+      "Gmag",
+      "Plx"
+    ],
+    "group_col": "WDJName",
+    "cuts": "Pwd>0.75, finite MassH, TeffH",
+    "split": "70/30 hash split"
+  },
+  "baseline": {
+    "type": "frozen",
+    "formula": "log10_R = -1/3 * log10_M + c",
+    "transmission_fraction_required": false
+  },
+  "null_spec": {
+    "method": "permute_rows_within_fit_only",
+    "n_reps": 100,
+    "strict_b": 0
+  },
+  "budget_family": "known_validation",
+  "scoring_authorized": false
+}

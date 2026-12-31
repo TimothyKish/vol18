@@ -1,0 +1,9 @@
+{
+  "run_id": "C4_SPARC_Planted_Law__6618b2459bc4",
+  "control": "C4_SPARC_Planted_Law",
+  "claimed_utc": "2026-12-30T20:53:20.646114+00:00",
+  "pid": 11632,
+  "config_sha256": "e7dd760086197d389f73ea788a3b1089302e29b12641f5ac642f6531e513febb",
+  "status": "CLAIMED_IN_PROGRESS",
+  "crash_recovery_policy": "If process crashes BEFORE holdout access, archive failed lock with reason and issue a documented new run_id. If holdout was accessed, NO second look is permitted."
+}

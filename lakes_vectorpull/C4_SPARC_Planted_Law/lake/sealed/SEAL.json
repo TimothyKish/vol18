@@ -1,0 +1,9 @@
+{
+  "lake": "C4_SPARC_Planted_Law",
+  "sealed_utc": "2026-12-15T03:50:14.856563+00:00",
+  "root_digest": "ef1e2f5c435529e368ca71e0139b63b27b81b23f951f8c20d7dbfd1d3e536adb",
+  "files": [
+    "C4_sparc_planted_lake.csv",
+    "PROVENANCE.json"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "timestamp_utc": "2026-12-30T23:00:08.260613+00:00",
+  "ledger_id": "V6.6",
+  "frozen_routing_sha256": "49b82917502109518be523661888d922c3a8146908009b234c02e55b70cdd8e6",
+  "route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT",
+  "backing_mode": "lake_backed",
+  "lake_refs_verified": [
+    {
+      "rel_path": "lakes/inputs_promoted/s1_gaia_parallax_promoted.jsonl",
+      "actual_sha256": "0f1a7608011321be70798032e778376d2584ae82a7c377a3e0217cd0d48fa7fb",
+      "expected_sha256": "0f1a7608011321be70798032e778376d2584ae82a7c377a3e0217cd0d48fa7fb",
+      "sha256_match": true,
+      "actual_lines": 2000000,
+      "expected_rows": 2000000
+    },
+    {
+      "rel_path": "lakes/inputs_promoted/t2_planetary_promoted.jsonl",
+      "actual_sha256": "26b9c659d87a858ce49e16a132895508f9aacc2b09cf46dc29bfd1ff66d3c7fe",
+      "expected_sha256": "26b9c659d87a858ce49e16a132895508f9aacc2b09cf46dc29bfd1ff66d3c7fe",
+      "sha256_match": true,
+      "actual_lines": 14116,
+      "expected_rows": 14116
+    },
+    {
+      "rel_path": "lakes/inputs_promoted/t4_cosmological_promoted.jsonl",
+      "actual_sha256": "a2112eac8b4e6f3d6b78edee57e4b366d53239135a700733ff8452ca51dd65dd",
+      "expected_sha256": "a2112eac8b4e6f3d6b78edee57e4b366d53239135a700733ff8452ca51dd65dd",
+      "sha256_match": true,
+      "actual_lines": 5000,
+      "expected_rows": 5000
+    }
+  ],
+  "lake_refs_mismatched": [],
+  "lake_refs_missing": [],
+  "terminal_verdict": "LAKE_CHECKED",
+  "note": "Old-programme empirical/coincidence row routed to non-Lean audit; firewalled from Vector Pull.",
+  "receipt_sha256": "e1eb9ee927ab29f3e4d30c8c8f7cc807eb5260efc2996effc9f5eafe472c8ac1"
+}

@@ -1,0 +1,65 @@
+{
+  "run_id": "C1_Cepheid_Leavitt_Control__f9418aa928dc",
+  "control": "C1_Cepheid_Leavitt_Control",
+  "executed_utc": "2026-12-30T20:21:07.351109+00:00",
+  "doi_record": "10.5281/zenodo.25644392",
+  "config_sha256": "e7dd760086197d389f73ea788a3b1089302e29b12641f5ac642f6531e513febb",
+  "toolchain": {
+    "pysr_version": "2.7.3",
+    "juliacall_version": "0.9.36",
+    "julia_version": "1.11.9",
+    "symbolic_regression_jl_version": "2.7.2"
+  },
+  "lake_root_digest": "55cb059ee6006d0468fc766f6a1272833084577e56d186cf9e2fc87bd653be37",
+  "csv_sha256": "36b7bb160d7c422888c8fa2008618788bd719143c480833bf433d95f415b770f",
+  "counts": {
+    "n_fit": 412,
+    "n_transfer": 165
+  },
+  "optimizer_seed_shared_across_all_101_fits": 1000,
+  "equation": "(log10_P * -3.405792) + -2.5459647",
+  "sympy_expr": "log10_P*(-3.405792) - 2.5459647",
+  "complexity": 5,
+  "r2_fit_weighted": 0.676141,
+  "r2_transfer_weighted_S0": 0.810553,
+  "expression_analysis": {
+    "valid": true,
+    "simplified_expr": "-3.405792*log10_P - 2.5459647",
+    "used_features": [
+      "log10_P"
+    ],
+    "nuisance_used": [],
+    "unexpected_used": [],
+    "missing_expected": [],
+    "is_affine": true,
+    "extracted_slopes": {
+      "log10_P": -3.405792
+    },
+    "slopes_within_tolerance": true,
+    "classification": "clean_affine_recovery"
+  },
+  "H_pre_sha256": "33a156906868b08a54c0e25844ce9c953dc388dbfa34cef1cfc6d9e7a1c70da9",
+  "H_post_sha256": "33a156906868b08a54c0e25844ce9c953dc388dbfa34cef1cfc6d9e7a1c70da9",
+  "freeze_proof_ok": true,
+  "readonly_scorer_access_log": {
+    "scored_utc": "2026-12-30T20:02:36.602505+00:00",
+    "artifact_path": "C:\\Users\\timot\\Downloads\\Science\\src\\Unification\\vol18\\runs\\symbolic_controls\\C1_Cepheid_Leavitt_Control__f9418aa928dc.pre_freeze.state.json",
+    "loaded_sha256": "33a156906868b08a54c0e25844ce9c953dc388dbfa34cef1cfc6d9e7a1c70da9",
+    "expected_h_pre_sha256": "33a156906868b08a54c0e25844ce9c953dc388dbfa34cef1cfc6d9e7a1c70da9",
+    "verified_before_eval": true
+  },
+  "scramble_null": {
+    "algorithm": "permute_rows_within_fit_only",
+    "reps": 100,
+    "model_domain_failures_ranked_last": 0,
+    "b_null_ge_real": 0,
+    "strict_b_eq_zero_pass": true,
+    "p_value": 0.009901,
+    "top_null_r2": 0.222555,
+    "top_null_margin": 0.587998,
+    "null_criteria_1_to_3_acceptances": 0,
+    "null_acceptance_rate": 0.0,
+    "null_abstention_rate": 1.0
+  },
+  "verdict": "PASS"
+}

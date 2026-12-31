@@ -1,0 +1,30 @@
+{
+  "timestamp_utc": "2026-12-30T23:00:21.696421+00:00",
+  "ledger_id": "STAR.6",
+  "frozen_routing_sha256": "49b82917502109518be523661888d922c3a8146908009b234c02e55b70cdd8e6",
+  "route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT",
+  "backing_mode": "lake_backed",
+  "lake_refs_verified": [
+    {
+      "rel_path": "FRB_Calibration_Network/lake/frb_chime_promoted.jsonl",
+      "actual_sha256": "9a90ed2a93ebca5acd011540b67de86b4194220101582e35113b8243d7550ed5",
+      "expected_sha256": "9a90ed2a93ebca5acd011540b67de86b4194220101582e35113b8243d7550ed5",
+      "sha256_match": true,
+      "actual_lines": 4636,
+      "expected_rows": 4636
+    },
+    {
+      "rel_path": "lakes/inputs_promoted/frb_chime_promoted.jsonl",
+      "actual_sha256": "9a90ed2a93ebca5acd011540b67de86b4194220101582e35113b8243d7550ed5",
+      "expected_sha256": "9a90ed2a93ebca5acd011540b67de86b4194220101582e35113b8243d7550ed5",
+      "sha256_match": true,
+      "actual_lines": 4636,
+      "expected_rows": 4636
+    }
+  ],
+  "lake_refs_mismatched": [],
+  "lake_refs_missing": [],
+  "terminal_verdict": "LAKE_CHECKED",
+  "note": "Old-programme empirical/coincidence row routed to non-Lean audit; firewalled from Vector Pull.",
+  "receipt_sha256": "330ddd3eacdea246a3490f76ecbd99fa721abff5100fff264f8b4c9282ea1905"
+}

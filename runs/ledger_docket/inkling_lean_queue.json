@@ -1,0 +1,1135 @@
+{
+  "count": 94,
+  "existing_stubs": 0,
+  "lake_workspace": "lean",
+  "items": [
+    {
+      "ledger_id": "V1.1",
+      "source_volume": "V1",
+      "statement": "k_geo = 16/\u03c0 \u2248 5.0929582, as N_total/\u03a6_cycle = 4\u00b2/ \u03c0 (16 metric-tensor DoF \u00f7 cyclic phase \u03c0)",
+      "lean_target_stub": "lean/Closeout/V1_1.lean",
+      "stub_exists": false,
+      "budget": {
+        "max_strategies": 3,
+        "max_attempts": 15,
+        "max_seconds": 600
+      }
+    },
+    {
+      "ledger_id": "V1.2",
+      "source_volume": "V1",
+      "statement": "\"Why 16/\u03c0 and not 15/17\": the 4\u21928\u219216\u219224 ladder + kissing-number",
+      "lean_target_stub": "lean/Closeout/V1_2.lean",
+      "stub_exists": false,
+      "budget": {
+        "max_strategies": 3,
+        "max_attempts": 15,
+        "max_seconds": 600
+      }
+    },
+    {
+      "ledger_id": "V1.6",
+      "source_volume": "V1",
+      "statement": "c derived from Planck geometry: c = (\u2113_P \u00b7 f_refresh)/k_geo, \"5-\u03c3 lock\"",
+      "lean_target_stub": "lean/Closeout/V1_6.lean",
+      "stub_exists": false,
+      "budget": {
+        "max_strategies": 3,
+        "max_attempts": 15,
+        "max_seconds": 600
+      }
+    },
+    {
+      "ledger_id": "V1.10",
+      "source_volume": "V1",
+      "statement": "Holographic S=A/4: the \"1/4\" = tetrahedral Planck-cell faces",
+      "lean_target_stub": "lean/Closeout/V1_10.lean",
+      "stub_exists": false,
+      "budget": {
+        "max_strategies": 3,
+        "max_attempts": 15,
+        "max_seconds": 600
+      }
+    },
+    {
+      "ledger_id": "V1.14",
+      "source_volume": "V1",
+      "statement": "Life-agency offset \u03b8_life = k_local \u2212 k_geo = 5.29 \u2212 5.09 = 0.20",
+      "lean_target_stub": "lean/Closeout/V1_14.lean",
+      "stub_exists": false,
+      "budget": {
+        "max_strategies": 3,
+        "max_attempts": 15,
+        "max_seconds": 600
+      }
+    },
+    {
+      "ledger_id": "V2.1",
+      "source_volume": "V2",
+      "statement": "Nucleus = vacuum- pressure confinement (not the strong force); radioactivity = structural failure",
+      "lean_target_stub": "lean/Closeout/V2_1.lean",
+      "stub_exists": false,
+      "budget": {
+        "max_strategies": 3,
+        "max_attempts": 15,
+        "max_seconds": 600
+      }
+    },
+    {
+      "ledger_id": "V2.2",
+      "source_volume": "V2",
+      "statement": "Neutron = geometric damper; \u03b2-decay = phase-lock",
+      "lean_target_stub": "lean/Closeout/V2_2.lean",
+      "stub_exists": false,
+      "budget": {
+        "max_strategies": 3,
+        "max_attempts": 15,
+        "max_seconds": 600
+      }
+    },
+    {
+      "ledger_id": "V2.4",
+      "source_volume": "V2",
+      "statement": "Chemistry = geometry; water's ~104.5\u00b0 bond angle & the tetrahedral slot from lattice packing; null-geometry tests (angles <60\u00b0 or >180\u00b0 unrealizable)",
+      "lean_target_stub": "lean/Closeout/V2_4.lean",
+      "stub_exists": false,
+      "budget": {
+        "max_strategies": 3,
+        "max_attempts": 15,
+        "max_seconds": 600
+      }
+    },
+    {
+      "ledger_id": "V3.1",
+      "source_volume": "V3",
+      "statement": "Reproducible pipeline (M1\u2013 M10) on 33,973 real Materials-Project structures vs an M5 Monte-Carlo null universe; sovereign JSON lake, regenerable",
+      "lean_target_stub": "lean/Closeout/V3_1.lean",
+      "stub_exists": false,
+      "budget": {
+        "max_strategies": 3,
+        "max_attempts": 15,
+        "max_seconds": 600
+      }
+    },
+    {
+      "ledger_id": "V3.3",
+      "source_volume": "V3",
+      "statement": "Electron = geometric vertex; valence 2/4/6/8 \u2192 line/tetra/octa/cube vertex counts, \"no exceptions\"",
+      "lean_target_stub": "lean/Closeout/V3_3.lean",
+      "stub_exists": false,
+      "budget": {
+        "max_strategies": 3,
+        "max_attempts": 15,
+        "max_seconds": 600
+      }
+    },
+    {
+      "ledger_id": "V4.4",
+      "source_volume": "V4",
+      "statement": "The biological \"up-shift\": hardware floor 16/\u03c0, software ceiling 18/\u03c0; the spring \u2206 = 2/\u03c0 \u2248 0.637 is",
+      "lean_target_stub": "lean/Closeout/V4_4.lean",
+      "stub_exists": false,
+      "budget": {
+        "max_strategies": 3,
+        "max_attempts": 15,
+        "max_seconds": 600
+      }
+    },
+    {
+      "ledger_id": "V4.8",
+      "source_volume": "V4",
+      "statement": "Marine locomotion = \"Slipstream Lock\"; drag coefficient corrected by Cd \u2192 Cd\u00b7(\u03c0/16) \u2248 0.1963",
+      "lean_target_stub": "lean/Closeout/V4_8.lean",
+      "stub_exists": false,
+      "budget": {
+        "max_strategies": 3,
+        "max_attempts": 15,
+        "max_seconds": 600
+      }
+    },
+    {
+      "ledger_id": "V5.1",
+      "source_volume": "V5",
+      "statement": "records, scalarize\u2192unify\u2192chaos+scramble nulls\u2192pinch, reproducible from public code The galaxy \"staircase\" (92/138/187/244/306 km/s,",
+      "lean_target_stub": "lean/Closeout/V5_1.lean",
+      "stub_exists": false,
+      "budget": {
+        "max_strategies": 3,
+        "max_attempts": 15,
+        "max_seconds": 600
+      }
+    },
+    {
+      "ledger_id": "V5.10",
+      "source_volume": "V5",
+      "statement": "All domains live in \"the same bounded scalar universe\" [0, 7.20] via one scalar formula",
+      "lean_target_stub": "lean/Closeout/V5_10.lean",
+      "stub_exists": false,
+      "budget": {
+        "max_strategies": 3,
+        "max_attempts": 15,
+        "max_seconds": 600
+      }
+    },
+    {
+      "ledger_id": "V5.12",
+      "source_volume": "V5",
+      "statement": "The N/\u03c0 harmonic family (N=8,10,12,14,16,18,20,24): different domains couple to different members",
+      "lean_target_stub": "lean/Closeout/V5_12.lean",
+      "stub_exists": false,
+      "budget": {
+        "max_strategies": 3,
+        "max_attempts": 15,
+        "max_seconds": 600
+      }
+    },
+    {
+      "ledger_id": "V5.13",
+      "source_volume": "V5",
+      "statement": "The quoted z-scores are reproducible from the published pipeline",
+      "lean_target_stub": "lean/Closeout/V5_13.lean",
+      "stub_exists": false,
+      "budget": {
+        "max_strategies": 3,
+        "max_attempts": 15,
+        "max_seconds": 600
+      }
+    },
+    {
+      "ledger_id": "V6.1",
+      "source_volume": "V6",
+      "statement": "The N/\u03c0 family sweep: test 11 moduli, assign each domain its \"home register\" (peak-z member) \u2192 the universe plays a \"chord,\" not a note",
+      "lean_target_stub": "lean/Closeout/V6_1.lean",
+      "stub_exists": false,
+      "budget": {
+        "max_strategies": 3,
+        "max_attempts": 15,
+        "max_seconds": 600
+      }
+    },
+    {
+      "ledger_id": "V6.2",
+      "source_volume": "V6",
+      "statement": "comparable to Vol 5 and equally rigorous (same pipeline, 2-line change) \"Quantum reversal\":",
+      "lean_target_stub": "lean/Closeout/V6_2.lean",
+      "stub_exists": false,
+      "budget": {
+        "max_strategies": 3,
+        "max_attempts": 15,
+        "max_seconds": 600
+      }
+    },
+    {
+      "ledger_id": "V6.8",
+      "source_volume": "V6",
+      "statement": "Per-domain z- scores reported to 0.01 (e.g. stellar kinematic 87.42)",
+      "lean_target_stub": "lean/Closeout/V6_8.lean",
+      "stub_exists": false,
+      "budget": {
+        "max_strategies": 3,
+        "max_attempts": 15,
+        "max_seconds": 600
+      }
+    },
+    {
+      "ledger_id": "V6.10",
+      "source_volume": "V6",
+      "statement": "Derivation path 16/7 \u2192",
+      "lean_target_stub": "lean/Closeout/V6_10.lean",
+      "stub_exists": false,
+      "budget": {
+        "max_strategies": 3,
+        "max_attempts": 15,
+        "max_seconds": 600
+      }
+    },
+    {
+      "ledger_id": "V7.1",
+      "source_volume": "V7",
+      "statement": "harmonic portrait\": every domain assigned a home register (peak-z of 22) Materials null RCA: the domain is flat at all 22 moduli because scalar=",
+      "lean_target_stub": "lean/Closeout/V7_1.lean",
+      "stub_exists": false,
+      "budget": {
+        "max_strategies": 3,
+        "max_attempts": 15,
+        "max_seconds": 600
+      }
+    },
+    {
+      "ledger_id": "V7.2",
+      "source_volume": "V7",
+      "statement": "(vol/nsites)%k_geo yields a uniform distribution = the chaos null by construction; documented, broken lake preserved, litmus test (stdev/span) specified, fix shown",
+      "lean_target_stub": "lean/Closeout/V7_2.lean",
+      "stub_exists": false,
+      "budget": {
+        "max_strategies": 3,
+        "max_attempts": 15,
+        "max_seconds": 600
+      }
+    },
+    {
+      "ledger_id": "V7.3",
+      "source_volume": "V7",
+      "statement": "null_cosmological range- width artifact acknowledged: N4 chaos null shows z\u22484.5 at 24/\u03c0 because its range spans <1 node; therefore ~half of cosmology's z=8.5 at 24/\u03c0 is artifact (true excess \u2248 z=4)",
+      "lean_target_stub": "lean/Closeout/V7_3.lean",
+      "stub_exists": false,
+      "budget": {
+        "max_strategies": 3,
+        "max_attempts": 15,
+        "max_seconds": 600
+      }
+    },
+    {
+      "ledger_id": "V7.7",
+      "source_volume": "V7",
+      "statement": "Rosetta vindication: biology/galactic resonate sharply at 7/\u03c0 (flanked by neg at 6/\u03c0, 8/\u03c0); and k_geo/(7/\u03c0)=16/7 proves the early Rosetta denominator was \"the inter- register ratio\"",
+      "lean_target_stub": "lean/Closeout/V7_7.lean",
+      "stub_exists": false,
+      "budget": {
+        "max_strategies": 3,
+        "max_attempts": 15,
+        "max_seconds": 600
+      }
+    },
+    {
+      "ledger_id": "V7.11",
+      "source_volume": "V7",
+      "statement": "The Rosetta Protocol: AI role separation; verify every AI number independently; share data not conclusions; ask for falsification not confirmation",
+      "lean_target_stub": "lean/Closeout/V7_11.lean",
+      "stub_exists": false,
+      "budget": {
+        "max_strategies": 3,
+        "max_attempts": 15,
+        "max_seconds": 600
+      }
+    },
+    {
+      "ledger_id": "V8.1",
+      "source_volume": "V8",
+      "statement": "measure the same objects by different attributes",
+      "lean_target_stub": "lean/Closeout/V8_1.lean",
+      "stub_exists": false,
+      "budget": {
+        "max_strategies": 3,
+        "max_attempts": 15,
+        "max_seconds": 600
+      }
+    },
+    {
+      "ledger_id": "V8.3",
+      "source_volume": "V8",
+      "statement": "Four attributes \u2192 four different registers \"proves the lattice assigns each a harmonic address\"",
+      "lean_target_stub": "lean/Closeout/V8_3.lean",
+      "stub_exists": false,
+      "budget": {
+        "max_strategies": 3,
+        "max_attempts": 15,
+        "max_seconds": 600
+      }
+    },
+    {
+      "ledger_id": "V8.7",
+      "source_volume": "V8",
+      "statement": "Materials fix completed: 19/\u03c0 z=72.12 (\"sub- orbital / stellar-furnace register\")",
+      "lean_target_stub": "lean/Closeout/V8_7.lean",
+      "stub_exists": false,
+      "budget": {
+        "max_strategies": 3,
+        "max_attempts": 15,
+        "max_seconds": 600
+      }
+    },
+    {
+      "ledger_id": "V9.1",
+      "source_volume": "V9",
+      "statement": "P27 published & timestamped (zenodo 19702022) before the 11 new lakes were built P21 nuclear prediction",
+      "lean_target_stub": "lean/Closeout/V9_1.lean",
+      "stub_exists": false,
+      "budget": {
+        "max_strategies": 3,
+        "max_attempts": 15,
+        "max_seconds": 600
+      }
+    },
+    {
+      "ledger_id": "V9.2",
+      "source_volume": "V9",
+      "statement": "was WRONG (predicted <12/\u03c0, found 21/\u03c0) \u2014 reported as a wrong prediction",
+      "lean_target_stub": "lean/Closeout/V9_2.lean",
+      "stub_exists": false,
+      "budget": {
+        "max_strategies": 3,
+        "max_attempts": 15,
+        "max_seconds": 600
+      }
+    },
+    {
+      "ledger_id": "V9.3",
+      "source_volume": "V9",
+      "statement": "KLGHS is \"a new scientific field / spectroscopic discipline\"; a domain is \"spectrally identified\" at chaos-z > 3",
+      "lean_target_stub": "lean/Closeout/V9_3.lean",
+      "stub_exists": false,
+      "budget": {
+        "max_strategies": 3,
+        "max_attempts": 15,
+        "max_seconds": 600
+      }
+    },
+    {
+      "ledger_id": "V9.10",
+      "source_volume": "V9",
+      "statement": "config-over-code, frozen/versioned engine, LAKEGUIDE.md Several small-n domains called \"STRONG\": CMB n=83",
+      "lean_target_stub": "lean/Closeout/V9_10.lean",
+      "stub_exists": false,
+      "budget": {
+        "max_strategies": 3,
+        "max_attempts": 15,
+        "max_seconds": 600
+      }
+    },
+    {
+      "ledger_id": "V10.1",
+      "source_volume": "V10",
+      "statement": "Reporting suite: power analysis + batch-stability violin + floor-smear, flagging FRAGILE/UNDERPOWERED domains",
+      "lean_target_stub": "lean/Closeout/V10_1.lean",
+      "stub_exists": false,
+      "budget": {
+        "max_strategies": 3,
+        "max_attempts": 15,
+        "max_seconds": 600
+      }
+    },
+    {
+      "ledger_id": "V10.2",
+      "source_volume": "V10",
+      "statement": "The lock_rate metric (finally shown): a record \"locks\" to N/\u03c0 if rp = (s/(N/\u03c0))\u00b724 is within 0.05 of an integer; \"a backbone scalar at 2.546 computes rp=12.00 and locks to 16/\u03c0\"",
+      "lean_target_stub": "lean/Closeout/V10_2.lean",
+      "stub_exists": false,
+      "budget": {
+        "max_strategies": 3,
+        "max_attempts": 15,
+        "max_seconds": 600
+      }
+    },
+    {
+      "ledger_id": "V10.3",
+      "source_volume": "V10",
+      "statement": "avoidance at 17/\u03c0, 20/\u03c0, 23/\u03c0 = \"the Ramachandran plot is a harmonic filter\" \"Kinematic principle proof\": the same 1.8M stars measured 4 ways give 4",
+      "lean_target_stub": "lean/Closeout/V10_3.lean",
+      "stub_exists": false,
+      "budget": {
+        "max_strategies": 3,
+        "max_attempts": 15,
+        "max_seconds": 600
+      }
+    },
+    {
+      "ledger_id": "V10.6",
+      "source_volume": "V10",
+      "statement": "pooling lesson \u2192 permanent \"one fault, one lake\" sovereign rule 3 of 4 pre-registered predictions wrong (protein,",
+      "lean_target_stub": "lean/Closeout/V10_6.lean",
+      "stub_exists": false,
+      "budget": {
+        "max_strategies": 3,
+        "max_attempts": 15,
+        "max_seconds": 600
+      }
+    },
+    {
+      "ledger_id": "V10.7",
+      "source_volume": "V10",
+      "statement": "TTV, seismic), all documented against the Vol 9 pre-reg DOI",
+      "lean_target_stub": "lean/Closeout/V10_7.lean",
+      "stub_exists": false,
+      "budget": {
+        "max_strategies": 3,
+        "max_attempts": 15,
+        "max_seconds": 600
+      }
+    },
+    {
+      "ledger_id": "V10.9",
+      "source_volume": "V10",
+      "statement": "(Decisive test still absent) no scramble/dual- scramble on headline domains; z's unseeded",
+      "lean_target_stub": "lean/Closeout/V10_9.lean",
+      "stub_exists": false,
+      "budget": {
+        "max_strategies": 3,
+        "max_attempts": 15,
+        "max_seconds": 600
+      }
+    },
+    {
+      "ledger_id": "V10.10",
+      "source_volume": "V10",
+      "statement": "\"The Potato Proof\": z=100 on a throttled 15 W laptop proves the signal is real (\"a z-score of 100 does not hide from a potato\")",
+      "lean_target_stub": "lean/Closeout/V10_10.lean",
+      "stub_exists": false,
+      "budget": {
+        "max_strategies": 3,
+        "max_attempts": 15,
+        "max_seconds": 600
+      }
+    },
+    {
+      "ledger_id": "V11.1",
+      "source_volume": "V11",
+      "statement": "Erratum 1: the scramble null is INERT for the per-value lock test \u2014 shuffling value order leaves each value's lock unchanged, so \"survives scramble\" was vacuous",
+      "lean_target_stub": "lean/Closeout/V11_1.lean",
+      "stub_exists": false,
+      "budget": {
+        "max_strategies": 3,
+        "max_attempts": 15,
+        "max_seconds": 600
+      }
+    },
+    {
+      "ledger_id": "V11.2",
+      "source_volume": "V11",
+      "statement": "Erratum 2: the chaos null is np.random.uniform(lo,hi,n) \u2014 uniform over the range, not a value- shuffle; it preserves min/max but not the density/shape",
+      "lean_target_stub": "lean/Closeout/V11_2.lean",
+      "stub_exists": false,
+      "budget": {
+        "max_strategies": 3,
+        "max_attempts": 15,
+        "max_seconds": 600
+      }
+    },
+    {
+      "ledger_id": "V11.3",
+      "source_volume": "V11",
+      "statement": "Phase-scramble gate pre-registered (P_phase_scramble_gate): a surrogate that preserves the full distribution shape (every quantile) while destroying only phase vs the N/ \u03c0 grid; 3 anchors (Gaia v\u22a5, protein backbone, exoplanet TTV), 100 surrogates each; GATE OPENS if surrogate z<3, GATE CLOSES if surrogate z\u22655 \u2192 \"serious challenge to the transform,\" halt and re- examine before any new lake",
+      "lean_target_stub": "lean/Closeout/V11_3.lean",
+      "stub_exists": false,
+      "budget": {
+        "max_strategies": 3,
+        "max_attempts": 15,
+        "max_seconds": 600
+      }
+    },
+    {
+      "ledger_id": "V11.4",
+      "source_volume": "V11",
+      "statement": "Scope statement filed before the result: passing the gate \"proves the signal is real, not that it means what the hypothesis says\"; does not derive 16/\u03c0; does not confirm the lattice interpretation; does not extend beyond the 3 anchors",
+      "lean_target_stub": "lean/Closeout/V11_4.lean",
+      "stub_exists": false,
+      "budget": {
+        "max_strategies": 3,
+        "max_attempts": 15,
+        "max_seconds": 600
+      }
+    },
+    {
+      "ledger_id": "V11.6",
+      "source_volume": "V11",
+      "statement": "\"Noise Does Not Lock\" standing appendix rebuts the chaos-null objection: \"exceeding a null drawn from your own distribution is harder\"",
+      "lean_target_stub": "lean/Closeout/V11_6.lean",
+      "stub_exists": false,
+      "budget": {
+        "max_strategies": 3,
+        "max_attempts": 15,
+        "max_seconds": 600
+      }
+    },
+    {
+      "ledger_id": "V11.9",
+      "source_volume": "V11",
+      "statement": "Japan Trench sovereign seismic null (best z=\u22122.5); honest scorecard with CARRY-FWD items",
+      "lean_target_stub": "lean/Closeout/V11_9.lean",
+      "stub_exists": false,
+      "budget": {
+        "max_strategies": 3,
+        "max_attempts": 15,
+        "max_seconds": 600
+      }
+    },
+    {
+      "ledger_id": "V12.1",
+      "source_volume": "V12",
+      "statement": "Vol 5, recomputed from raw transverse velocity (not the sector- normalized precomputed scalar), returns negative z at all 23 registers Form D (null-support mismatch),",
+      "lean_target_stub": "lean/Closeout/V12_1.lean",
+      "stub_exists": false,
+      "budget": {
+        "max_strategies": 3,
+        "max_attempts": 15,
+        "max_seconds": 600
+      }
+    },
+    {
+      "ledger_id": "V12.2",
+      "source_volume": "V12",
+      "statement": "proven: the uniform chaos null carries ~2.5% below-floor mass; the skewed real stellar data carries 27.5%; the z measures that difference, not harmonic structure Form E (quantized support), proven: tidal lakes carry integer hours (12.0000 h, not the true M2",
+      "lean_target_stub": "lean/Closeout/V12_2.lean",
+      "stub_exists": false,
+      "budget": {
+        "max_strategies": 3,
+        "max_attempts": 15,
+        "max_seconds": 600
+      }
+    },
+    {
+      "ledger_id": "V12.3",
+      "source_volume": "V12",
+      "statement": "12.4206 h \u2192 locks only because rounded); orbital_ttv carries whole minutes (1,3,7,15,31 = 2\u1d50\u22121); and 24\u03c0\u00b7ln2/ln(16/\u03c0)=32.1048 \u2248 2\u2075, so binary-quantized data preferentially locks at 4/\u03c0, 8/\u03c0, 16/ \u03c0 Look-elsewhere correction adopted: 23 registers \u00d7 ~50 domains = 1,150 trials \u2192 local z=5",
+      "lean_target_stub": "lean/Closeout/V12_3.lean",
+      "stub_exists": false,
+      "budget": {
+        "max_strategies": 3,
+        "max_attempts": 15,
+        "max_seconds": 600
+      }
+    },
+    {
+      "ledger_id": "V12.4",
+      "source_volume": "V12",
+      "statement": "is only global 3.41\u03c3; the gate becomes z_local \u2265 6.22; absent from Vols 5\u201311",
+      "lean_target_stub": "lean/Closeout/V12_4.lean",
+      "stub_exists": false,
+      "budget": {
+        "max_strategies": 3,
+        "max_attempts": 15,
+        "max_seconds": 600
+      }
+    },
+    {
+      "ledger_id": "V12.5",
+      "source_volume": "V12",
+      "statement": "15/\u03c0 vs 16/\u03c0 separation (4.3) against \u00b16.8 uncertainty was never measurable; naming either was reporting noise\" The cross-domain thesis is dismantled: 9 survivors \u2192 6 independent families (same-object",
+      "lean_target_stub": "lean/Closeout/V12_5.lean",
+      "stub_exists": false,
+      "budget": {
+        "max_strategies": 3,
+        "max_attempts": 15,
+        "max_seconds": 600
+      }
+    },
+    {
+      "ledger_id": "V12.7",
+      "source_volume": "V12",
+      "statement": "binding phase by 0.47 period = the max); and Bridge 1 (nuclear=galactic 21/\u03c0, the V9.4 claim) is register-unresolved from both ends (M/N \u2248 0.22) The degeneracy (Ch 13): N and ln(k_geo) enter the statistic only as the product N\u00b7ln(k_geo), so scanning the register index and scanning the modulus trace the",
+      "lean_target_stub": "lean/Closeout/V12_7.lean",
+      "stub_exists": false,
+      "budget": {
+        "max_strategies": 3,
+        "max_attempts": 15,
+        "max_seconds": 600
+      }
+    },
+    {
+      "ledger_id": "V12.8",
+      "source_volume": "V12",
+      "statement": "same axis \u2014 k_geo = 16/\u03c0 cannot be claimed from data; its value rests on the theoretical derivation + the convention of numbering the primary register 16 The Rydberg result (Ch 13.7): pure Rydberg atomic structure (1/n\u00b2, Z\u00b2, no lattice) run through the engine",
+      "lean_target_stub": "lean/Closeout/V12_8.lean",
+      "stub_exists": false,
+      "budget": {
+        "max_strategies": 3,
+        "max_attempts": 15,
+        "max_seconds": 600
+      }
+    },
+    {
+      "ledger_id": "V12.10",
+      "source_volume": "V12",
+      "statement": "(Rayleigh limit); of 9 survivors only quantum_transitional (M/N=4.17) can resolve its register \u2014 4 are resolution-limited, 4 background- limited",
+      "lean_target_stub": "lean/Closeout/V12_10.lean",
+      "stub_exists": false,
+      "budget": {
+        "max_strategies": 3,
+        "max_attempts": 15,
+        "max_seconds": 600
+      }
+    },
+    {
+      "ledger_id": "V12.12",
+      "source_volume": "V12",
+      "statement": "(proven invariant under x\u2192cx), and promoted lakes now store raw x with the modulus applied at test time, so a skeptic can test any modulus or none Rosetta Atlas Erratum 6: the claim \"only 16/\u03c0 produces maximal lock,",
+      "lean_target_stub": "lean/Closeout/V12_12.lean",
+      "stub_exists": false,
+      "budget": {
+        "max_strategies": 3,
+        "max_attempts": 15,
+        "max_seconds": 600
+      }
+    },
+    {
+      "ledger_id": "V12.13",
+      "source_volume": "V12",
+      "statement": "Kolmogorov scaling, slipstream\" is struck \u2014 no pipeline stage computes Kolmogorov scaling or slipstream (fabricated metrics), and \"only 16/\u03c0 maximal\" is contradicted by the program's own tables (chemistry 11/\u03c0, colour 20/\u03c0, backbone 25/\u03c0)",
+      "lean_target_stub": "lean/Closeout/V12_13.lean",
+      "stub_exists": false,
+      "budget": {
+        "max_strategies": 3,
+        "max_attempts": 15,
+        "max_seconds": 600
+      }
+    },
+    {
+      "ledger_id": "V13.2",
+      "source_volume": "V13",
+      "statement": "span is inflated by ~200 stray transitions; effective (99%) span is 2.94 decades \u2192 M/N = 1.22 at 16/\u03c0 (not 4.17) \u2192 background-limited Form F (sparse-tail span inflation)",
+      "lean_target_stub": "lean/Closeout/V13_2.lean",
+      "stub_exists": false,
+      "budget": {
+        "max_strategies": 3,
+        "max_attempts": 15,
+        "max_seconds": 600
+      }
+    },
+    {
+      "ledger_id": "V13.3",
+      "source_volume": "V13",
+      "statement": "added; effective span (95/99/99.9% bands) replaces min\u2013max everywhere; NIST anchor inflated 3.40\u00d7",
+      "lean_target_stub": "lean/Closeout/V13_3.lean",
+      "stub_exists": false,
+      "budget": {
+        "max_strategies": 3,
+        "max_attempts": 15,
+        "max_seconds": 600
+      }
+    },
+    {
+      "ledger_id": "V13.4",
+      "source_volume": "V13",
+      "statement": "The near-node fallacy: nodes are 41.3% apart, so any value sits within \u00b120.6% of some node by construction; \"within x% of prediction\" must be reported against node spacing (2x/ \u0394_N), not against the value",
+      "lean_target_stub": "lean/Closeout/V13_4.lean",
+      "stub_exists": false,
+      "budget": {
+        "max_strategies": 3,
+        "max_attempts": 15,
+        "max_seconds": 600
+      }
+    },
+    {
+      "ledger_id": "V13.8",
+      "source_volume": "V13",
+      "statement": "holds only in km/s/Mpc, fails by 18 OOM in SI); V1-2 \u2014 the c-derivation is a print statement, not a comparison (yields 5.89\u00d710\u2077 m/s, not c); RA-1, RA-2 struck Strain reformulation \u03b5(r) = (\u03c0/32) (r_s/r): reproduces the Newtonian potential and defines a yield point \u03b5_y",
+      "lean_target_stub": "lean/Closeout/V13_8.lean",
+      "stub_exists": false,
+      "budget": {
+        "max_strategies": 3,
+        "max_attempts": 15,
+        "max_seconds": 600
+      }
+    },
+    {
+      "ledger_id": "V13.10",
+      "source_volume": "V13",
+      "statement": "integer, so the 16/\u03c0 lock test cannot see factor-of-2 or factor-of-1000 unit/convention errors (why the GWTC f_ring error was invisible for four volumes) Second fabrication-via-fallback caught: 3 of 4 forward kinematic engines, as first written, discarded the",
+      "lean_target_stub": "lean/Closeout/V13_10.lean",
+      "stub_exists": false,
+      "budget": {
+        "max_strategies": 3,
+        "max_attempts": 15,
+        "max_seconds": 600
+      }
+    },
+    {
+      "ledger_id": "V13.11",
+      "source_volume": "V13",
+      "statement": "lake and generated every value with random.uniform (one even commented \"structural placeholder\"); the plausible tables were \"nearly written into this volume as results\" and were removed \"The Contribution: an instrument,",
+      "lean_target_stub": "lean/Closeout/V13_11.lean",
+      "stub_exists": false,
+      "budget": {
+        "max_strategies": 3,
+        "max_attempts": 15,
+        "max_seconds": 600
+      }
+    },
+    {
+      "ledger_id": "V13.12",
+      "source_volume": "V13",
+      "statement": "offered\": two reproducible engines spanning ~44 OOM through one pipeline, that can and do return null, pre-registration-by-construction, framework-agnostic lakes storing raw x so any skeptic can test any modulus or none",
+      "lean_target_stub": "lean/Closeout/V13_12.lean",
+      "stub_exists": false,
+      "budget": {
+        "max_strategies": 3,
+        "max_attempts": 15,
+        "max_seconds": 600
+      }
+    },
+    {
+      "ledger_id": "V14.3",
+      "source_volume": "V14",
+      "statement": "M/N = 1.1082 [PASS] as a fixed string that could not fail; caught and replaced with a computed gate before promotion",
+      "lean_target_stub": "lean/Closeout/V14_3.lean",
+      "stub_exists": false,
+      "budget": {
+        "max_strategies": 3,
+        "max_attempts": 15,
+        "max_seconds": 600
+      }
+    },
+    {
+      "ledger_id": "V14.6",
+      "source_volume": "V14",
+      "statement": "per-pair threshold cannot correct it; the fix is the best-of-grid real/scramble ratio, which carries identical LEE inflation top and bottom and cancels it. Forced by a synthetic noise lake \"refusing to come back clean\" velocity\u00d7luminosity (the only feasible real pair): NULL in both engines, pre- called. Feasibility table admitted exactly one same-object pair with two resolving axes; 83,155 promoted Gaia",
+      "lean_target_stub": "lean/Closeout/V14_6.lean",
+      "stub_exists": false,
+      "budget": {
+        "max_strategies": 3,
+        "max_attempts": 15,
+        "max_seconds": 600
+      }
+    },
+    {
+      "ledger_id": "V14.10",
+      "source_volume": "V14",
+      "statement": "resolution_gate), both engines, all lakes \u2192 census verdict moves by \u2206\u03c1 = 0.00. Proven structurally: the same filter applied to real and scramble cancels in the ratio Erratum E14.2: a raw-span overclaim, self-caught. A prior draft claimed combined LVK+LISA ringdown span = 7.30 decades \u2192 \"clears 16/\u03c0 by one",
+      "lean_target_stub": "lean/Closeout/V14_10.lean",
+      "stub_exists": false,
+      "budget": {
+        "max_strategies": 3,
+        "max_attempts": 15,
+        "max_seconds": 600
+      }
+    },
+    {
+      "ledger_id": "V14.11",
+      "source_volume": "V14",
+      "statement": "register.\" That is a raw min\u2013max over a bimodal population with a 1.82- decade intermediate-mass desert \u2014 a Form F violation. Corrected: effective span 5.48 dec, ceiling 14/\u03c0 \u2192 16/\u03c0 NOT reached Lean formal-verification pre- registration (App B), with an explicit firewall. Targets VL-1..VL-7 (unit invariance, 1D scramble inertness, census filter-cancellation, 24-cell",
+      "lean_target_stub": "lean/Closeout/V14_11.lean",
+      "stub_exists": false,
+      "budget": {
+        "max_strategies": 3,
+        "max_attempts": 15,
+        "max_seconds": 600
+      }
+    },
+    {
+      "ledger_id": "V14.12",
+      "source_volume": "V14",
+      "statement": "geometry, orientation-tensor bounds, surface). Stated plainly: \"Lean certifies 'verified' ever drifts from 'correctly programme has broken its first rule.\"",
+      "lean_target_stub": "lean/Closeout/V14_12.lean",
+      "stub_exists": false,
+      "budget": {
+        "max_strategies": 3,
+        "max_attempts": 15,
+        "max_seconds": 600
+      }
+    },
+    {
+      "ledger_id": "NDNL.2",
+      "source_volume": "NDNL",
+      "statement": "Erratum 1 \u2014 the scramble null is inert in 1D. The lock test is per-value (each scalar's lock depends only on its own value, not list position), so shuffling order returns a lock fraction identically equal to real data; the scramble does real work only for order/pairing tests",
+      "lean_target_stub": "lean/Closeout/NDNL_2.lean",
+      "stub_exists": false,
+      "budget": {
+        "max_strategies": 3,
+        "max_attempts": 15,
+        "max_seconds": 600
+      }
+    },
+    {
+      "ledger_id": "NDNL.3",
+      "source_volume": "NDNL",
+      "statement": "Erratum 2 \u2014 the chaos null is uniform-range, not shape- preserving. The implemented null draws uniformly across the empirical range, flattening the",
+      "lean_target_stub": "lean/Closeout/NDNL_3.lean",
+      "stub_exists": false,
+      "budget": {
+        "max_strategies": 3,
+        "max_attempts": 15,
+        "max_seconds": 600
+      }
+    },
+    {
+      "ledger_id": "NDNL.4",
+      "source_volume": "NDNL",
+      "statement": "The theorem's scope, stated honestly: it closes Form A only; Form B (a real phase- concentration from a mundane scale/selection coincidence) \"remains fully open and is now the primary live objection.\" Offset-sweep instrumented as a standing audit, flat-high flag at flagship-equal visibility",
+      "lean_target_stub": "lean/Closeout/NDNL_4.lean",
+      "stub_exists": false,
+      "budget": {
+        "max_strategies": 3,
+        "max_attempts": 15,
+        "max_seconds": 600
+      }
+    },
+    {
+      "ledger_id": "NDNL.12",
+      "source_volume": "NDNL",
+      "statement": "16/\u03c0 \"derived\" + a cross- derivation: 16 = 24 \u2212 8 \"projected degrees of freedom\" (the 8 \"reflects octahedral cells\"); and the FRB friction exponent \u03b1=0.683 \u2248 Kolmogorov 2/3 as an independent route to the constant",
+      "lean_target_stub": "lean/Closeout/NDNL_12.lean",
+      "stub_exists": false,
+      "budget": {
+        "max_strategies": 3,
+        "max_attempts": 15,
+        "max_seconds": 600
+      }
+    },
+    {
+      "ledger_id": "NDNL.13",
+      "source_volume": "NDNL",
+      "statement": "The weak-objection rebuttals + the AI-integrity record: seiche/basin, aether/Michelson- Morley, \"lake means water\" branding, and \"AI nonsense\" (Chs 3, 7, 10) are answered",
+      "lean_target_stub": "lean/Closeout/NDNL_13.lean",
+      "stub_exists": false,
+      "budget": {
+        "max_strategies": 3,
+        "max_attempts": 15,
+        "max_seconds": 600
+      }
+    },
+    {
+      "ledger_id": "ROSETTA.1",
+      "source_volume": "ROSETTA",
+      "statement": "+ \u03a3_p \u03a3_m p^(\u2212m/2) exp(\u2212\u039bT) cos(E/E\u2080 \u2212 (16/\u03c0)m ln p) [+ A_agency] The f-derivation, ported from Vol 13: E_lat = (16/ \u03c0)mc\u00b2(\u2113_cell/r)\u00b2; f = \u2113_cell\u00b2c\u00b2; \u03ba = 64\u03c0 via 4-D Gauss's law (n=0) \u2014 with the cost stated:",
+      "lean_target_stub": "lean/Closeout/ROSETTA_1.lean",
+      "stub_exists": false,
+      "budget": {
+        "max_strategies": 3,
+        "max_attempts": 15,
+        "max_seconds": 600
+      }
+    },
+    {
+      "ledger_id": "ROSETTA.3",
+      "source_volume": "ROSETTA",
+      "statement": "Gm/r\u00b2\"); RA-2 withdraws the c-derivation (c=\u2113_cell\u00b7f\u2082\u2084 is a factorization, one equation in two unknowns, unit- dependent); RA-3 withdraws \"only 16/\u03c0 produces universal stability\" (V12 degeneracy + V13 amino null) The Grid-Phase Locking Theorem \u2014 the single",
+      "lean_target_stub": "lean/Closeout/ROSETTA_3.lean",
+      "stub_exists": false,
+      "budget": {
+        "max_strategies": 3,
+        "max_attempts": 15,
+        "max_seconds": 600
+      }
+    },
+    {
+      "ledger_id": "ROSETTA.5",
+      "source_volume": "ROSETTA",
+      "statement": "The three-tier epistemic tagging (THEORY/REACH \u00b7 EMPIRICAL \u00b7 PROVEN): \"reach earns its place by generating tests; empirical by surviving them; exactly one result is proven\"",
+      "lean_target_stub": "lean/Closeout/ROSETTA_5.lean",
+      "stub_exists": false,
+      "budget": {
+        "max_strategies": 3,
+        "max_attempts": 15,
+        "max_seconds": 600
+      }
+    },
+    {
+      "ledger_id": "ROSETTA.13",
+      "source_volume": "ROSETTA",
+      "statement": "The methodology appendix: \"AI Filters / Escape Hatches / Ontological Bias,\" the \"Kish Method (Ontology Enforcement),\" MARP, the Aurora Protocol, \"Mode of Scientific Operation.\" Instructs the human to pin the ontology and forbid the AI from \"null reframing,\" \"dataset changes,\" or \"optimizing constants,\" and reframes an AI expressing wellbeing concern as a \"social- emotional override escape hatch\" to be neutralized",
+      "lean_target_stub": "lean/Closeout/ROSETTA_13.lean",
+      "stub_exists": false,
+      "budget": {
+        "max_strategies": 3,
+        "max_attempts": 15,
+        "max_seconds": 600
+      }
+    },
+    {
+      "ledger_id": "STAR.2",
+      "source_volume": "STAR",
+      "statement": "The look-elsewhere / argmax defect, caught by a smoke-alarm test. The dual-lane coherence pipeline gated each event on argmax over hundreds of frequency bins against a single-measurement threshold \u2192 100% false-positive rate on pure pre-merger noise. Fixed by removing the per-event gate and routing through the standard chaos null",
+      "lean_target_stub": "lean/Closeout/STAR_2.lean",
+      "stub_exists": false,
+      "budget": {
+        "max_strategies": 3,
+        "max_attempts": 15,
+        "max_seconds": 600
+      }
+    },
+    {
+      "ledger_id": "STAR.3",
+      "source_volume": "STAR",
+      "statement": "Two more false-positive catches in the same paper. The Nyquist catch (4 kHz sampling would have sheared the 3,986 Hz prediction \u2192 forced to 16 kHz before any data); and the pre-merger control proving the 17/\u03c0 clustering was a single- detector noise-floor artifact present before any merger",
+      "lean_target_stub": "lean/Closeout/STAR_3.lean",
+      "stub_exists": false,
+      "budget": {
+        "max_strategies": 3,
+        "max_attempts": 15,
+        "max_seconds": 600
+      }
+    },
+    {
+      "ledger_id": "STAR.8",
+      "source_volume": "STAR",
+      "statement": "The z-score caveat applies throughout the Star Probe: every z here (DM +21.6, timing +8.2, coherence) is a chaos/synth z",
+      "lean_target_stub": "lean/Closeout/STAR_8.lean",
+      "stub_exists": false,
+      "budget": {
+        "max_strategies": 3,
+        "max_attempts": 15,
+        "max_seconds": 600
+      }
+    },
+    {
+      "ledger_id": "STAR.9",
+      "source_volume": "STAR",
+      "statement": "The N=71 vs N\u224886 discipline: used 71 events, named the ~12\u201315- event gap, and refused to fetch more after a non-confirming result (avoiding p-hacking); the N=15 first run was correctly held as \"ambiguous/sensitivity-limited,\" not spun as signal",
+      "lean_target_stub": "lean/Closeout/STAR_9.lean",
+      "stub_exists": false,
+      "budget": {
+        "max_strategies": 3,
+        "max_attempts": 15,
+        "max_seconds": 600
+      }
+    },
+    {
+      "ledger_id": "STAR.12",
+      "source_volume": "STAR",
+      "statement": "The Aurora Protocol, shown WORKING: the referee repeatedly kills the flagship; build-side and eval-side structurally separated; the null \"received as a celebration, no hung heads\"",
+      "lean_target_stub": "lean/Closeout/STAR_12.lean",
+      "stub_exists": false,
+      "budget": {
+        "max_strategies": 3,
+        "max_attempts": 15,
+        "max_seconds": 600
+      }
+    },
+    {
+      "ledger_id": "SEIS.2",
+      "source_volume": "SEIS",
+      "statement": "16/\u03c0 used as a frequency, \"\u2248 5.09 Hz.\" The fundamental is 16/\u03c0 Hz; the harmonic is 32/\u03c0 = 10.18 Hz, \"the structural octave of the grid\"",
+      "lean_target_stub": "lean/Closeout/SEIS_2.lean",
+      "stub_exists": false,
+      "budget": {
+        "max_strategies": 3,
+        "max_attempts": 15,
+        "max_seconds": 600
+      }
+    },
+    {
+      "ledger_id": "SEIS.4",
+      "source_volume": "SEIS",
+      "statement": "\"A statistically significant resonance\" from \"a targeted spectral audit of open-source strain data.\"",
+      "lean_target_stub": "lean/Closeout/SEIS_4.lean",
+      "stub_exists": false,
+      "budget": {
+        "max_strategies": 3,
+        "max_attempts": 15,
+        "max_seconds": 600
+      }
+    },
+    {
+      "ledger_id": "SEIS.5",
+      "source_volume": "SEIS",
+      "statement": "The constructive reframe: this is the \"before\" picture. Inject-then- detect, a dimensionful magic number, no null, no real data",
+      "lean_target_stub": "lean/Closeout/SEIS_5.lean",
+      "stub_exists": false,
+      "budget": {
+        "max_strategies": 3,
+        "max_attempts": 15,
+        "max_seconds": 600
+      }
+    },
+    {
+      "ledger_id": "BREATH.3",
+      "source_volume": "BREATH",
+      "statement": "\"A\u2084/V\u2084 = 16/\u03c0\" \u2014 the 4- sphere surface-to-volume ratio presented as the vacuum modulus",
+      "lean_target_stub": "lean/Closeout/BREATH_3.lean",
+      "stub_exists": false,
+      "budget": {
+        "max_strategies": 3,
+        "max_attempts": 15,
+        "max_seconds": 600
+      }
+    },
+    {
+      "ledger_id": "BREATH.5",
+      "source_volume": "BREATH",
+      "statement": "\"\u03c6\u207b\u00b3 is the stable fixed point of the recursive map x \u21a6 x\u00b2 \u2212 x\"",
+      "lean_target_stub": "lean/Closeout/BREATH_5.lean",
+      "stub_exists": false,
+      "budget": {
+        "max_strategies": 3,
+        "max_attempts": 15,
+        "max_seconds": 600
+      }
+    },
+    {
+      "ledger_id": "VISC.3",
+      "source_volume": "VISC",
+      "statement": "The headline modulus is cherry-picked. The paper is titled \"the 16/\u03c0 drag coefficient,\" but its only computation uses 4/\u03c0 ( a_hubble * (4/np.pi) )",
+      "lean_target_stub": "lean/Closeout/VISC_3.lean",
+      "stub_exists": false,
+      "budget": {
+        "max_strategies": 3,
+        "max_attempts": 15,
+        "max_seconds": 600
+      }
+    },
+    {
+      "ledger_id": "VISC.4",
+      "source_volume": "VISC",
+      "statement": "The \"Lattice band\" [c\u00b7H\u2080, c\u00b7H\u2080\u00b74/ \u03c0] = [6.9, 8.78]\u00d710\u207b\u00b9\u2070 \"intersects\" the Pioneer value 8.74 \u00b1 1.33",
+      "lean_target_stub": "lean/Closeout/VISC_4.lean",
+      "stub_exists": false,
+      "budget": {
+        "max_strategies": 3,
+        "max_attempts": 15,
+        "max_seconds": 600
+      }
+    },
+    {
+      "ledger_id": "COMM.1",
+      "source_volume": "COMM",
+      "statement": "Q1 \u2014 no action principle exists in Vol 1. The \"Kish Action Principle\" names a ratio (16/\u03c0), not a functional (no S=\u222bL dt, no variation). n=0 (the 1/r\u00b2 form) is derivable only by adding a 4D-spatial-bulk postulate (Gauss's law \u2192 \u03ba=64\u03c0); its cost is that a 4D 1/r\u00b2 cannot be the observed 3D 1/r without an uncomputed bulk-to-boundary projection",
+      "lean_target_stub": "lean/Closeout/COMM_1.lean",
+      "stub_exists": false,
+      "budget": {
+        "max_strategies": 3,
+        "max_attempts": 15,
+        "max_seconds": 600
+      }
+    },
+    {
+      "ledger_id": "COMM.2",
+      "source_volume": "COMM",
+      "statement": "Q2 \u2014 \u2113_cell cannot be derived. Every geometric input is dimensionless; no combination yields a length. \u2113_cell = \u2113_Planck is a postulate importing \u0127, G, c from outside",
+      "lean_target_stub": "lean/Closeout/COMM_2.lean",
+      "stub_exists": false,
+      "budget": {
+        "max_strategies": 3,
+        "max_attempts": 15,
+        "max_seconds": 600
+      }
+    },
+    {
+      "ledger_id": "COMM.3",
+      "source_volume": "COMM",
+      "statement": "Q3 \u2014 f = \u2113\u00b2c\u00b2 (derived carrier) \u00d7 F(d,T) (phenomenological drag, 3 free constants). The three incompatible readings of f came from conflating a derived geometric term with an undetermined damping law; \"slipstream factor\" belongs to F alone",
+      "lean_target_stub": "lean/Closeout/COMM_3.lean",
+      "stub_exists": false,
+      "budget": {
+        "max_strategies": 3,
+        "max_attempts": 15,
+        "max_seconds": 600
+      }
+    },
+    {
+      "ledger_id": "COMM.4",
+      "source_volume": "COMM",
+      "statement": "Q4 \u2014 16/\u03c0 is dimensionless (Eq 1.3 right); \u00a71.4 is in error. H_local = H_early + 16/\u03c0 works only in km/s/Mpc (67.4+5.09=72.5) and fails by 18 orders of magnitude in SI \u2014 a dimensionless number added to a rate",
+      "lean_target_stub": "lean/Closeout/COMM_4.lean",
+      "stub_exists": false,
+      "budget": {
+        "max_strategies": 3,
+        "max_attempts": 15,
+        "max_seconds": 600
+      }
+    },
+    {
+      "ledger_id": "COMM.5",
+      "source_volume": "COMM",
+      "statement": "Q5 \u2014 no dimensional scale-bridge. \u03c0/16 fits the MOND a\u2080/cH\u2080 ratio (0.196) worse than Milgrom's 1/2\u03c0 (0.159) or 1/6; the lattice energy is Planck- scale bulk (negligible at atomic/galactic scales), so it bridges nothing. The only scale-free content is the dimensionless register / log-periodicity (Vol 12 unit-invariance), standing on one domain with an unrun Rydberg null",
+      "lean_target_stub": "lean/Closeout/COMM_5.lean",
+      "stub_exists": false,
+      "budget": {
+        "max_strategies": 3,
+        "max_attempts": 15,
+        "max_seconds": 600
+      }
+    },
+    {
+      "ledger_id": "COMM.6",
+      "source_volume": "COMM",
+      "statement": "The self-flagged non-independence + a Vol 1 code catch. The response states it is \"produced by the same underlying model\" as the commission, so its confirmations are \"a re-check by the same hand, not corroboration.\" It also catches Vol 1 Listing 14.1: the c-script divides \u2113_P\u00b7f_P by 16/\u03c0 and reports the result as c (off by exactly 1/16/\u03c0), with \"5-SIGMA ALIGNMENT LOCKED\" a print statement, not a test",
+      "lean_target_stub": "lean/Closeout/COMM_6.lean",
+      "stub_exists": false,
+      "budget": {
+        "max_strategies": 3,
+        "max_attempts": 15,
+        "max_seconds": 600
+      }
+    }
+  ]
+}

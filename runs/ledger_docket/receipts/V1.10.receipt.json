@@ -1,0 +1,21 @@
+{
+  "timestamp_utc": "2026-12-31T00:28:09.066725+00:00",
+  "ledger_id": "V1.10",
+  "frozen_routing_sha256": "49b82917502109518be523661888d922c3a8146908009b234c02e55b70cdd8e6",
+  "route": "LEAN_4_PROVER",
+  "model": "inkling-2-mini:latest",
+  "lean_target_stub": "lean/Closeout/V1_10.lean",
+  "lean_file_sha256": null,
+  "budget": {
+    "max_strategies": 3,
+    "max_attempts": 15,
+    "max_seconds": 600.0
+  },
+  "strategies_used": 3,
+  "attempts_used": 3,
+  "winning_strategy": null,
+  "elapsed_seconds": 324.32,
+  "terminal_verdict": "UNPROVABLE_IN_SET",
+  "diagnostic": "Model classified claim as non-formalizable under stated postulates.",
+  "receipt_sha256": "ec92db93762a8cc332175b1f67db3bef10aa8d69b5131b7b1807f1a1b160d4b9"
+}

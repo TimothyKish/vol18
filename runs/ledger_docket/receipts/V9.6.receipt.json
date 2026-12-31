@@ -1,0 +1,46 @@
+{
+  "timestamp_utc": "2026-12-30T23:00:17.751467+00:00",
+  "ledger_id": "V9.6",
+  "frozen_routing_sha256": "49b82917502109518be523661888d922c3a8146908009b234c02e55b70cdd8e6",
+  "route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT",
+  "backing_mode": "lake_backed",
+  "lake_refs_verified": [
+    {
+      "rel_path": "lakes/inputs_promoted/t2b_atlantic_promoted.jsonl",
+      "actual_sha256": "cc7fe251d8399c0553aa5413b3337d0d0f35013a2b5a320def11bd64e2c4c0be",
+      "expected_sha256": "cc7fe251d8399c0553aa5413b3337d0d0f35013a2b5a320def11bd64e2c4c0be",
+      "sha256_match": true,
+      "actual_lines": 6973,
+      "expected_rows": 6973
+    },
+    {
+      "rel_path": "lakes/inputs_promoted/t2c_gulf_promoted.jsonl",
+      "actual_sha256": "60644bf824b1dd4a3e2db4eadf7714576cfd06b61411bf37bc00bf2234ce2dc5",
+      "expected_sha256": "60644bf824b1dd4a3e2db4eadf7714576cfd06b61411bf37bc00bf2234ce2dc5",
+      "sha256_match": true,
+      "actual_lines": 6927,
+      "expected_rows": 6927
+    },
+    {
+      "rel_path": "lakes/inputs_promoted/t2d_pacific_promoted.jsonl",
+      "actual_sha256": "092438d61e06f21e6a3a47cca5ebabd10396757afe3b583a4319b65f409a4d5f",
+      "expected_sha256": "092438d61e06f21e6a3a47cca5ebabd10396757afe3b583a4319b65f409a4d5f",
+      "sha256_match": true,
+      "actual_lines": 6838,
+      "expected_rows": 6838
+    },
+    {
+      "rel_path": "lakes/inputs_promoted/t2g_indian_promoted.jsonl",
+      "actual_sha256": "cd711c479bbe10d00092327efcf8b2f6698abd2fbc38df6c0acd819496fc236e",
+      "expected_sha256": "cd711c479bbe10d00092327efcf8b2f6698abd2fbc38df6c0acd819496fc236e",
+      "sha256_match": true,
+      "actual_lines": 4929,
+      "expected_rows": 4929
+    }
+  ],
+  "lake_refs_mismatched": [],
+  "lake_refs_missing": [],
+  "terminal_verdict": "LAKE_CHECKED",
+  "note": "Old-programme empirical/coincidence row routed to non-Lean audit; firewalled from Vector Pull.",
+  "receipt_sha256": "b242d4639972dbd7942971243af1768fd3ebc15c91bac463f65de5d03f82aad4"
+}

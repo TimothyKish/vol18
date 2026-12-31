@@ -1,0 +1,30 @@
+{
+  "target_id": "Mass_Luminosity_DEBCat",
+  "frozen_config_sha256": "3f520c1f1ad1e24d4a56a1170858ed48636c87a3397c518a74912cf031fc7d82",
+  "raw_lake_path": "lakes_vectorpull\\fleet\\Mass_Luminosity_DEBCat\\raw\\Mass_Luminosity_DEBCat_raw.csv",
+  "raw_lake_sha256": "8c09b5bf58ff201afe38b5190412d95759ae9736ce293c29b1ddc7df115a3744",
+  "scalarize_spec": {
+    "target_col": "logL",
+    "features": [
+      "logM",
+      "logR",
+      "logTeff",
+      "FeH"
+    ],
+    "group_col": "System",
+    "cuts": "all detached systems with finite M, L",
+    "split": "70/30 grouped by binary system"
+  },
+  "baseline": {
+    "type": "frozen",
+    "formula": "log10_L = alpha * log10_M + c",
+    "transmission_fraction_required": false
+  },
+  "null_spec": {
+    "method": "permute_rows_within_fit_only",
+    "n_reps": 100,
+    "strict_b": 0
+  },
+  "budget_family": "known_validation",
+  "scoring_authorized": false
+}

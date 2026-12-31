@@ -1,0 +1,278 @@
+{
+  "c1_cepheid_control_lake": {
+    "programme": "current (Vol 17 Part I)",
+    "role": "C1 - Cepheid/Leavitt control (primary, arm-isolation)",
+    "features_target": "[log10P, nuis] -> abs W_G",
+    "class": "independent Gaia Cepheid lake",
+    "expected_sha": "36b7bb160d7c422888c8fa2008618788bd719143c480833bf433d95f415b770f"
+  },
+  "c2_btfr_train_lake": {
+    "programme": "current (Vol 17 Part I)",
+    "role": "C2 - Baryonic Tully-Fisher control",
+    "features_target": "[log10 v_flat, nuis] -> log10 M_bar",
+    "class": "SPARC train split (test-47 disjoint)",
+    "expected_sha": "f5d0db018af168589889004bf813fc91f806524065c5690ca591b721c439b4ca"
+  },
+  "c3_kepler_lake": {
+    "programme": "current (Vol 17 Part I)",
+    "role": "C3 - Kepler third-law control (two-feature)",
+    "features_target": "[log10 a, log10 M_star, nuis] -> log10 T",
+    "class": "NASA Exoplanet Archive",
+    "expected_sha": "e763bb2c08b5abd75954cb579b766710276fa076cdadace1eff7f03d4099119e"
+  },
+  "c4_sparc_planted_lake": {
+    "programme": "current (Vol 17 Part I)",
+    "role": "C4 - planted-law capacity control (d=6)",
+    "features_target": "[log10 g_bar, r_norm, log10 SB, gas_frac, +2 nuis] -> y",
+    "class": "SPARC, test-47 excluded",
+    "expected_sha": "f2a78d854fab842f292034ba9fd8e150a1821731db944c1bb36bc3b5c90c626b"
+  },
+  "p2_sparc_lake": {
+    "programme": "current (Vol 17 Part II)",
+    "role": "Part II - SPARC RAR residual (THE UNKNOWN)",
+    "firewall": "SEALED - do NOT read or score ahead of the DOI lock (contains protected test-47)",
+    "features_target": "residual r = g_obs - g_baseline",
+    "class": "SPARC sealed lake",
+    "expected_sha": "866bac2c01cd6458679f448e792f9d6c00e6312908f926960ef39a67b42d3d55"
+  },
+  "p1b_lake": {
+    "programme": "current (Vol 15 Gate 3)",
+    "role": "Gate 3 passed regression-arm real Gaia DR3 Cepheid control (577 stars)",
+    "class": "Gaia DR3 Cepheids Wesenheit"
+  },
+  "c1_lake": {
+    "programme": "current (Vol 15 Compass)",
+    "role": "Directional Compass pulsar spin-velocity control (Noutsos 2012, 54 pulsars)",
+    "ledger_ids": ["V14.13"]
+  },
+  "s2_stellar_kinematics_promoted": {
+    "programme": "old-16pi (firewalled)",
+    "role": "Vol 14 raw Gaia DR3 stellar kinematics rebuild (69,078 stars, NULL -0.6)",
+    "ledger_ids": ["V5.3", "V5.4", "V6.8", "V7.10", "V11.5", "V12.1", "V14.1", "NDNL.6"]
+  },
+  "s1_gaia_parallax_promoted": {
+    "programme": "old-16pi (firewalled)",
+    "role": "Gaia DR3 parallax / stellar position (2M)",
+    "ledger_ids": ["V5.3", "V6.6", "V8.1", "V8.3", "NDNL.7"]
+  },
+  "s3_gaia_luminosity_promoted": {
+    "programme": "old-16pi (firewalled)",
+    "role": "Gaia DR3 absolute magnitude / luminosity (2M)",
+    "ledger_ids": ["V8.3", "V8.4", "V10.4", "V11.5", "NDNL.7"]
+  },
+  "s4_gaia_colour_promoted": {
+    "programme": "old-16pi (firewalled)",
+    "role": "Gaia DR3 BP-RP colour (1.98M)",
+    "ledger_ids": ["V8.2", "V8.3", "V10.4", "V11.5", "NDNL.7"]
+  },
+  "g1_galaxy_kinematics_promoted": {
+    "programme": "old-16pi (firewalled)",
+    "role": "SDSS DR16 galaxy velocity dispersion (1.843M)",
+    "ledger_ids": ["V5.5", "V7.4", "V8.8", "V9.4", "ROSETTA.7"]
+  },
+  "g2_wmap_promoted": {
+    "programme": "old-16pi (firewalled)",
+    "role": "WMAP9 CMB TT power spectrum (83 multipoles)",
+    "ledger_ids": ["V1.5", "V2.8", "V9.11"]
+  },
+  "l1_gwtc_promoted": {
+    "programme": "old-16pi (firewalled)",
+    "role": "Vol 14 LVK/pyRing f_220 QNM rebuild (21 events, NULL)",
+    "ledger_ids": ["V1.12", "V6.9", "V9.8", "V13.11", "V14.2", "NDNL.11"]
+  },
+  "l_emission_nist_promoted": {
+    "programme": "old-16pi (firewalled)",
+    "role": "NIST ASD atomic emission transitions (189,330; sole Vol 12 lead, Vol 13 downgraded, Rydberg null open)",
+    "ledger_ids": ["V12.9", "V12.11", "V13.2", "V14.14", "MATTER.1"]
+  },
+  "q1_atomic_spectra_promoted": {
+    "programme": "old-16pi (firewalled)",
+    "role": "NIST H I spectral lines (2,975)",
+    "ledger_ids": ["V5.7", "V6.3", "V7.6"]
+  },
+  "q2_molecular_geometry_promoted": {
+    "programme": "old-16pi (firewalled)",
+    "role": "NIST CCCBDB molecular bond lengths/angles (34)",
+    "ledger_ids": ["V2.4", "V4.2", "MATTER.5"]
+  },
+  "q4_nuclear_promoted": {
+    "programme": "old-16pi (firewalled)",
+    "role": "AME2020 nuclear binding energy per nucleon (43 nuclides)",
+    "ledger_ids": ["V2.1", "V9.2", "V9.4", "V9.11", "ROSETTA.7"]
+  },
+  "q5_decay_promoted": {
+    "programme": "old-16pi (firewalled)",
+    "role": "IAEA NDS nuclear half-lives (3,205 nuclides)",
+    "ledger_ids": ["V9.4", "V13.5", "V14.9"]
+  },
+  "q9_c60_promoted": {
+    "programme": "old-16pi (firewalled)",
+    "role": "C60 fullerene vibrational modes (46)",
+    "ledger_ids": ["V9.11"]
+  },
+  "b1_chirality_promoted": {
+    "programme": "old-16pi (firewalled)",
+    "role": "Amino-acid optical rotation / chirality (78)",
+    "ledger_ids": ["V4.13"]
+  },
+  "b3_amino_promoted": {
+    "programme": "old-16pi (firewalled)",
+    "role": "PubChem 20 L-amino acid conformers (167)",
+    "ledger_ids": ["V4.12", "V5.9", "V6.7", "V7.7", "V13.6"]
+  },
+  "b4_pdb_protein_promoted": {
+    "programme": "old-16pi (firewalled)",
+    "role": "Top8000 protein backbone dihedral angles (3.37M)",
+    "ledger_ids": ["V10.3", "V10.7", "V11.3"]
+  },
+  "b5_pdb_full_protein_promoted": {
+    "programme": "old-16pi (firewalled)",
+    "role": "Full RCSB protein backbone dihedral angles (6.84M)",
+    "ledger_ids": ["V11.7"]
+  },
+  "t1_biological_promoted": {
+    "programme": "old-16pi (firewalled)",
+    "role": "Spellman 1998 yeast cell-cycle intervals (39)",
+    "ledger_ids": ["V5.9", "V7.7"]
+  },
+  "t2_planetary_promoted": {
+    "programme": "old-16pi (firewalled)",
+    "role": "NOAA San Francisco tidal intervals (14,116)",
+    "ledger_ids": ["V5.6", "V6.6", "V12.3"]
+  },
+  "t2b_atlantic_promoted": {
+    "programme": "old-16pi (firewalled)",
+    "role": "NOAA Atlantic tidal intervals (6,973; Form E)",
+    "ledger_ids": ["V9.5", "V9.6", "V12.3"]
+  },
+  "t2c_gulf_promoted": {
+    "programme": "old-16pi (firewalled)",
+    "role": "NOAA Gulf tidal intervals (6,927; Form E)",
+    "ledger_ids": ["V9.6", "V12.3"]
+  },
+  "t2d_pacific_promoted": {
+    "programme": "old-16pi (firewalled)",
+    "role": "NOAA Pacific tidal intervals (6,838; Form E)",
+    "ledger_ids": ["V9.6", "V12.3"]
+  },
+  "t2g_indian_promoted": {
+    "programme": "old-16pi (firewalled)",
+    "role": "UHSLC Indian Ocean tidal intervals (4,929; Form E)",
+    "ledger_ids": ["V9.6", "V12.3"]
+  },
+  "t4_cosmological_promoted": {
+    "programme": "old-16pi (firewalled)",
+    "role": "SDSS DR16 cosmological redshift-distance (5,000)",
+    "ledger_ids": ["V5.8", "V6.6", "V7.3"]
+  },
+  "n4_cosmological_promoted": {
+    "programme": "old-16pi (firewalled)",
+    "role": "Cosmological scramble/chaos control (5,000)",
+    "ledger_ids": ["V5.8", "V7.3"]
+  },
+  "p1_orbital_periods_promoted": {
+    "programme": "old-16pi (firewalled)",
+    "role": "NASA Exoplanet Archive orbital periods (13,521)",
+    "ledger_ids": ["V5.6", "V6.5"]
+  },
+  "p2_orbital_radius_promoted": {
+    "programme": "old-16pi (firewalled)",
+    "role": "NASA Exoplanet Archive semi-major axes (5,843)",
+    "ledger_ids": ["V8.5", "V8.6", "NDNL.10"]
+  },
+  "p3_planet_mass_promoted": {
+    "programme": "old-16pi (firewalled)",
+    "role": "NASA Exoplanet Archive planet masses (6,127)",
+    "ledger_ids": ["V8.5", "V8.6", "NDNL.10"]
+  },
+  "p4_ttv_promoted": {
+    "programme": "old-16pi (firewalled)",
+    "role": "Holczer 2016 Kepler TTVs (290,458; Form E)",
+    "ledger_ids": ["V10.7", "V11.3", "V12.3"]
+  },
+  "k1_kepler_rotation_promoted": {
+    "programme": "old-16pi (firewalled)",
+    "role": "Kepler stellar rotation periods (64,784)",
+    "ledger_ids": ["V10.1", "V10.4"]
+  },
+  "k2_pulsar_periods_promoted": {
+    "programme": "old-16pi (firewalled)",
+    "role": "ATNF pulsar spin periods (2,527)",
+    "ledger_ids": ["V5.7", "V13.1"]
+  },
+  "k2a_spindown_promoted": {
+    "programme": "old-16pi (firewalled)",
+    "role": "ATNF pulsar spin-down rates (2,052)",
+    "ledger_ids": ["V13.5"]
+  },
+  "k3_solar_cycle_promoted": {
+    "programme": "old-16pi (firewalled)",
+    "role": "SIDC solar cycle intervals (29)",
+    "ledger_ids": ["V9.7", "V10.1", "NDNL.9"]
+  },
+  "h1_cern_lhc_promoted": {
+    "programme": "old-16pi (firewalled)",
+    "role": "CERN CMS DoubleMu dimuon invariant mass (100,000)",
+    "ledger_ids": ["V10.5"]
+  },
+  "chemistry_promoted": {
+    "programme": "old-16pi (firewalled)",
+    "role": "ZINC molecular geometry invariants (67,174)",
+    "ledger_ids": ["V6.4", "V7.5"]
+  },
+  "materials_promoted": {
+    "programme": "old-16pi (firewalled)",
+    "role": "Materials Project crystal structures (33,973)",
+    "ledger_ids": ["V3.1", "V3.2", "V7.2", "V8.7"]
+  },
+  "frb_chime_promoted": {
+    "programme": "old-16pi / Reach-01 diagnostic",
+    "role": "CHIME/FRB catalog (4,636; Star Probe + Vol 16 Reach-01 NOT_BLESSED exit 3)",
+    "ledger_ids": ["V2.9", "STAR.1", "STAR.6", "STAR.7", "BREATH.1"]
+  },
+  "u3_usgs_japan_trench_promoted": {
+    "programme": "old-16pi (firewalled)",
+    "role": "USGS Japan Trench sovereign seismic intervals (4,006; NULL)",
+    "ledger_ids": ["V10.6", "V11.9"]
+  },
+  "l_arpes_electrons_promoted": {
+    "programme": "old-16pi (firewalled)",
+    "role": "Bi2Se3 ARPES electron momentum (290,767; scramble-killed)",
+    "ledger_ids": ["MATTER.1", "MATTER.2"]
+  },
+  "l_beta_decay_promoted": {
+    "programme": "old-16pi (firewalled)",
+    "role": "IAEA beta-decay electron endpoints (40,210; kinematic null)",
+    "ledger_ids": ["MATTER.1", "MATTER.2"]
+  },
+  "l_compton_electrons_promoted": {
+    "programme": "old-16pi (firewalled)",
+    "role": "IAEA Compton electron energies (128,671; kinematic null)",
+    "ledger_ids": ["MATTER.1", "MATTER.2"]
+  },
+  "l_auger_electrons_promoted": {
+    "programme": "old-16pi (firewalled)",
+    "role": "NIST Auger electron energies (4,364; kinematic null)",
+    "ledger_ids": ["MATTER.1", "MATTER.2"]
+  },
+  "l_fermi_extended_promoted": {
+    "programme": "old-16pi (firewalled)",
+    "role": "Materials Project Fermi velocities (72,454; kinematic null)",
+    "ledger_ids": ["MATTER.1", "MATTER.2"]
+  },
+  "l_igrf_promoted": {
+    "programme": "old-16pi (firewalled)",
+    "role": "NOAA IGRF-13 geomagnetic harmonics (195)",
+    "ledger_ids": ["MATTER.2"]
+  },
+  "l_velocity_luminosity_promoted": {
+    "programme": "old-16pi (Vol 14 2D)",
+    "role": "Vol 14 2D Gaia velocity x luminosity pair (83,155; pre-called NULL)",
+    "ledger_ids": ["V14.7", "V14.8"]
+  },
+  "frb_master": {
+    "programme": "old-16pi (DISABLED / QUARANTINED)",
+    "role": "Disabled legacy FRB file (known_signatures field fabricated)",
+    "ledger_ids": ["NDNL.12", "STAR.5"]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "target_id": "Mondy_U3_Fundamental_Metallicity",
+  "frozen_config_sha256": "3c5631b8a05f90f15eb2dcdb2ae0e8f97a4912cca287943d9a2d917ccb0c9650",
+  "raw_lake_path": "lakes_vectorpull\\fleet\\Mondy_U3_Fundamental_Metallicity\\raw\\Mondy_U3_Fundamental_Metallicity_raw.csv",
+  "raw_lake_sha256": "c1dd5342b0b7b8d50f1f08bf63456e3000c46067ad6a79f4887f41bb556341c5",
+  "scalarize_spec": {
+    "target_col": "O_H",
+    "features": [
+      "logMstar",
+      "SFR"
+    ],
+    "group_col": "objID",
+    "cuts": "SDSS star-forming galaxies with finite M_star, SFR, O/H",
+    "split": "70/30 hash split"
+  },
+  "baseline": {
+    "type": "fitted",
+    "formula": "fitted mass-metallicity relation Z(M_star)",
+    "transmission_fraction_required": true
+  },
+  "null_spec": {
+    "method": "permute_rows_within_fit_only",
+    "n_reps": 250,
+    "strict_b": 0,
+    "remeasure_empirical_fpr": true
+  },
+  "budget_family": "discovery_unknown",
+  "scoring_authorized": false
+}

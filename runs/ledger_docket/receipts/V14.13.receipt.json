@@ -1,0 +1,9 @@
+{
+  "timestamp_utc": "2026-12-30T23:00:21.678585+00:00",
+  "ledger_id": "V14.13",
+  "frozen_routing_sha256": "49b82917502109518be523661888d922c3a8146908009b234c02e55b70cdd8e6",
+  "route": "FIREWALLED_NARRATIVE",
+  "terminal_verdict": "FIREWALLED",
+  "note": "Analogy/narrative row firewalled per AM-V18-03; logged once, never cited as a result.",
+  "receipt_sha256": "7c7ad21cb01271df50825c1bfc47046693328f63ab789d9afd24b7f2ea56dd84"
+}

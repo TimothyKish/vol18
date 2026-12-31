@@ -1,0 +1,79 @@
+{
+  "timestamp_utc": "2026-12-29T18:43:45.165477+00:00",
+  "target_id": "hubble_tension_residual",
+  "magnitudes_masked": true,
+  "cid_combination_receipt": {
+    "n_raw_light_curves": 1580,
+    "n_unique_cids": 1466,
+    "n_surveys": 20,
+    "multi_survey_cids": 94,
+    "a_row_sum_max_err": 2.220446049250313e-16,
+    "ds_row_sum_max_err": 2.220446049250313e-16,
+    "c_symmetry_max_err": 1.734723475976807e-18,
+    "c_positive_definite": true,
+    "magnitudes_masked": true
+  },
+  "split_plan": {
+    "n_total": 1466,
+    "target_free_dim_margin": 50,
+    "design_rank_rtol": 1e-10,
+    "cft_rank_rtol": 1e-10,
+    "split_seed": 20261229,
+    "evaluations": [
+      {
+        "fit_fraction": 0.55,
+        "n_F": 806,
+        "n_T": 660,
+        "design_rank": 21,
+        "cft_projected_rank": 660,
+        "free_dims": 125,
+        "meets_margin": true
+      },
+      {
+        "fit_fraction": 0.6,
+        "n_F": 880,
+        "n_T": 586,
+        "design_rank": 21,
+        "cft_projected_rank": 586,
+        "free_dims": 273,
+        "meets_margin": true
+      },
+      {
+        "fit_fraction": 0.65,
+        "n_F": 953,
+        "n_T": 513,
+        "design_rank": 21,
+        "cft_projected_rank": 513,
+        "free_dims": 419,
+        "meets_margin": true
+      },
+      {
+        "fit_fraction": 0.7,
+        "n_F": 1026,
+        "n_T": 440,
+        "design_rank": 21,
+        "cft_projected_rank": 440,
+        "free_dims": 565,
+        "meets_margin": true
+      }
+    ],
+    "recommended": {
+      "fit_fraction": 0.55,
+      "n_F": 806,
+      "n_T": 660,
+      "design_rank": 21,
+      "cft_projected_rank": 660,
+      "free_dims": 125,
+      "meets_margin": true
+    }
+  },
+  "public_covariance_meta": {
+    "n_raw_rows_in_release": 1701,
+    "n_rows_after_primary_cuts": 1580,
+    "primary_z_cmb_min": 0.01,
+    "exclude_calibrators": true,
+    "cov_sha256": "abf806d966485e64afdb359c87bffc0ecc00d05eff0a31ced66f247385df0fdc",
+    "raw_files_saved_to_disk": false,
+    "magnitudes_masked": true
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "timestamp_utc": "2026-12-31T00:37:08.199079+00:00",
+  "ledger_id": "V2.1",
+  "frozen_routing_sha256": "49b82917502109518be523661888d922c3a8146908009b234c02e55b70cdd8e6",
+  "route": "LEAN_4_PROVER",
+  "model": "inkling-2-mini:latest",
+  "lean_target_stub": "lean/Closeout/V2_1.lean",
+  "lean_file_sha256": null,
+  "budget": {
+    "max_strategies": 3,
+    "max_attempts": 15,
+    "max_seconds": 600.0
+  },
+  "strategies_used": 3,
+  "attempts_used": 3,
+  "winning_strategy": null,
+  "elapsed_seconds": 348.53,
+  "terminal_verdict": "UNRESOLVED_WITHIN_BUDGET",
+  "diagnostic": "Rejected: empty Lean output (model exhausted token budget while thinking). (think=0, out=0)",
+  "receipt_sha256": "530503cea2116751f5fd0adace4d6b6308f74d9071e2a439364eac8c568af298"
+}

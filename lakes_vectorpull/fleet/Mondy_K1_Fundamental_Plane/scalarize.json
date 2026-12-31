@@ -1,0 +1,28 @@
+{
+  "target_id": "Mondy_K1_Fundamental_Plane",
+  "frozen_config_sha256": "bbc1fa5af1b4fbe079ef6daabf0936adf566a1b50a77842484d29bc395d6ec14",
+  "raw_lake_path": "lakes_vectorpull\\fleet\\Mondy_K1_Fundamental_Plane\\raw\\Mondy_K1_Fundamental_Plane_raw.csv",
+  "raw_lake_sha256": "179fee36e6564cd43bc9d56be83a929b906da60b482955ce64d448ad443495c8",
+  "scalarize_spec": {
+    "target_col": "logRe",
+    "features": [
+      "logSigma",
+      "mu_e"
+    ],
+    "group_col": "6dFGS",
+    "cuts": "6dFGSv early-type Fundamental Plane sample (Campbell+2014)",
+    "split": "70/30 hash split"
+  },
+  "baseline": {
+    "type": "frozen",
+    "formula": "Faber-Jackson 1D projection L ~ sigma^4",
+    "transmission_fraction_required": false
+  },
+  "null_spec": {
+    "method": "permute_rows_within_fit_only",
+    "n_reps": 100,
+    "strict_b": 0
+  },
+  "budget_family": "known_validation",
+  "scoring_authorized": false
+}

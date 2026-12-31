@@ -1,0 +1,29 @@
+{
+  "target_id": "Astra_K1_HARPS_Dry_O2",
+  "frozen_config_sha256": "7f6310b413540b71f01467ff7967979487da671f92dd9d7ee795a4a6b4726597",
+  "raw_lake_path": "lakes_vectorpull\\fleet\\Astra_K1_HARPS_Dry_O2\\raw\\Astra_K1_HARPS_Dry_O2_eso_obscore.csv",
+  "raw_lake_sha256": "e90d75f0a874f61a4eae3e0a4e1787c3fcb324fa7c36fd1ec2d3c9d491834ebe",
+  "scalarize_spec": {
+    "target_col": "ln_tau_O2",
+    "features": [
+      "ln_airmass",
+      "nuis_1",
+      "nuis_2"
+    ],
+    "group_col": "target_name",
+    "cuts": "HARPS S1D, SNR>=50, reserved calibration exposures",
+    "split": "disjoint stars/nights"
+  },
+  "baseline": {
+    "type": "frozen",
+    "formula": "constant vertical O2 absorption",
+    "transmission_fraction_required": false
+  },
+  "null_spec": {
+    "method": "disjoint_matched_pairs_swap_within_strata",
+    "n_reps": 100,
+    "strict_b": 0
+  },
+  "budget_family": "known_validation",
+  "scoring_authorized": false
+}

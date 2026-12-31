@@ -1,0 +1,67 @@
+{
+  "run_id": "C3_Kepler_Exoplanets__e9eee3f14429",
+  "control": "C3_Kepler_Exoplanets",
+  "executed_utc": "2026-12-30T20:53:08.131503+00:00",
+  "doi_record": "10.5281/zenodo.25644392",
+  "config_sha256": "e7dd760086197d389f73ea788a3b1089302e29b12641f5ac642f6531e513febb",
+  "toolchain": {
+    "pysr_version": "2.7.3",
+    "juliacall_version": "0.9.36",
+    "julia_version": "1.11.9",
+    "symbolic_regression_jl_version": "2.7.2"
+  },
+  "lake_root_digest": "52c8dcadc0127d821dd6d27d87139f6067e9f538e26da45ccca41defb877752c",
+  "csv_sha256": "e763bb2c08b5abd75954cb579b766710276fa076cdadace1eff7f03d4099119e",
+  "counts": {
+    "n_fit": 3810,
+    "n_transfer": 1654
+  },
+  "optimizer_seed_shared_across_all_101_fits": 1000,
+  "equation": "(log10_a / 0.68302184) + 2.5602725",
+  "sympy_expr": "log10_a/0.68302184 + 2.5602725",
+  "complexity": 5,
+  "r2_fit_weighted": 0.990646,
+  "r2_transfer_weighted_S0": 0.988561,
+  "expression_analysis": {
+    "valid": true,
+    "simplified_expr": "1.46408202701103*log10_a + 2.5602725",
+    "used_features": [
+      "log10_a"
+    ],
+    "nuisance_used": [],
+    "unexpected_used": [],
+    "missing_expected": [
+      "log10_M_star"
+    ],
+    "is_affine": true,
+    "extracted_slopes": {
+      "log10_a": 1.464082
+    },
+    "slopes_within_tolerance": false,
+    "classification": "incomplete_missing_active_feature"
+  },
+  "H_pre_sha256": "00c36188bc79ef5962bf249c41a6e0727424dd9b856ebb351e0c180b7c7194a6",
+  "H_post_sha256": "00c36188bc79ef5962bf249c41a6e0727424dd9b856ebb351e0c180b7c7194a6",
+  "freeze_proof_ok": true,
+  "readonly_scorer_access_log": {
+    "scored_utc": "2026-12-30T20:37:14.553007+00:00",
+    "artifact_path": "C:\\Users\\timot\\Downloads\\Science\\src\\Unification\\vol18\\runs\\symbolic_controls\\C3_Kepler_Exoplanets__e9eee3f14429.pre_freeze.state.json",
+    "loaded_sha256": "00c36188bc79ef5962bf249c41a6e0727424dd9b856ebb351e0c180b7c7194a6",
+    "expected_h_pre_sha256": "00c36188bc79ef5962bf249c41a6e0727424dd9b856ebb351e0c180b7c7194a6",
+    "verified_before_eval": true
+  },
+  "scramble_null": {
+    "algorithm": "permute_whole_host_vectors_within_multiplicity_strata_fit_only",
+    "reps": 100,
+    "model_domain_failures_ranked_last": 0,
+    "b_null_ge_real": 0,
+    "strict_b_eq_zero_pass": true,
+    "p_value": 0.009901,
+    "top_null_r2": 0.197075,
+    "top_null_margin": 0.791486,
+    "null_criteria_1_to_3_acceptances": 0,
+    "null_acceptance_rate": 0.0,
+    "null_abstention_rate": 1.0
+  },
+  "verdict": "FAIL"
+}

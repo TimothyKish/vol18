@@ -1,0 +1,37 @@
+{
+  "lake": "C1_Cepheid_Leavitt_Control",
+  "role": "Symbolic recovery primary control C1 \u2014 Gaia DR3 Fundamental Cepheids (Wesenheit W_G) with two pre-registered nuisance features",
+  "source_lake": "lakes_vectorpull/P1b_Gaia_Cepheids_Wesenheit/lake/sealed/P1b_lake.csv",
+  "source_root_digest": "5aa9c0e98716eec815ab2f21600b990ef6d4772131cf60841ec88f176c48054f",
+  "source_csv_sha256": "0db94b1b8357ac4866820fd73d5d1d8f978d6835486fa7aad0e93fe3144e6baa",
+  "features_X": [
+    "log10_P",
+    "nuis_1",
+    "nuis_2"
+  ],
+  "target_y": "abs_W_G",
+  "nuisance_seed": 10101,
+  "split_recipe": "Deterministic SHA-256 on source_id ('SYMBOLIC_CTRL_C1_SPLIT:' + source_id)[:8] % 100 < 70 -> fit else transfer",
+  "unit_of_independence": "source_id (star)",
+  "counts": {
+    "total": 577,
+    "fit": 412,
+    "transfer": 165
+  },
+  "partition_hashes": {
+    "fit_ids_sha256": "e39d6417a6cf4c49810332cc57b08c4a9dd548224b9ed3c06f58d40419a130fd",
+    "transfer_ids_sha256": "487efaf582a0c54babec534415cc2e603b1720d552bcbf9808265da1b1cc0119"
+  },
+  "fit_affine_baseline_diagnostic": {
+    "n_fit": 412,
+    "intercept": -2.554456,
+    "coefficients": {
+      "log10_P": -3.391815,
+      "nuis_1": -0.000344,
+      "nuis_2": 0.037679
+    },
+    "r2_fit_ols": 0.677601,
+    "note": "Fit-partition affine diagnostic only; cannot select, rescue, or retune symbolic regression."
+  },
+  "built_utc": "2026-12-15T03:50:12.714695+00:00"
+}

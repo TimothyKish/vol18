@@ -1,0 +1,10 @@
+{
+  "timestamp_utc": "2026-12-30T19:10:18.772508+00:00",
+  "target_id": "hubble_tension_residual",
+  "action": "fetch_pantheon_plus",
+  "status": "REFUSED_NO_SCIENCE_AUTHORIZATION",
+  "declaration_sealed": true,
+  "doi": "10.5281/zenodo.MASKED-TEST-ONLY",
+  "science_magnitude_access_authorized": false,
+  "reason": "Ingestion blocked: masked-study DOI does not authorize supernova magnitude access. Requires explicit science_magnitude_access_authorized == true."
+}

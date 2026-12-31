@@ -1,0 +1,43 @@
+{
+  "executed_utc": "2026-12-18T21:11:18.568525+00:00",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "scope_limit": "CrossHair+Z3 verifies pure-Python glue logic (contracts, gating predicates, parsers, routing). It does NOT verify external NumPy/SciPy/Julia/PySR numerical kernels.",
+  "versions": {
+    "python": "3.14.5",
+    "crosshair_tool": "0.0.118",
+    "z3_solver": "5.5.0.0"
+  },
+  "fixture_hashes": {
+    "crosshair_shakeout.py": "165e0e4e65d289cdfb6df4330a73ce6a48dc943ac8873c7c9578a541af2c327a"
+  },
+  "crosshair_known_good_pass": true,
+  "crosshair_known_bad_caught": true,
+  "pastalean_status": "UNSUPPORTED_ON_NATIVE_WINDOWS (PE/COFF 65535-symbol export cap + Unix-only resource module)",
+  "windows_native_shakeout_passed": true,
+  "details": {
+    "crosshair_good": {
+      "cmd": [
+        "C:\\Users\\timot\\AppData\\Local\\Python\\pythoncore-3.14-64\\python.exe",
+        "-m",
+        "crosshair",
+        "check",
+        "crosshair_shakeout.bounded_ratio"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    "crosshair_bad": {
+      "cmd": [
+        "C:\\Users\\timot\\AppData\\Local\\Python\\pythoncore-3.14-64\\python.exe",
+        "-m",
+        "crosshair",
+        "check",
+        "crosshair_shakeout.buggy_nonneg_diff"
+      ],
+      "returncode": 1,
+      "stdout": "C:\\Users\\timot\\Downloads\\Science\\src\\Unification\\vol17\\tools\\verify_shakeout\\crosshair_shakeout.py:18: error: false when calling buggy_nonneg_diff(-1, 0) (which returns -1)",
+      "stderr": ""
+    }
+  }
+}

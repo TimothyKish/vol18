@@ -1,0 +1,29 @@
+{
+  "target_id": "Astra_K3_Kepler_Transit_Clock",
+  "frozen_config_sha256": "f522c58494184e0aeecaa59186b6a72f2231227204b4f4dbeb5ed8587df3b391",
+  "raw_lake_path": "lakes_vectorpull\\fleet\\Astra_K3_Kepler_Transit_Clock\\raw\\Astra_K3_Kepler_Transit_Clock_raw.csv",
+  "raw_lake_sha256": "eecf21bda81a4b8f2558415851bdf149139ffbcbfffd561b49f2f2ba30b99aff",
+  "scalarize_spec": {
+    "target_col": "ln_dur_ratio",
+    "features": [
+      "ln_per_ratio",
+      "nuis_1",
+      "nuis_2"
+    ],
+    "group_col": "kepid",
+    "cuts": "KOI DR25 CONFIRMED/CANDIDATE, near-central b<0.5",
+    "split": "distinct Kepler hosts"
+  },
+  "baseline": {
+    "type": "frozen",
+    "formula": "equal durations for near-central planets",
+    "transmission_fraction_required": false
+  },
+  "null_spec": {
+    "method": "disjoint_matched_pairs_swap_within_strata",
+    "n_reps": 100,
+    "strict_b": 0
+  },
+  "budget_family": "known_validation",
+  "scoring_authorized": false
+}

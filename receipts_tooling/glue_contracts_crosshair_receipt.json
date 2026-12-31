@@ -1,0 +1,47 @@
+{
+  "executed_utc": "2026-12-18T21:28:49.806375+00:00",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "method_limit": "Bounded SMT symbolic counterexample search (per_condition_timeout=15s). Exit 0 means no counterexample was found within the timeout; it is not an unbounded proof like Lean 4. Covers pure-Python glue logic only (excludes NumPy/SciPy/Julia/PySR kernels).",
+  "versions": {
+    "python": "3.14.5",
+    "crosshair_tool": "0.0.118",
+    "z3_solver": "5.5.0.0"
+  },
+  "source_file": "tools/verify_shakeout/glue_contracts.py",
+  "source_sha256": "5c3ff0f5a6d6b4677fdec8f697c9b463000d366123a70400406dfbb5cc1fce62",
+  "all_targets_passed": true,
+  "results": [
+    {
+      "target": "glue_contracts.blocking_gate_flags",
+      "cmd": [
+        "C:\\Users\\timot\\AppData\\Local\\Python\\pythoncore-3.14-64\\python.exe",
+        "-m",
+        "crosshair",
+        "check",
+        "--per_condition_timeout",
+        "15",
+        "glue_contracts.blocking_gate_flags"
+      ],
+      "returncode": 0,
+      "passed_no_counterexample": true,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "target": "glue_contracts.strict_rank_gate_verdict",
+      "cmd": [
+        "C:\\Users\\timot\\AppData\\Local\\Python\\pythoncore-3.14-64\\python.exe",
+        "-m",
+        "crosshair",
+        "check",
+        "--per_condition_timeout",
+        "15",
+        "glue_contracts.strict_rank_gate_verdict"
+      ],
+      "returncode": 0,
+      "passed_no_counterexample": true,
+      "stdout": "",
+      "stderr": ""
+    }
+  ]
+}

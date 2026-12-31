@@ -1,0 +1,28 @@
+{
+  "timestamp_utc": "2026-12-31T01:20:22.527796+00:00",
+  "count": 20,
+  "frame_sealed": false,
+  "scoring_authorized": false,
+  "configs": {
+    "C3_Peel": "4f589b35ec81f57d14f56897cff389fc5427ddf06b50564e845416ad13c18dfb",
+    "WD_Mass_Radius": "d9f0a02e41c30941fedc1f42fd44b8b816ef23767c5cae214d4aa6e78ed9805e",
+    "Mass_Luminosity_DEBCat": "3f520c1f1ad1e24d4a56a1170858ed48636c87a3397c518a74912cf031fc7d82",
+    "Mondy_K1_Fundamental_Plane": "bbc1fa5af1b4fbe079ef6daabf0936adf566a1b50a77842484d29bc395d6ec14",
+    "Mondy_K2_Nuclear_Charge_Radii": "29c3d092bd6b6a40ec31b08add5b06cf545955933bbab76b9aeddd4b68c1b7c1",
+    "Mondy_K3_Leavitt_Metallicity": "3dde652c4ffd10d771298d447c49d24fb2e1231802011dfac6efc0f90953ee9b",
+    "Astra_K1_HARPS_Dry_O2": "7f6310b413540b71f01467ff7967979487da671f92dd9d7ee795a4a6b4726597",
+    "Astra_K2_HARPS_Velocity_Frame": "59de1870898025991892709a5a0eaa9069b4cd2cc1a458638819a143ad14b7bb",
+    "Astra_K3_Kepler_Transit_Clock": "f522c58494184e0aeecaa59186b6a72f2231227204b4f4dbeb5ed8587df3b391",
+    "Mondy_U2_Binary_Pulsar_Decay": "d7be9c5b700c0ee748a4bfcf9f4ebadb8ef4a2f97d319d9684fc669e6513d419",
+    "Astra_U2_HARPS_Chromatic_Velocity": "2a95b61daf2aa2a021a395bc0056387529da1b3178ded642bcf9840234c6be1a",
+    "RA_Nuclear_Binding_AME2020": "6bfb08a8e3d66580a1197adfb28a347f38565495763ac78164258d24c862ea66",
+    "Pulsar_Braking_Index_ATNF": "677b77d4a18598ae4ead89620c476facd2526151df34ea5af5fdd8f2bed50df6",
+    "Exoplanet_Radius_Valley": "87deac2fe598c2a0dc160281d316e098201fecd0d5b3e9f8c767ccab0d11f7f1",
+    "RB_Rotation_Curve_External": "7bb4295816ac244e9485e135291631c751c0f04ba3177ac6c393e93d8a5077c6",
+    "D1_Exoplanet_Spacing": "6014c3d0fba2dbcac9612fcef7fc3d20e4c2da9f8d106af27424def6419c4151",
+    "Mondy_U1_Fine_Structure_Alpha": "77f874e66ab1d719a8b0264eb56f0d7dfba69b62ccdeafcc7ace8b2cfdcf91d1",
+    "Mondy_U3_Fundamental_Metallicity": "3c5631b8a05f90f15eb2dcdb2ae0e8f97a4912cca287943d9a2d917ccb0c9650",
+    "Astra_U1_HARPS_Surface_Water": "18f38c6a42c902d1befa5d9d38d3660e06a2c8e8313523efe71ec653d0ffb51e",
+    "Astra_U3_Kepler_Transit_Asymmetry": "df2552e19203e9ea6d0b5c51ccf29e4d3c4857efe9f8a8c8e9385da92afa515b"
+  }
+}

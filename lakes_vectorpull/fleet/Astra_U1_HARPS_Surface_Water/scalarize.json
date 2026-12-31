@@ -1,0 +1,30 @@
+{
+  "target_id": "Astra_U1_HARPS_Surface_Water",
+  "frozen_config_sha256": "18f38c6a42c902d1befa5d9d38d3660e06a2c8e8313523efe71ec653d0ffb51e",
+  "raw_lake_path": "lakes_vectorpull\\fleet\\Astra_U1_HARPS_Surface_Water\\raw\\Astra_U1_HARPS_Surface_Water_eso_obscore.csv",
+  "raw_lake_sha256": "e90d75f0a874f61a4eae3e0a4e1787c3fcb324fa7c36fd1ec2d3c9d491834ebe",
+  "scalarize_spec": {
+    "target_col": "ln_tau_H2O_resid",
+    "features": [
+      "ln_surface_vapour",
+      "nuis_1",
+      "nuis_2"
+    ],
+    "group_col": "target_name",
+    "cuts": "HARPS S1D, SNR>=50, disjoint sample from K1/K2",
+    "split": "held-out year"
+  },
+  "baseline": {
+    "type": "frozen",
+    "formula": "water optical depth scales with airmass X alone within a star",
+    "transmission_fraction_required": false
+  },
+  "null_spec": {
+    "method": "disjoint_matched_pairs_swap_within_strata",
+    "n_reps": 250,
+    "strict_b": 0,
+    "remeasure_empirical_fpr": true
+  },
+  "budget_family": "discovery_unknown",
+  "scoring_authorized": false
+}

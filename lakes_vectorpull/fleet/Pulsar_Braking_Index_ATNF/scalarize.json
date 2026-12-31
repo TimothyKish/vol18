@@ -1,0 +1,31 @@
+{
+  "target_id": "Pulsar_Braking_Index_ATNF",
+  "frozen_config_sha256": "677b77d4a18598ae4ead89620c476facd2526151df34ea5af5fdd8f2bed50df6",
+  "raw_lake_path": "lakes_vectorpull\\fleet\\Pulsar_Braking_Index_ATNF\\raw\\Pulsar_Braking_Index_ATNF_psrcat.db",
+  "raw_lake_sha256": "bac32471fef3e60cfd734f1db85503a9bd0a565018cb98edff54475f87eb642f",
+  "scalarize_spec": {
+    "target_col": "braking_index_resid",
+    "features": [
+      "P0",
+      "P1",
+      "BSurf",
+      "Age"
+    ],
+    "group_col": "PSRJ",
+    "cuts": "ATNF pulsars with measured F0, F1, F2",
+    "split": "70/30 hash split"
+  },
+  "baseline": {
+    "type": "frozen",
+    "formula": "nudot ~ -nu^3 (n = 3)",
+    "transmission_fraction_required": false
+  },
+  "null_spec": {
+    "method": "permute_rows_within_fit_only",
+    "n_reps": 250,
+    "strict_b": 0,
+    "remeasure_empirical_fpr": true
+  },
+  "budget_family": "discovery_unknown",
+  "scoring_authorized": false
+}

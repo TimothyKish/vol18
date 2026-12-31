@@ -1,0 +1,30 @@
+{
+  "target_id": "D1_Exoplanet_Spacing",
+  "frozen_config_sha256": "6014c3d0fba2dbcac9612fcef7fc3d20e4c2da9f8d106af27424def6419c4151",
+  "raw_lake_path": "lakes_vectorpull\\fleet\\D1_Exoplanet_Spacing\\raw\\D1_Exoplanet_Spacing_raw.csv",
+  "raw_lake_sha256": "24cd4427d15005b969fc3fc26d9088437ab11f8ae932a2d5355c79beaf28ad35",
+  "scalarize_spec": {
+    "target_col": "second_diff_logP",
+    "features": [
+      "logP_mid",
+      "st_mass",
+      "multiplicity"
+    ],
+    "group_col": "hostname",
+    "cuts": "multi-planet hosts with >=3 planets",
+    "split": "70/30 grouped by hostname"
+  },
+  "baseline": {
+    "type": "frozen",
+    "formula": "affine log-period (cancelled by 2nd difference)",
+    "transmission_fraction_required": false
+  },
+  "null_spec": {
+    "method": "detection_aware_period_scramble",
+    "n_reps": 250,
+    "strict_b": 0,
+    "remeasure_empirical_fpr": true
+  },
+  "budget_family": "discovery_unknown",
+  "scoring_authorized": false
+}

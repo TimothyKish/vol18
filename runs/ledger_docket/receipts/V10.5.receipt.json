@@ -1,0 +1,30 @@
+{
+  "timestamp_utc": "2026-12-30T23:00:17.930635+00:00",
+  "ledger_id": "V10.5",
+  "frozen_routing_sha256": "49b82917502109518be523661888d922c3a8146908009b234c02e55b70cdd8e6",
+  "route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT",
+  "backing_mode": "lake_backed",
+  "lake_refs_verified": [
+    {
+      "rel_path": "H-Series/H1_CERN/lake/h1_cern_lhc_promoted.jsonl",
+      "actual_sha256": "04c52066720476a74956380ea452121a697061085076449417865c252a25bcdc",
+      "expected_sha256": "04c52066720476a74956380ea452121a697061085076449417865c252a25bcdc",
+      "sha256_match": true,
+      "actual_lines": 100000,
+      "expected_rows": 100000
+    },
+    {
+      "rel_path": "lakes/inputs_promoted/h1_cern_lhc_promoted.jsonl",
+      "actual_sha256": "04c52066720476a74956380ea452121a697061085076449417865c252a25bcdc",
+      "expected_sha256": "04c52066720476a74956380ea452121a697061085076449417865c252a25bcdc",
+      "sha256_match": true,
+      "actual_lines": 100000,
+      "expected_rows": 100000
+    }
+  ],
+  "lake_refs_mismatched": [],
+  "lake_refs_missing": [],
+  "terminal_verdict": "LAKE_CHECKED",
+  "note": "Old-programme empirical/coincidence row routed to non-Lean audit; firewalled from Vector Pull.",
+  "receipt_sha256": "62901fe76c580d60a1b0dfe6eb0f00a3c484b76e25b009dd477a8fd35e7bdd26"
+}

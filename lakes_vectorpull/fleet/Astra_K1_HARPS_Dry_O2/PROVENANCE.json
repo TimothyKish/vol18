@@ -1,0 +1,92 @@
+{
+  "timestamp_utc": "2026-12-31T00:57:05.599138+00:00",
+  "target_id": "Astra_K1_HARPS_Dry_O2",
+  "am_id": "AM-SLATE-01-R2-K1",
+  "budget_family": "known_validation",
+  "frozen_config_sha256": "7f6310b413540b71f01467ff7967979487da671f92dd9d7ee795a4a6b4726597",
+  "declared_endpoint": "https://archive.eso.org/tap_obs/sync",
+  "declared_query": "SELECT TOP 200 dp_id, target_name, s_ra, s_dec, t_min, t_exptime, snr, access_url FROM ivoa.ObsCore WHERE obs_collection = 'HARPS' AND dataproduct_type = 'spectrum' AND snr >= 50",
+  "allow_unverified_ssl": true,
+  "raw_lake_path": "lakes_vectorpull\\fleet\\Astra_K1_HARPS_Dry_O2\\raw\\Astra_K1_HARPS_Dry_O2_eso_obscore.csv",
+  "raw_lake_bytes": 34158,
+  "raw_lake_sha256": "e90d75f0a874f61a4eae3e0a4e1787c3fcb324fa7c36fd1ec2d3c9d491834ebe",
+  "raw_columns": [
+    "dp_id",
+    "target_name",
+    "s_ra",
+    "s_dec",
+    "t_min",
+    "t_exptime",
+    "snr",
+    "access_url"
+  ],
+  "row_count": 200,
+  "fits_spectra_downloaded": 10,
+  "fits_manifest": [
+    {
+      "dp_id": "ADP.2022-01-26T01:03:07.064",
+      "path": "lakes_vectorpull\\fleet\\Astra_K1_HARPS_Dry_O2\\raw\\fits_spectra\\ADP.2022-01-26T01_03_07.064.fits",
+      "bytes": 5598,
+      "sha256": "011855f667c86d30b0ff860da79c387c2dce537465bb522acb017ad327cfe076"
+    },
+    {
+      "dp_id": "ADP.2014-09-29T13:27:13.397",
+      "path": "lakes_vectorpull\\fleet\\Astra_K1_HARPS_Dry_O2\\raw\\fits_spectra\\ADP.2014-09-29T13_27_13.397.fits",
+      "bytes": 6195,
+      "sha256": "0884a5004a69084af52035338e40c341c870ee7f0cc22459b308fb282580f69c"
+    },
+    {
+      "dp_id": "ADP.2014-09-29T13:27:17.630",
+      "path": "lakes_vectorpull\\fleet\\Astra_K1_HARPS_Dry_O2\\raw\\fits_spectra\\ADP.2014-09-29T13_27_17.630.fits",
+      "bytes": 6195,
+      "sha256": "e3343bdefc0b12e5f853d207a9751d467e5bb3c03987c7fe77a6b42896f784ae"
+    },
+    {
+      "dp_id": "ADP.2014-09-29T13:27:00.867",
+      "path": "lakes_vectorpull\\fleet\\Astra_K1_HARPS_Dry_O2\\raw\\fits_spectra\\ADP.2014-09-29T13_27_00.867.fits",
+      "bytes": 6195,
+      "sha256": "300eea718beb0d65704073c1d4d1dd7da2dfc404fb88c55b37718b7d6e399aad"
+    },
+    {
+      "dp_id": "ADP.2014-09-29T13:27:10.917",
+      "path": "lakes_vectorpull\\fleet\\Astra_K1_HARPS_Dry_O2\\raw\\fits_spectra\\ADP.2014-09-29T13_27_10.917.fits",
+      "bytes": 6195,
+      "sha256": "4206a5fcd9d93e56f3f6c843a015dc02a125c9f3d43171ac7fd5c1814b10ee87"
+    },
+    {
+      "dp_id": "ADP.2014-09-29T13:27:08.873",
+      "path": "lakes_vectorpull\\fleet\\Astra_K1_HARPS_Dry_O2\\raw\\fits_spectra\\ADP.2014-09-29T13_27_08.873.fits",
+      "bytes": 6195,
+      "sha256": "9860bc93629ef9fc14467c02a2c59a2e509f733b859cd972980367e45800f862"
+    },
+    {
+      "dp_id": "ADP.2014-09-29T13:27:18.870",
+      "path": "lakes_vectorpull\\fleet\\Astra_K1_HARPS_Dry_O2\\raw\\fits_spectra\\ADP.2014-09-29T13_27_18.870.fits",
+      "bytes": 6195,
+      "sha256": "cff0ecb14ae8cb53c98038662670b05d56c6b9beee865fa7970aa5ad97967372"
+    },
+    {
+      "dp_id": "ADP.2014-09-29T13:27:15.613",
+      "path": "lakes_vectorpull\\fleet\\Astra_K1_HARPS_Dry_O2\\raw\\fits_spectra\\ADP.2014-09-29T13_27_15.613.fits",
+      "bytes": 6195,
+      "sha256": "8fdce336e126e71b27ba8024361ad08f5bec92649fa0afc5e5f32aed82bc6e78"
+    },
+    {
+      "dp_id": "ADP.2014-09-29T13:27:11.227",
+      "path": "lakes_vectorpull\\fleet\\Astra_K1_HARPS_Dry_O2\\raw\\fits_spectra\\ADP.2014-09-29T13_27_11.227.fits",
+      "bytes": 6195,
+      "sha256": "bd1c1bdb8ac2e962cde478ce6a8ee6ae22b2f23a8ae0d0025a7fc35da51dc4dd"
+    },
+    {
+      "dp_id": "ADP.2014-09-29T13:27:00.980",
+      "path": "lakes_vectorpull\\fleet\\Astra_K1_HARPS_Dry_O2\\raw\\fits_spectra\\ADP.2014-09-29T13_27_00.980.fits",
+      "bytes": 6195,
+      "sha256": "2b5407bb29143f3dfa8219dbc127adfa01ed36200d325afc31d93d5f5d810f00"
+    }
+  ],
+  "scalarize_json_path": "lakes_vectorpull\\fleet\\Astra_K1_HARPS_Dry_O2\\scalarize.json",
+  "scalarize_json_sha256": "72ea0e671755a1e7a98e725849feec93157cc6f9d18c58aa7e12c8bea86d7f74",
+  "plumbing_ok": true,
+  "scoring_executed": false,
+  "elapsed_seconds": 11.13
+}

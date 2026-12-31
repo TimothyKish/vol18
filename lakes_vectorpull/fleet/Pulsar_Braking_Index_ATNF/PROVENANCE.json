@@ -1,0 +1,24 @@
+{
+  "timestamp_utc": "2026-12-31T01:12:52.781320+00:00",
+  "target_id": "Pulsar_Braking_Index_ATNF",
+  "am_id": "AM-V18-PBI",
+  "budget_family": "discovery_unknown",
+  "frozen_config_sha256": "677b77d4a18598ae4ead89620c476facd2526151df34ea5af5fdd8f2bed50df6",
+  "declared_endpoint": "https://www.atnf.csiro.au/research/pulsar/psrcat/downloads/psrcat_pkg.tar.gz",
+  "declared_query": "GET https://www.atnf.csiro.au/research/pulsar/psrcat/downloads/psrcat_pkg.tar.gz -> psrcat.db",
+  "allow_unverified_ssl": true,
+  "raw_lake_path": "lakes_vectorpull\\fleet\\Pulsar_Braking_Index_ATNF\\raw\\Pulsar_Braking_Index_ATNF_psrcat.db",
+  "raw_lake_bytes": 10548603,
+  "raw_lake_sha256": "bac32471fef3e60cfd734f1db85503a9bd0a565018cb98edff54475f87eb642f",
+  "raw_columns": [
+    "ATNF_psrcat_db_records"
+  ],
+  "row_count": 5032,
+  "fits_spectra_downloaded": 0,
+  "fits_manifest": [],
+  "scalarize_json_path": "lakes_vectorpull\\fleet\\Pulsar_Braking_Index_ATNF\\scalarize.json",
+  "scalarize_json_sha256": "36cd89a3363c15bd980acc177616d7e610cddcbb4b11438e2b3eafeba56983d8",
+  "plumbing_ok": true,
+  "scoring_executed": false,
+  "elapsed_seconds": 3.27
+}

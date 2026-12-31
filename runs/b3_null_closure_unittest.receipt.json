@@ -1,0 +1,48 @@
+{
+  "executed_utc": "2026-12-17T00:27:24.957608+00:00",
+  "config_sha256": "bfee806155478a11a8b49152c78e6c4986b955e97ce74690848cc9a52a360813",
+  "all_b3_closure_tests_passed": true,
+  "c3_fixture_2_2_3_plus_transfer": {
+    "forced_swap_seed": 3,
+    "swapped_y_vector": [
+      20.0,
+      21.0,
+      10.0,
+      11.0,
+      30.0,
+      31.0,
+      32.0
+    ],
+    "both_length2_vectors_moved_intact": true,
+    "length3_singleton_stayed_fixed": true,
+    "x_and_transfer_hashes_invariant": true,
+    "x_fit_sha256": "0466622eace68af7d4f9787ec90f8a9804147e6d81f6d65b5e43fe94c677b839",
+    "transfer_x_sha256": "bd802c91b06b4a0925c447c057ab918b1a3bbdbbdbcbc385a4fed47aaa6176e8",
+    "transfer_y_sha256": "4bce84b5b10a9bdd76cced95ec982352c680e1126477d8e68c55880d49cd0cde"
+  },
+  "strict_b0_tie_rejection": {
+    "s0": 0.8,
+    "null_scores": [
+      0.1,
+      0.8,
+      0.25
+    ],
+    "result": {
+      "b_null_ge_real": 1,
+      "strict_b_eq_zero_pass": false,
+      "p_value": 0.5,
+      "top_null_r2": 0.8,
+      "top_null_margin": 0.0
+    },
+    "tied_score_fails_strict_b0": true
+  },
+  "model_domain_failure_ranking": {
+    "r2_on_nan_prediction": "-inf",
+    "ranks_last_not_discarded": true
+  },
+  "c4_row_permutation_bijection": {
+    "fit_response_id_bijection_verified": true,
+    "non_identity_permutation_verified": true,
+    "transfer_ids_sha256_invariant": "1277038d9ef1a2627586eb811e18dd00b01229fbde28a937fe0e388285a2d59e"
+  }
+}

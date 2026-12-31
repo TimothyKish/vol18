@@ -1,0 +1,9 @@
+{
+  "timestamp_utc": "2026-12-30T23:00:21.702115+00:00",
+  "ledger_id": "PMUON.1",
+  "frozen_routing_sha256": "49b82917502109518be523661888d922c3a8146908009b234c02e55b70cdd8e6",
+  "route": "FIREWALLED_NARRATIVE",
+  "terminal_verdict": "FIREWALLED",
+  "note": "Analogy/narrative row firewalled per AM-V18-03; logged once, never cited as a result.",
+  "receipt_sha256": "4e2af89b4b2df72340ec94289d90000e8d429b6c5749c73a887bc213ac425c22"
+}

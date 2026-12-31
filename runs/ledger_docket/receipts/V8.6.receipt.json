@@ -1,0 +1,54 @@
+{
+  "timestamp_utc": "2026-12-30T23:00:17.683114+00:00",
+  "ledger_id": "V8.6",
+  "frozen_routing_sha256": "49b82917502109518be523661888d922c3a8146908009b234c02e55b70cdd8e6",
+  "route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT",
+  "backing_mode": "lake_backed",
+  "lake_refs_verified": [
+    {
+      "rel_path": "P-Series/P2_OrbitalRadius/lake/p2_orbital_radius_promoted.jsonl",
+      "actual_sha256": "e0561a66d037622f4510beb0b85fd28faf7c5ee6d5cad910323e24299f9a9a5b",
+      "expected_sha256": "e0561a66d037622f4510beb0b85fd28faf7c5ee6d5cad910323e24299f9a9a5b",
+      "sha256_match": true,
+      "actual_lines": 5843,
+      "expected_rows": 5843
+    },
+    {
+      "rel_path": "P-Series/P3_PlanetMass/lake/p3_planet_mass_promoted.jsonl",
+      "actual_sha256": "f218266197cb1b55c805b7a4b13b4f58c60019b297c077cf394a7d5441d7230c",
+      "expected_sha256": "f218266197cb1b55c805b7a4b13b4f58c60019b297c077cf394a7d5441d7230c",
+      "sha256_match": true,
+      "actual_lines": 6127,
+      "expected_rows": 6127
+    },
+    {
+      "rel_path": "lakes/inputs_promoted/p2_orbital_radius_promoted.jsonl",
+      "actual_sha256": "e0561a66d037622f4510beb0b85fd28faf7c5ee6d5cad910323e24299f9a9a5b",
+      "expected_sha256": "e0561a66d037622f4510beb0b85fd28faf7c5ee6d5cad910323e24299f9a9a5b",
+      "sha256_match": true,
+      "actual_lines": 5843,
+      "expected_rows": 5843
+    },
+    {
+      "rel_path": "lakes/inputs_promoted/p3_planet_mass_promoted.jsonl",
+      "actual_sha256": "f218266197cb1b55c805b7a4b13b4f58c60019b297c077cf394a7d5441d7230c",
+      "expected_sha256": "f218266197cb1b55c805b7a4b13b4f58c60019b297c077cf394a7d5441d7230c",
+      "sha256_match": true,
+      "actual_lines": 6127,
+      "expected_rows": 6127
+    },
+    {
+      "rel_path": "lakes_kishlattice/inputs_promoted/p2_orbital_radius_promoted.jsonl",
+      "actual_sha256": "e0561a66d037622f4510beb0b85fd28faf7c5ee6d5cad910323e24299f9a9a5b",
+      "expected_sha256": "e0561a66d037622f4510beb0b85fd28faf7c5ee6d5cad910323e24299f9a9a5b",
+      "sha256_match": true,
+      "actual_lines": 5843,
+      "expected_rows": 5843
+    }
+  ],
+  "lake_refs_mismatched": [],
+  "lake_refs_missing": [],
+  "terminal_verdict": "LAKE_CHECKED",
+  "note": "Old-programme empirical/coincidence row routed to non-Lean audit; firewalled from Vector Pull.",
+  "receipt_sha256": "266f77937b2ad8dd66d8b7315c83e38d4c4b65e38ace0ac88fb38fd7a9368b12"
+}

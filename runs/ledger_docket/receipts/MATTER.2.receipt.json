@@ -1,0 +1,86 @@
+{
+  "timestamp_utc": "2026-12-30T23:00:21.972874+00:00",
+  "ledger_id": "MATTER.2",
+  "frozen_routing_sha256": "49b82917502109518be523661888d922c3a8146908009b234c02e55b70cdd8e6",
+  "route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT",
+  "backing_mode": "lake_backed",
+  "lake_refs_verified": [
+    {
+      "rel_path": "E-Series/s12_geomagnetic_probe/lake/promoted/L_igrf_promoted.jsonl",
+      "actual_sha256": "792af51930b983c2a020092eca6eef7837e36bfd349607b504c10345f999fd4b",
+      "expected_sha256": "792af51930b983c2a020092eca6eef7837e36bfd349607b504c10345f999fd4b",
+      "sha256_match": true,
+      "actual_lines": 195,
+      "expected_rows": 195
+    },
+    {
+      "rel_path": "E-Series/s15_electron_beta/lake/promoted/L_beta_decay_promoted.jsonl",
+      "actual_sha256": "90ec7abc2b538f810c88d9d9cdbd709f2b364906f8f47270583d8b636d3a80fb",
+      "expected_sha256": "90ec7abc2b538f810c88d9d9cdbd709f2b364906f8f47270583d8b636d3a80fb",
+      "sha256_match": true,
+      "actual_lines": 40210,
+      "expected_rows": 40210
+    },
+    {
+      "rel_path": "E-Series/s16_electron_fermi_extended/lake/promoted/L_fermi_extended_promoted.jsonl",
+      "actual_sha256": "e5bbf2fcb893014c76aeb802f0dfe937444ed51ed92acc4a7eae47a7bdbefa98",
+      "expected_sha256": "e5bbf2fcb893014c76aeb802f0dfe937444ed51ed92acc4a7eae47a7bdbefa98",
+      "sha256_match": true,
+      "actual_lines": 72454,
+      "expected_rows": 72454
+    },
+    {
+      "rel_path": "lakes/inputs_promoted/L_arpes_electrons_promoted.jsonl",
+      "actual_sha256": "bad73ba3ac9c5173f7ef1e728b4f398ee8848e1d549b3dccef63030ad520845a",
+      "expected_sha256": "bad73ba3ac9c5173f7ef1e728b4f398ee8848e1d549b3dccef63030ad520845a",
+      "sha256_match": true,
+      "actual_lines": 290767,
+      "expected_rows": 290767
+    },
+    {
+      "rel_path": "lakes/inputs_promoted/L_auger_electrons_promoted.jsonl",
+      "actual_sha256": "2ff10cd4553418f6898de048f350122bdd13fd375e1899b15615400e02cfb65e",
+      "expected_sha256": "2ff10cd4553418f6898de048f350122bdd13fd375e1899b15615400e02cfb65e",
+      "sha256_match": true,
+      "actual_lines": 4364,
+      "expected_rows": 4364
+    },
+    {
+      "rel_path": "lakes/inputs_promoted/L_beta_decay_promoted.jsonl",
+      "actual_sha256": "90ec7abc2b538f810c88d9d9cdbd709f2b364906f8f47270583d8b636d3a80fb",
+      "expected_sha256": "90ec7abc2b538f810c88d9d9cdbd709f2b364906f8f47270583d8b636d3a80fb",
+      "sha256_match": true,
+      "actual_lines": 40210,
+      "expected_rows": 40210
+    },
+    {
+      "rel_path": "lakes/inputs_promoted/L_compton_electrons_promoted.jsonl",
+      "actual_sha256": "aa2841fba003b3fc8d920151b25eed6273088435ab91f738bf7ec5b8fd4df8be",
+      "expected_sha256": "aa2841fba003b3fc8d920151b25eed6273088435ab91f738bf7ec5b8fd4df8be",
+      "sha256_match": true,
+      "actual_lines": 128671,
+      "expected_rows": 128671
+    },
+    {
+      "rel_path": "lakes/inputs_promoted/L_fermi_extended_promoted.jsonl",
+      "actual_sha256": "e5bbf2fcb893014c76aeb802f0dfe937444ed51ed92acc4a7eae47a7bdbefa98",
+      "expected_sha256": "e5bbf2fcb893014c76aeb802f0dfe937444ed51ed92acc4a7eae47a7bdbefa98",
+      "sha256_match": true,
+      "actual_lines": 72454,
+      "expected_rows": 72454
+    },
+    {
+      "rel_path": "lakes/inputs_promoted/L_igrf_promoted.jsonl",
+      "actual_sha256": "05fb1eb97204fc1104981edb09a3f87bdde1608107fb7ab6aecb527e894b57d9",
+      "expected_sha256": "05fb1eb97204fc1104981edb09a3f87bdde1608107fb7ab6aecb527e894b57d9",
+      "sha256_match": true,
+      "actual_lines": 195,
+      "expected_rows": 195
+    }
+  ],
+  "lake_refs_mismatched": [],
+  "lake_refs_missing": [],
+  "terminal_verdict": "LAKE_CHECKED",
+  "note": "Old-programme empirical/coincidence row routed to non-Lean audit; firewalled from Vector Pull.",
+  "receipt_sha256": "bba7151317ff92c4848a4d1bd5d489b755ba2f53a3b3451df5d479f733abf926"
+}

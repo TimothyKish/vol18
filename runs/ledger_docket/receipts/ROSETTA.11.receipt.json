@@ -1,0 +1,9 @@
+{
+  "timestamp_utc": "2026-12-30T23:00:21.684919+00:00",
+  "ledger_id": "ROSETTA.11",
+  "frozen_routing_sha256": "49b82917502109518be523661888d922c3a8146908009b234c02e55b70cdd8e6",
+  "route": "FIREWALLED_NARRATIVE",
+  "terminal_verdict": "FIREWALLED",
+  "note": "Analogy/narrative row firewalled per AM-V18-03; logged once, never cited as a result.",
+  "receipt_sha256": "2b05832c0652b65840a85c13d55f93400c2dc93f695c0d85924c7bf4cab7abb1"
+}

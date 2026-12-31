@@ -1,0 +1,21 @@
+{
+  "timestamp_utc": "2026-12-31T03:35:36.542794+00:00",
+  "ledger_id": "V11.2",
+  "frozen_routing_sha256": "49b82917502109518be523661888d922c3a8146908009b234c02e55b70cdd8e6",
+  "route": "LEAN_4_PROVER",
+  "model": "inkling-2-mini:latest",
+  "lean_target_stub": "lean/Closeout/V11_2.lean",
+  "lean_file_sha256": null,
+  "budget": {
+    "max_strategies": 3,
+    "max_attempts": 15,
+    "max_seconds": 600.0
+  },
+  "strategies_used": 3,
+  "attempts_used": 3,
+  "winning_strategy": null,
+  "elapsed_seconds": 360.28,
+  "terminal_verdict": "UNRESOLVED_WITHIN_BUDGET",
+  "diagnostic": "Ollama error: timed out",
+  "receipt_sha256": "b5debb3d05506c21391edec14cc2b64a8eb7d506e1b4fc4c3bc875e262ce8d9b"
+}

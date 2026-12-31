@@ -1,0 +1,65 @@
+{
+  "lake": "C3_Kepler_Exoplanets",
+  "role": "Symbolic recovery control C3 \u2014 Two-feature Kepler third-law algebraic transformation-recovery fixture (with two nuisance features)",
+  "epistemic_scope_flag": "transformation_recovery_fixture_NOT_independent_geometric_measurement",
+  "epistemic_scope_reason": "98.6% of rows are Transit or Radial Velocity discoveries in NASA Exoplanet Archive pscomppars, where literature pl_orbsmax is computed from pl_orbper and stellar mass via Kepler's third law. Consequently, recovering log10_T = 1.5*log10_a - 0.5*log10_M_star + c validates two-feature symbolic transformation recovery and nuisance rejection, not an independent physical measurement of semi-major axis.",
+  "branch_selected": "primary_two_feature_a3_over_Mstar",
+  "sources": {
+    "period_file": "P-Series/fresh_exoplanets_raw.jsonl",
+    "period_sha256": "70d5a0b8c3b0c6cdd8d3ae56d7d923100d408af8dfd0a9d916a3759c6230f12f",
+    "radius_file": "P-Series/P2_OrbitalRadius/lake/p2_orbital_radius_source.csv",
+    "radius_sha256": "f04b4f5895d44104811dd13998c2b06b8caa591028ccc65cd7028c2f524670b9",
+    "stellar_mass_source": "NASA Exoplanet Archive TAP pscomppars (st_mass, pl_controv_flag == 0)"
+  },
+  "declared_cuts": [
+    "finite positive pl_orbper > 0",
+    "finite positive pl_orbsmax > 0",
+    "finite positive st_mass > 0",
+    "pl_controv_flag == 0 (non-controversial confirmed planets)",
+    "non-empty hostname; unique pl_name"
+  ],
+  "covariance_audit": {
+    "var_log10_a": 0.388505,
+    "var_log10_M_star": 0.034061,
+    "cov_log10_a_M_star": 0.025829,
+    "beta_cov_over_var_x": 0.066483,
+    "reduced_form_implied_slope_1p5_minus_beta_over_2": 1.466759,
+    "reduced_form_population_r2_bound": 0.990353
+  },
+  "features_X": [
+    "log10_a",
+    "log10_M_star",
+    "nuis_1",
+    "nuis_2"
+  ],
+  "target_y": "log10_T",
+  "nuisance_seed": 30303,
+  "split_recipe": "Deterministic SHA-256 on hostname ('SYMBOLIC_CTRL_C3_SPLIT:' + hostname)[:8] % 100 < 70 -> fit else transfer",
+  "unit_of_independence": "hostname (planetary system)",
+  "counts": {
+    "matched_before_controv_and_stmass_cut": 5509,
+    "n_planets": 5464,
+    "n_host_systems": 4045,
+    "fit_planets": 3810,
+    "transfer_planets": 1654,
+    "fit_systems": 2808,
+    "transfer_systems": 1237
+  },
+  "partition_hashes": {
+    "fit_hosts_sha256": "f91c43ce19b4313414854c5dc0c33846a28503d45ffe58af4e07b4dfdb9262ca",
+    "transfer_hosts_sha256": "eba4f2bf55b8e36b2f460af4c417aec7b8b17f2ee54e3515cd40b323d1982a08"
+  },
+  "fit_affine_baseline_diagnostic": {
+    "n_fit": 3810,
+    "intercept": 2.562536,
+    "coefficients": {
+      "log10_a": 1.497916,
+      "log10_M_star": -0.474744,
+      "nuis_1": 0.000582,
+      "nuis_2": -0.000299
+    },
+    "r2_fit_ols": 0.99872,
+    "note": "Fit-partition affine diagnostic only; cannot select, rescue, or retune symbolic regression."
+  },
+  "built_utc": "2026-12-15T03:50:14.799340+00:00"
+}

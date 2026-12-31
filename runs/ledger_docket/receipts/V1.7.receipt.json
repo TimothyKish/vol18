@@ -1,0 +1,13 @@
+{
+  "timestamp_utc": "2026-12-30T22:59:58.662428+00:00",
+  "ledger_id": "V1.7",
+  "frozen_routing_sha256": "49b82917502109518be523661888d922c3a8146908009b234c02e55b70cdd8e6",
+  "route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT",
+  "backing_mode": "non_lake_arithmetic",
+  "lake_refs_verified": [],
+  "lake_refs_mismatched": [],
+  "lake_refs_missing": [],
+  "terminal_verdict": "ALGEBRA_AUDIT_QUEUED",
+  "note": "Old-programme empirical/coincidence row routed to non-Lean audit; firewalled from Vector Pull.",
+  "receipt_sha256": "a424f6db1e916856c41fe946b273eeca95873b34023bdaa770c7a41d73a140cd"
+}

@@ -1,0 +1,21 @@
+{
+  "timestamp_utc": "2026-12-31T07:40:15.725415+00:00",
+  "ledger_id": "VISC.4",
+  "frozen_routing_sha256": "49b82917502109518be523661888d922c3a8146908009b234c02e55b70cdd8e6",
+  "route": "LEAN_4_PROVER",
+  "model": "inkling-2-mini:latest",
+  "lean_target_stub": "lean/Closeout/VISC_4.lean",
+  "lean_file_sha256": null,
+  "budget": {
+    "max_strategies": 3,
+    "max_attempts": 15,
+    "max_seconds": 600.0
+  },
+  "strategies_used": 3,
+  "attempts_used": 3,
+  "winning_strategy": null,
+  "elapsed_seconds": 353.33,
+  "terminal_verdict": "UNRESOLVED_WITHIN_BUDGET",
+  "diagnostic": "Ollama error: timed out",
+  "receipt_sha256": "039f82e23a1eabedbcae2161daade32afc04cedae39d6658baad20e08145a98f"
+}

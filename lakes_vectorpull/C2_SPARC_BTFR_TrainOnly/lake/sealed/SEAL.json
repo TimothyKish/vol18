@@ -1,0 +1,9 @@
+{
+  "lake": "C2_SPARC_BTFR_TrainOnly",
+  "sealed_utc": "2026-12-15T03:50:12.766087+00:00",
+  "root_digest": "1f0f2c5958e298884dddd4102e6fb8067abbe3f4b6c8bc6d3ad5002a7f6c795a",
+  "files": [
+    "C2_btfr_train_lake.csv",
+    "PROVENANCE.json"
+  ]
+}

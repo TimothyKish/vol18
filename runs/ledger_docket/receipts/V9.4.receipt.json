@@ -1,0 +1,46 @@
+{
+  "timestamp_utc": "2026-12-30T23:00:17.705884+00:00",
+  "ledger_id": "V9.4",
+  "frozen_routing_sha256": "49b82917502109518be523661888d922c3a8146908009b234c02e55b70cdd8e6",
+  "route": "NON_LEAN_ALGEBRA_OR_LAKE_AUDIT",
+  "backing_mode": "lake_backed",
+  "lake_refs_verified": [
+    {
+      "rel_path": "lakes/inputs_promoted/g1_galaxy_kinematics_promoted.jsonl",
+      "actual_sha256": "2801a8643e0ed0368934f3c48e930c1bdb8c0d8b72cfa17cf4203e42d62a4826",
+      "expected_sha256": "2801a8643e0ed0368934f3c48e930c1bdb8c0d8b72cfa17cf4203e42d62a4826",
+      "sha256_match": true,
+      "actual_lines": 1843110,
+      "expected_rows": 1843110
+    },
+    {
+      "rel_path": "lakes/inputs_promoted/q4_nuclear_promoted.jsonl",
+      "actual_sha256": "11b7acf7975637b1f3538a4efb20e47c72c454b3f794c2a5f7831aa838055e29",
+      "expected_sha256": "11b7acf7975637b1f3538a4efb20e47c72c454b3f794c2a5f7831aa838055e29",
+      "sha256_match": true,
+      "actual_lines": 43,
+      "expected_rows": 43
+    },
+    {
+      "rel_path": "lakes/inputs_promoted/q5_decay_promoted.jsonl",
+      "actual_sha256": "2792d0eba2647ad89328c61281f0d9ca34f04084d024a0ab32534a7c312795c8",
+      "expected_sha256": "2792d0eba2647ad89328c61281f0d9ca34f04084d024a0ab32534a7c312795c8",
+      "sha256_match": true,
+      "actual_lines": 3205,
+      "expected_rows": 3205
+    },
+    {
+      "rel_path": "lakes_kishlattice/inputs_promoted/g1_galaxy_kinematics_promoted.jsonl",
+      "actual_sha256": "2801a8643e0ed0368934f3c48e930c1bdb8c0d8b72cfa17cf4203e42d62a4826",
+      "expected_sha256": "2801a8643e0ed0368934f3c48e930c1bdb8c0d8b72cfa17cf4203e42d62a4826",
+      "sha256_match": true,
+      "actual_lines": 1843110,
+      "expected_rows": 1843110
+    }
+  ],
+  "lake_refs_mismatched": [],
+  "lake_refs_missing": [],
+  "terminal_verdict": "LAKE_CHECKED",
+  "note": "Old-programme empirical/coincidence row routed to non-Lean audit; firewalled from Vector Pull.",
+  "receipt_sha256": "3d4fac073b1854f4f4a9e1f1a951f983774f2180786dff3d3afe2b235d75a93f"
+}

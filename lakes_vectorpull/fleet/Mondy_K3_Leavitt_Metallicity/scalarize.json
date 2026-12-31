@@ -1,0 +1,28 @@
+{
+  "target_id": "Mondy_K3_Leavitt_Metallicity",
+  "frozen_config_sha256": "3dde652c4ffd10d771298d447c49d24fb2e1231802011dfac6efc0f90953ee9b",
+  "raw_lake_path": "lakes_vectorpull\\fleet\\Mondy_K3_Leavitt_Metallicity\\raw\\Mondy_K3_Leavitt_Metallicity_raw.csv",
+  "raw_lake_sha256": "7d79cbab8a2af7956fcd8316054e04f0477ee2e875aa8d5c37cb360ee3505b20",
+  "scalarize_spec": {
+    "target_col": "abs_W_G",
+    "features": [
+      "pf",
+      "metallicity"
+    ],
+    "group_col": "source_id",
+    "cuts": "Gaia DR3 Cepheids with finite pf and metallicity",
+    "split": "70/30 hash split"
+  },
+  "baseline": {
+    "type": "frozen",
+    "formula": "C1 recovered Leavitt law (-3.406*log10_P - 2.546)",
+    "transmission_fraction_required": false
+  },
+  "null_spec": {
+    "method": "permute_rows_within_fit_only",
+    "n_reps": 100,
+    "strict_b": 0
+  },
+  "budget_family": "known_validation",
+  "scoring_authorized": false
+}

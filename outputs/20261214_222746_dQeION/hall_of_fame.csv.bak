@@ -1,0 +1,3 @@
+Complexity,Loss,Equation
+1,0.044695802,"1.0978583"
+3,1.7763568e-15,"sqrt(x0)"

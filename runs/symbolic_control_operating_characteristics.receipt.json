@@ -1,0 +1,234 @@
+{
+  "executed_utc": "2026-12-17T00:31:19.345605+00:00",
+  "elapsed_sec": 225.8,
+  "config_sha256": "bfee806155478a11a8b49152c78e6c4986b955e97ce74690848cc9a52a360813",
+  "toolchain": {
+    "pysr_version": "2.7.3",
+    "juliacall_version": "0.9.36",
+    "julia_version": "1.11.9",
+    "symbolic_regression_jl_version": "2.7.2"
+  },
+  "paired_seeds": [
+    101,
+    202,
+    303,
+    404
+  ],
+  "pre_declared_gates": {
+    "min_affine_clean_recovery_rate": 0.75,
+    "max_no_signal_false_accept_rate": 0.05
+  },
+  "frozen_budget_rates": {
+    "affine_1d_plus_2nuis": 1.0,
+    "affine_2d_plus_2nuis": 1.0,
+    "grouped_6d_planted": 1.0,
+    "constant_no_signal_false_accept_rate": 0.0,
+    "weak_nonlinear_alt_recovery_rate": 1.0
+  },
+  "operating_characteristics_gate_passed": true,
+  "results": {
+    "frozen_budget_80x25": {
+      "affine_1d_plus_2nuis": {
+        "counts": {
+          "clean_recovery": 4
+        },
+        "trials": [
+          {
+            "seed": 101,
+            "sympy_expr": "x0*(-3.4005525) - 1*2.436752",
+            "complexity": 5,
+            "r2_transfer": 0.945258,
+            "nuisance_used": [],
+            "outcome": "clean_recovery"
+          },
+          {
+            "seed": 202,
+            "sympy_expr": "-3.3433871*x0 - 2.5907156",
+            "complexity": 5,
+            "r2_transfer": 0.937984,
+            "nuisance_used": [],
+            "outcome": "clean_recovery"
+          },
+          {
+            "seed": 303,
+            "sympy_expr": "x0*(-3.4271395) - 1*2.4105372",
+            "complexity": 5,
+            "r2_transfer": 0.956224,
+            "nuisance_used": [],
+            "outcome": "clean_recovery"
+          },
+          {
+            "seed": 404,
+            "sympy_expr": "x0*(-3.2955177) - 1*2.5688303",
+            "complexity": 5,
+            "r2_transfer": 0.949736,
+            "nuisance_used": [],
+            "outcome": "clean_recovery"
+          }
+        ]
+      },
+      "affine_2d_plus_2nuis": {
+        "counts": {
+          "clean_recovery": 4
+        },
+        "trials": [
+          {
+            "seed": 101,
+            "sympy_expr": "(x1*0.34291387 - (x0 - 1*(-1.6704845)))*(-1.4947668)",
+            "complexity": 9,
+            "r2_transfer": 0.998789,
+            "nuisance_used": [],
+            "outcome": "clean_recovery"
+          },
+          {
+            "seed": 202,
+            "sympy_expr": "x0*1.4954708 - (-(-0.49387074)*x1 - 2.4993284)",
+            "complexity": 9,
+            "r2_transfer": 0.998984,
+            "nuisance_used": [],
+            "outcome": "clean_recovery"
+          },
+          {
+            "seed": 303,
+            "sympy_expr": "x1 + (x0 - x1 + 1.6910857)*1.479881",
+            "complexity": 9,
+            "r2_transfer": 0.99897,
+            "nuisance_used": [],
+            "outcome": "clean_recovery"
+          },
+          {
+            "seed": 404,
+            "sympy_expr": "x0*1.4964815 + x1*(-0.50764704) + 2.4931014",
+            "complexity": 9,
+            "r2_transfer": 0.999002,
+            "nuisance_used": [],
+            "outcome": "clean_recovery"
+          }
+        ]
+      },
+      "grouped_6d_planted": {
+        "counts": {
+          "clean_recovery": 4
+        },
+        "trials": [
+          {
+            "seed": 101,
+            "sympy_expr": "x3*0.12357136",
+            "complexity": 3,
+            "r2_transfer": 0.27367,
+            "nuisance_used": [],
+            "outcome": "clean_recovery"
+          },
+          {
+            "seed": 202,
+            "sympy_expr": "x3*0.12234773",
+            "complexity": 3,
+            "r2_transfer": 0.240374,
+            "nuisance_used": [],
+            "outcome": "clean_recovery"
+          },
+          {
+            "seed": 303,
+            "sympy_expr": "x3*0.13384807",
+            "complexity": 3,
+            "r2_transfer": 0.242086,
+            "nuisance_used": [],
+            "outcome": "clean_recovery"
+          },
+          {
+            "seed": 404,
+            "sympy_expr": "x3*0.12577525",
+            "complexity": 3,
+            "r2_transfer": 0.270511,
+            "nuisance_used": [],
+            "outcome": "clean_recovery"
+          }
+        ]
+      },
+      "constant_no_signal": {
+        "counts": {
+          "clean_abstention": 4
+        },
+        "trials": [
+          {
+            "seed": 101,
+            "sympy_expr": "-0.0037053123/(nuis_1 - 0.19038239)",
+            "complexity": 5,
+            "r2_transfer": -0.015803,
+            "nuisance_used": [
+              "nuis_1"
+            ],
+            "outcome": "clean_abstention"
+          },
+          {
+            "seed": 202,
+            "sympy_expr": "-0.02529765 - 0.00082843006/nuis_1",
+            "complexity": 5,
+            "r2_transfer": -0.152068,
+            "nuisance_used": [
+              "nuis_1"
+            ],
+            "outcome": "clean_abstention"
+          },
+          {
+            "seed": 303,
+            "sympy_expr": "-0.0010523031/(x0 - 1*1.0950288)",
+            "complexity": 5,
+            "r2_transfer": 0.010326,
+            "nuisance_used": [],
+            "outcome": "clean_abstention"
+          },
+          {
+            "seed": 404,
+            "sympy_expr": "nuis_1*nuis_1*(-0.009997871)",
+            "complexity": 5,
+            "r2_transfer": -0.029123,
+            "nuisance_used": [
+              "nuis_1"
+            ],
+            "outcome": "clean_abstention"
+          }
+        ]
+      },
+      "weak_nonlinear_alt": {
+        "counts": {
+          "clean_nonlinear_recovery": 4
+        },
+        "trials": [
+          {
+            "seed": 101,
+            "sympy_expr": "0.492354059595328*sqrt(x0)",
+            "complexity": 5,
+            "r2_transfer": 0.9331,
+            "nuisance_used": [],
+            "outcome": "clean_nonlinear_recovery"
+          },
+          {
+            "seed": 202,
+            "sympy_expr": "0.503016669703898*sqrt(x0)",
+            "complexity": 5,
+            "r2_transfer": 0.934961,
+            "nuisance_used": [],
+            "outcome": "clean_nonlinear_recovery"
+          },
+          {
+            "seed": 303,
+            "sympy_expr": "0.499485305089149*sqrt(x0)",
+            "complexity": 5,
+            "r2_transfer": 0.949652,
+            "nuisance_used": [],
+            "outcome": "clean_nonlinear_recovery"
+          },
+          {
+            "seed": 404,
+            "sympy_expr": "0.498692129474689*sqrt(x0)",
+            "complexity": 5,
+            "r2_transfer": 0.961144,
+            "nuisance_used": [],
+            "outcome": "clean_nonlinear_recovery"
+          }
+        ]
+      }
+    }
+  }
+}

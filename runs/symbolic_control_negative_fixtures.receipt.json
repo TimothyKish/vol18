@@ -1,0 +1,29 @@
+{
+  "executed_utc": "2026-12-17T00:27:32.317011+00:00",
+  "config_sha256": "bfee806155478a11a8b49152c78e6c4986b955e97ce74690848cc9a52a360813",
+  "all_negative_fixtures_passed": true,
+  "fixtures": {
+    "1_false_doi_sealed": {
+      "status": "PASS_REFUSED",
+      "message": "SCORED RUN BLOCKED until sealed: operating_characteristics_verified, negative_fixtures_verified, b3_closure_unittest_verified, doi_sealed, doi_record"
+    },
+    "2_wrong_or_tampered_input": {
+      "status": "PASS_REFUSED",
+      "problems": [
+        "root_digest MISMATCH \u2014 sealed lake was altered"
+      ]
+    },
+    "3_substituted_model_artifact": {
+      "status": "PASS_REFUSED",
+      "message": "ARTIFACT_SUBSTITUTION_CAUGHT: loaded SHA-256 (c149a9279fd04893) != expected H_pre (8469842d23f941bc) for C:\\Users\\timot\\AppData\\Local\\Temp\\kish_neg_fixtures__mrvqr7m\\ledger\\NEG_SUB.pre_freeze.state.json"
+    },
+    "4_duplicate_invocation": {
+      "status": "PASS_REFUSED",
+      "message": "DUPLICATE_INVOCATION_BLOCKED: single-use lock already exists at C:\\Users\\timot\\AppData\\Local\\Temp\\kish_neg_fixtures__mrvqr7m\\C1.run_lock.json"
+    },
+    "5_toolchain_version_mismatch": {
+      "status": "PASS_REFUSED",
+      "message": "TOOLCHAIN_VERSION_MISMATCH: pysr_version: expected='2.7.3', live='9.9.9-tampered'"
+    }
+  }
+}
