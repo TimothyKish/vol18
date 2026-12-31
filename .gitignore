@@ -1,0 +1,20 @@
+﻿# Python & OS
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+Thumbs.db
+
+# Lean 4 build caches (rebuilt via lake exe cache get)
+lean/.lake/
+
+# LaTeX build intermediates
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
