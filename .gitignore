@@ -2,11 +2,12 @@
 __pycache__/
 *.pyc
 .venv/
+.pytest_cache/
 .DS_Store
 Thumbs.db
 
-# Lean 4 build caches (rebuilt via lake exe cache get)
-lean/.lake/
+# Lean 4 / Mathlib build caches anywhere in repo (rebuilt via lake exe cache get)
+.lake/
 
 # LaTeX build intermediates
 *.aux
